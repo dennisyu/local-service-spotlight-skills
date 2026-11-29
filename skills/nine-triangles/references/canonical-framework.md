@@ -10,14 +10,14 @@ Acceptance status: **Accepted by framework owner Dennis Yu.**
 - Evidence: explicit owner ruling in the Nine Triangles systematize thread
   (side chat `2744cf6b-9ab6-4b8d-b3bf-77afd0ab1811`), Nov 6, 2026, 22:21 PT:
   "Yeah we changed awareness, engagement, conversion to awareness,
-  consideration, conversion so ACC is correct." Filed the same round as the
+  consideration, conversion so ACC is correct". Filed the same round as the
   correction note in the fleet repo
   (`agent-notes/2026-11-06-happy-nine-triangles-acc-ruling-correction.md`).
 
 Prior acceptance (lineage, preserved):
 
 - Operational version **2026-08-06**, decision date **2026-08-09**
-  (`America/Los_Angeles`): approve the operational reference and deploy it
+  (`America/Los_Angeles`): approve this operational reference and deploy it
   through PR #1. Evidence: explicit owner instruction in the Codex production
   task. Accepting commit: `3a82b85071e47a9e4ee336cec854d3e004ff0c5f` on PR #1.
 - The August version named AEC as the current funnel label. The November 6,
