@@ -208,7 +208,7 @@
       "owner_function": "Framework owner and methods maintainers",
       "source_of_truth": {
         "url": "https://github.com/dennisyu/local-service-spotlight-skills/blob/main/skills/nine-triangles/references/canonical-framework.md",
-        "note": "Accepted operational reference version 2026-08-06, accepted by Dennis Yu on 2026-08-09. Acceptance receipt and authority order live in that file. Changes require a new reviewed pull request and acceptance receipt."
+        "note": "Accepted operational reference version 2026-11-06, accepted by Dennis Yu (original acceptance 2026-08-09 via PR #1; funnel-name correction ruled by the owner on 2026-11-06 and landed via PR #146). Acceptance receipt and authority order live in that file. Changes require a new reviewed pull request and acceptance receipt."
       },
       "hub": {
         "url": "https://blitzmetrics.com/nine-triangles/",
@@ -221,7 +221,7 @@
         },
         {
           "url": "https://blitzmetrics.com/blitzmetrics-9-triangles-checklist/",
-          "role": "Historical checklist; ACC and other legacy labels are lineage, not a silent operational rename."
+          "role": "Historical checklist; it uses the ACC acronym, whose current expansion is Awareness · Consideration · Conversion under the owner's Nov 6, 2026 ruling (the checklist's own 'Audience' first corner is superseded). AEC is the pre-change legacy label. The checklist does not supersede the accepted operational reference."
         },
         {
           "url": "https://blitzmetrics.com/ntf/",
@@ -235,9 +235,9 @@
       "cadence": "Use the accepted version on framework-related work; propose source changes through its reviewed acceptance process.",
       "claim_id_pattern": "master:nine-triangles:<pass>:<YYYY-MM-DD>",
       "last_verified": {
-        "date": "2026-11-03",
-        "by": "Codex, entity content maintenance",
-        "what": "Read the accepted operational reference and its acceptance receipt in this repository. Confirmed the current concept locator remains /nine-triangles/ rather than assigning its role to the long article URL cited in August. Direct anonymous fetch of both URLs returned HTTP 403; live semantics, definitive certification and downstream adoption remain unverified."
+        "date": "2026-11-29",
+        "by": "Happy, framework coordination",
+        "what": "Verified the accepted operational reference on main: operational version 2026-11-06 (PR #146, reviewed head 5cb194c7b57e828bd46f90444fd24457803a8d04, merged a2773ca987b559b8429bc640fb763e85ea55383e), ACC current and AEC legacy under the owner's Nov 6, 2026 ruling. Updated this entry's stale August version note and the checklist skin's legacy-label wording to match. The prior verification (2026-11-03, Codex) confirmed the concept locator remains /nine-triangles/; that mapping is unchanged."
       }
     }
   ]
