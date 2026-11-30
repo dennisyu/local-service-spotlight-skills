@@ -30,6 +30,8 @@ Start with task `practice-001` from the public setup guide. Read the source, mak
 one local result, test a fresh-session continuation and keep the review. A failed
 read is useful evidence of a missing route; it is not permission to widen access.
 
+For a private service or an unattended worker, use [GitHub and Cloudflare Tunnel for AI agent handoffs](COORDINATION.md#github-and-cloudflare-tunnel-for-ai-agent-handoffs). It includes a practice task and tests for late, repeated and missed messages.
+
 ## Compatibility and existing workspaces
 
 This is the maintained starter at its established public path.
