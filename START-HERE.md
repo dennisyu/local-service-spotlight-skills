@@ -10,6 +10,7 @@ you already have; a second subscription is not required for the first exercise.
 | Understand the system | [Current company guide](https://dennisyu.com/how-agents-run-the-company/) | Task owner, permissions and acceptance criteria |
 | Create your own workspace | [Starter files](coordination-starter/README.md) | Your workspace location and source revision |
 | Let another agent continue | Steps 3–5 below | Receiver read of the exact artifact revision |
+| Test real-time delivery to a private agent service | [GitHub and Cloudflare Tunnel for AI agent handoffs](coordination-starter/COORDINATION.md#github-and-cloudflare-tunnel-for-ai-agent-handoffs) | Receiver acknowledgment, exact result and sender readback |
 | Install skills in a supported product | [Illustrated installation guide](https://localservicespotlight.com/install/) | Installed revision and fresh activation result |
 | Turn a lesson into a repeatable method | [Learn → Do → Teach](docs/agent-setup/LEARN-DO-TEACH.md) | Corrected procedure, negative test and cold replay |
 

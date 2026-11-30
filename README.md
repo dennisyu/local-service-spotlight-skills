@@ -8,6 +8,7 @@ connector and execution capabilities must be tested in that assistant's account.
 
 | Your goal | Use |
 |---|---|
+| Test GitHub and Cloudflare Tunnel for AI agent handoffs | [Choose a route and verify a handoff](coordination-starter/COORDINATION.md#github-and-cloudflare-tunnel-for-ai-agent-handoffs) |
 | Coordinate your own agents | [Portable setup](START-HERE.md) and [workspace templates](coordination-starter/README.md) |
 | Install a supported skills package | [Illustrated install guide](https://localservicespotlight.com/install/) and product-specific routes below |
 | Understand Learn → Do → Teach and CCS | [Worked learning loop](docs/agent-setup/LEARN-DO-TEACH.md) |
