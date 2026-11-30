@@ -60,9 +60,13 @@ published hostname, and a service that knows which worker each message is for.
 Protect the application first. For a new setup with Cloudflare Access, require
 the intended service identity and validate its Access token at the tunnel or
 origin. Scope each receiver's application permissions to its own work. Route
-only the intended hostname to the service, then verify a denied request and an
-authorized read with a harmless fixture. Keep account and credential setup with
-the operator who owns that environment. Cloudflare documents the setup and
+only the intended hostname to the service. In a test workspace, send a harmless
+message addressed to one receiver and record three observations. A request
+without credentials is denied. The addressed receiver reads its fixture. A second
+approved test identity is denied that same fixture's contents by the application.
+If you only have one test identity, record isolation between receivers as
+unverified and keep multi-receiver private work out of the trial. Keep account
+and credential setup with the operator who owns that environment. Cloudflare documents the setup and
 authentication checks in [Set up Cloudflare Tunnel](https://developers.cloudflare.com/tunnel/get-started/)
 and [Protect a self-hosted application](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/self-hosted-public-app/).
 
@@ -89,8 +93,10 @@ needs to confirm which column distinguishes a booked job from a phone inquiry.
    and the result link. If the file is missing or access is denied, say which
    read failed. Leave the work open.
 4. **Sender:** Reopen the same record and result. Check the returned column
-   against the pinned source, even if the branch has moved. Record the verdict.
-   Use the [pending receipt](handoff.pending.json) and the
+   against the pinned source, even if the branch has moved. Record the time of
+   this readback. The receiver who checked the builder's outline records its
+   independent verdict on that artifact. If the sender also built the outline,
+   its readback alone cannot mark it verified. Use the [pending receipt](handoff.pending.json) and the
    [existing receipt checker](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/START-HERE.md#5-check-the-result-independently).
    Record transport timestamps and any human prompt in the task history.
 
