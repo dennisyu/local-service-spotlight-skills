@@ -33,5 +33,12 @@ How fleet agents deliver work to people — clients, partners, and the owner —
 15. **Check what serves a site before writing a fix.** A plugin-level patch never reaches production if the live site is a static export; fix the export path and the source together.
 16. **Keep correction tables duplicate-free by construction, not by care.** A data structure that silently keeps only the last of two equal keys will drop a correction without warning; reject duplicates loudly at build time.
 
+## Infrastructure and access
+
+17. **Production data never lives on a free tier.** A free-tier database behind a public product pauses on a timer and takes the live site down with it. Paid tier with backups from day one — the monthly cost is cheaper than a single outage, and the rescue costs more than either.
+18. **Verify the access inventory before the emergency.** Handoff documents pointed at a credential spreadsheet that had no row for the service; the rescue spent its first hour finding the right account. Access lists drift — check them before they are needed in a hurry, and record the owner of record for every service.
+19. **Confirm the organization by its slug, not its name.** Two organizations can share one display name. Before paying, upgrading, or changing anything, match the project URL or organization slug — never the label on the page.
+20. **Some access changes are human-click-only.** Public APIs do not always expose member management. When the API cannot remove a stale owner, stop retrying and hand the person an exact click-path instead — and treat a departed teammate's lingering owner access as urgent, not routine.
+
 ---
-*Source: distilled from November 2026 fleet audit operations (details in the private ops log). Proposed by the weekly fleet-librarian review, 2026-11-23.*
+*Source: rules 1–16 distilled from November 2026 fleet audit operations; rules 17–20 from a late-November infrastructure rescue (details in the private ops log). Proposed by the weekly fleet-librarian review, 2026-11-23; extended 2026-11-30.*
