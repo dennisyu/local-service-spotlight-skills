@@ -1,15 +1,15 @@
 ---
 name: definitive-article-writer
-description: Write or improve the canonical recipe for a repeatable task, or the canonical hub for a person, company, concept or product. Classify the page first, prove its claims, connect it to owned training and relevant assistance, and document the execution in a meta article.
+description: Write or improve the canonical recipe for a repeatable task, or the canonical hub for a person, company, concept, location, product or other object. Classify the page first, prove its claims, connect it to owned training and relevant assistance, and document the execution in a meta article.
 rule-scopes: published-html, design-review
 ---
 
 # Definitive Article Writer
 
-**Use this when** a reader needs a useful, authoritative page about a person, company, concept or product. Build on real experience and keep one maintained owner for the subject. Search and AI visibility are outcomes to measure, not promises. Step 9 of the Local Service Spotlight method.
+**Use this when** a reader needs a useful, authoritative page about a person, company, concept, location, product or other object. Build on real experience and keep one maintained owner for the subject. Search and AI visibility are outcomes to measure, not promises. Step 9 of the Local Service Spotlight method.
 
 ## Inputs
-- The person, company, concept or product, plus every fact you can prove: numbers, dates, names, clients, quotes, media. Resolve namesakes before assigning a canonical URL.
+- The subject and its type, including places and physical objects, plus every fact you can prove: numbers, dates, names, clients, quotes, media. Resolve namesakes before assigning a canonical URL.
 - The mined transcript from `content-factory` stage 2, if the article starts from a recording.
 - Your proof inventory from `positive-mentions-harvester` — third-party corroboration to cite.
 - Every existing page on the subject — yours and competitors' — so you know what to absorb and what to beat.
@@ -28,6 +28,20 @@ rule-scopes: published-html, design-review
 
 9. **Verify and document this execution.** Re-open the current [Article Guidelines](https://localservicespotlight.com/article-guidelines/) and check the declared recipe or hub scope, preserved source/media, two paths where applicable, live links and rendered desktop/mobile opening. In the existing receipt, retain the exact opening and reviewer-quoted evidence for reader/situation, reason to care, useful outcome and supporting mechanism. Confirm the body delivers its promise; a grade or word count cannot pass meaning. Write the run's meta article using the [meta guidelines](https://blitzmetrics.com/meta-article-prompt/), with the canonical task, recipe revision, execution ID, results and evidence. Retain published URLs, public readback, held derivatives and the receiving function separately. Publication and source changes follow existing authorization.
 10. **Feed new experience back into the same owner.** A new run, useful question, relationship moment or product change triggers a source-backed delta to the existing hub and inventory. Review the evidence, improve the recipe or standard when supported, propagate affected derivatives, and recheck their actual destinations. Use Metrics, Analysis, Action to choose the next useful improvement; record unavailable performance as UNKNOWN. A documented cadence does not create a scheduled worker or prove another agent adopted the method.
+
+## Working through an entity inventory
+
+Use the Asset Tracker and its existing source records. Keep the Journey Map as the source for stories. Match the entity to its owner using a second fact, such as employer and date, product model, or place and region. Check alternate spellings and former URLs before opening a new page.
+
+| Check | Evidence to keep in the existing work record |
+|---|---|
+| Which subject goes first? | Current client obligation, team or relationship priority, revenue-generating work, or a named topic in the business's Goals, Content, Targeting brief. Keep the rationale private. |
+| Which URL owns it? | The writable personal site, company site, or official object/place destination. If we cannot maintain the subject's site, use the single authorized interim home. For a person, prefer the existing deep case study. Keep an honor card as a pointer when a deeper home exists. A method belongs to one training guide. A task belongs to its Task Library record. Identify the distinct role of each supporting page. |
+| What can the reader learn from our experience? | Identify the participant, what happened, when, and the decision or outcome. Link a permitted source at the relevant point, such as a recording timecode or a specific deliverable. Corroborate material results from an independent source when available. |
+| Does the tree work for a visitor? | Link every known public, permitted article, story, recording and proof item in the owner's inventory. Open the ordinary public owner and check the links. Check identity, the final URL, declared canonical and body links in both directions on controlled pages. Record a missing inbound link from an external publisher separately. |
+| What remains? | Carry the source set, checked subjects, unresolved aliases, missing evidence and restricted items forward. Count distinct subjects once. Record the original denominator whenever reporting coverage and give inaccessible sources their own status. |
+
+Use the [Nine Triangles reference](../nine-triangles/references/canonical-framework.md) to keep the method consistent. A worked example feeds Learn, Do, Teach. When it changes the method, update the definitive article, the Task Library checklist, and the software that reads it (Content, Checklist, Software). In the existing Metrics, Analysis, Action review, compare observed search queries, cited URLs and relevant business actions across like periods. Save the query, date and source for any claimed search or AI result.
 
 ## Anatomy — what belongs on the page
 - Specific GCT in plain language (2–3 sentences at fifth-grade level or below).
@@ -50,9 +64,9 @@ context map below the first-screen orientation. A topic/entity hub uses its own 
 scope and links to those recipes. Both keep proof, media and useful body content intact;
 neither is certified merely by receiving a new introduction.
 
-## Why AI quotes it
-- AI engines lift the page that states facts plainly, with consistent entity spelling and sourced numbers.
-- Corroboration decides ties: your harvested mentions (step 2) and entity plumbing (step 5) confirm what this page claims.
+## Checking search and AI visibility
+- Use the same reader question and record the date, search product, mode and cited page. Open the citation and check which statement it supports.
+- Check search impressions and relevant actions in the connected measurement source. A search result or an AI citation establishes only what was observed for that query and date.
 - Keep the canonical URL stable so existing links and citations keep reaching it. A necessary move requires the site's authorized redirect and verification process.
 
 ## Failure modes — what kills a definitive article
@@ -1165,6 +1179,18 @@ Before writing or reviewing an article, open the current [Article Guidelines](ht
   links in the article body; a catalog listing or sitewide footer is insufficient.
   One topic keeps one owner across our sites. Do not mass-add unrelated links or
   use a quota to turn every provider citation into an internal link.
+- **When checking coverage across pages, start with the existing Asset Tracker.** Match each
+  subject by name, aliases and a second identifying fact. Use the canonical registry for
+  concept ownership and the Task Library for recipes. In the private work record, prioritize
+  active clients, team members, figureheads, friends and their companies alongside
+  revenue-driving subjects and topics the business wants to teach. A dated source and a specific reader need
+  determine which page to improve first among equally valuable subjects. Preserve a place in
+  the inventory for lower-priority people, places, objects and topics.
+- **Show what someone actually did.** Connect a dated firsthand artifact to the contributor,
+  the action or decision and the observed result or lesson. A recording timecode, a job photo
+  or a deliverable revision lets a reviewer check the claim. Use only the portion permitted
+  for that site. Keep relationship status, permissions and unpublished evidence in the
+  private inventory. A missing source stays an open gap with the owning function.
 - **Keep primary citations and execution links when they do a different job.**
   A provider's API reference can substantiate a technical claim; its download or
   sign-in page can be the required action. Label those links by their purpose

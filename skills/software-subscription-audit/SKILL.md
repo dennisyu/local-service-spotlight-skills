@@ -646,6 +646,18 @@ Before writing or reviewing an article, open the current [Article Guidelines](ht
   links in the article body; a catalog listing or sitewide footer is insufficient.
   One topic keeps one owner across our sites. Do not mass-add unrelated links or
   use a quota to turn every provider citation into an internal link.
+- **When checking coverage across pages, start with the existing Asset Tracker.** Match each
+  subject by name, aliases and a second identifying fact. Use the canonical registry for
+  concept ownership and the Task Library for recipes. In the private work record, prioritize
+  active clients, team members, figureheads, friends and their companies alongside
+  revenue-driving subjects and topics the business wants to teach. A dated source and a specific reader need
+  determine which page to improve first among equally valuable subjects. Preserve a place in
+  the inventory for lower-priority people, places, objects and topics.
+- **Show what someone actually did.** Connect a dated firsthand artifact to the contributor,
+  the action or decision and the observed result or lesson. A recording timecode, a job photo
+  or a deliverable revision lets a reviewer check the claim. Use only the portion permitted
+  for that site. Keep relationship status, permissions and unpublished evidence in the
+  private inventory. A missing source stays an open gap with the owning function.
 - **Keep primary citations and execution links when they do a different job.**
   A provider's API reference can substantiate a technical claim; its download or
   sign-in page can be the required action. Label those links by their purpose
