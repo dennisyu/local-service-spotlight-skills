@@ -24,6 +24,18 @@ the framework from search snippets or memory.
    reference so copied packs can be reconciled later. Do not call a candidate
    reference canonical.
 
+### Applying GCT to a local service page
+
+The [Goals, Content and Targeting guide](https://theninetriangles.com/gct/) explains how the three choices fit together.
+
+| Corner | Editorial decision |
+|---|---|
+| Goals | Choose a service using the business's booked work for a stated period. Agree on a numeric target and a time window, such as how many qualified exterior painting estimates the business wants next month. |
+| Content | Find the maintained service page in the [Asset Tracker](https://blitzmetrics.com/the-asset-tracker/). Link to a documented job and record the source of the photo or firsthand account and its permission for that site. |
+| Targeting | Identify the buyer and towns the business serves. Verify each local example against its own job record. Label a company-wide gallery photo as a gallery example. |
+
+Use the [Task Library directory checklist](https://local-service-spotlight.github.io/task-library/?task=publish-seo-tree-site-directory#task-publish-seo-tree-site-directory) to follow the links from the service to the town guide and back. Record what a reader can reach. On the next [Metrics, Analysis and Action review](https://theninetriangles.com/maa/), use the agreed lead or booking measure to check the business outcome.
+
 ## Guardrails
 
 - Treat legacy aliases as aliases, not extra triangles.
