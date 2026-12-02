@@ -24,6 +24,16 @@ the framework from search snippets or memory.
    reference so copied packs can be reconciled later. Do not call a candidate
    reference canonical.
 
+### Applying GCT to a local service page
+
+| Corner | Editorial decision |
+|---|---|
+| Goals | Choose a service using the business's booked work for a stated period. Name the outcome to measure, such as qualified exterior painting estimates. |
+| Content | Find the maintained service page in the [Asset Tracker](https://blitzmetrics.com/the-asset-tracker/). Link to a documented job and record the source of the photo or firsthand account and its permission for that site. |
+| Targeting | Identify the buyer and towns the business serves. Verify each local example against its own job record. Label a company-wide gallery photo as a gallery example. |
+
+Use the [Task Library directory checklist](https://local-service-spotlight.github.io/task-library/?task=publish-seo-tree-site-directory#task-publish-seo-tree-site-directory) to follow the links from the service to the town guide and back. Record what a reader can reach. On the next MAA review, use the agreed lead or booking measure to check the business outcome.
+
 ## Guardrails
 
 - Treat legacy aliases as aliases, not extra triangles.
