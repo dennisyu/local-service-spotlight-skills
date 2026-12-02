@@ -30,7 +30,7 @@ The [Goals, Content and Targeting guide](https://theninetriangles.com/gct/) expl
 
 | Corner | Editorial decision |
 |---|---|
-| Goals | Choose a service using the business's booked work for a stated period. Name the outcome to measure, such as qualified exterior painting estimates. |
+| Goals | Choose a service using the business's booked work for a stated period. Agree on a numeric target and a time window, such as how many qualified exterior painting estimates the business wants next month. |
 | Content | Find the maintained service page in the [Asset Tracker](https://blitzmetrics.com/the-asset-tracker/). Link to a documented job and record the source of the photo or firsthand account and its permission for that site. |
 | Targeting | Identify the buyer and towns the business serves. Verify each local example against its own job record. Label a company-wide gallery photo as a gallery example. |
 
