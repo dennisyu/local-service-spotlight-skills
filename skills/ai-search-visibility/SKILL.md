@@ -61,7 +61,7 @@ See `boil-the-ocean.md` for the full operating principles.
 - Run this before every raise, listing, or launch. The answer changes as the web changes — know it before your counterparty does.
 
 ## Definitive article & pairings
-- Reference: https://blitzmetrics.com/definitive-article-guide/ · https://blitzmetrics.com/how-my-ai-agents-document-and-improve-themselves-meta-articles-definitive-articles/
+- Use the [definitive article guide](https://blitzmetrics.com/definitive-article-guide/) to improve the entity page. Use [Task Guides and Work Records](https://localservicespotlight.com/meta-articles/) to record the queries, dated answers, citations and changes you checked.
 - Pairs with: → dollar-a-day-strategist → content-factory → definitive-article-writer
 
 ## Operational lessons
