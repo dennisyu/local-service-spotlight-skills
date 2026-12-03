@@ -144,7 +144,7 @@ Private repositories may hold implementation records, access routes and unpublis
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Entity Linking](https://blitzmetrics.com/entity-linking/)
 - [SEO Tree](https://blitzmetrics.com/seo-tree/)
-- [Nine Triangles public locator](https://blitzmetrics.com/nine-triangles/)
+- [The Nine Triangles framework and its nine guides](https://theninetriangles.com/)
 - [Knowledge Graph Explorer](https://localservicespotlight.com/knowledge-graph-explorer/)
 
 ### Builders, training and execution
