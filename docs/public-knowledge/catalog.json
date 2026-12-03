@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "purpose": "Public machine-readable starter index for Local Service Spotlight knowledge. This file contains only deliberately public destinations and public-safe descriptions.",
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "objects": [
     {
       "id": "canonical:article-guidelines",
@@ -40,11 +40,11 @@
       "id": "canonical:nine-triangles",
       "type": "concept",
       "title": "Nine Triangles",
-      "canonical_url": "https://blitzmetrics.com/nine-triangles/",
+      "canonical_url": "https://theninetriangles.com/",
       "source_of_truth_url": "https://github.com/dennisyu/local-service-spotlight-skills/blob/main/skills/nine-triangles/references/canonical-framework.md",
       "owner_function": "Framework owner and methods maintainers",
       "owning_skill": "nine-triangles",
-      "last_verified": "2026-11-03",
+      "last_verified": "2026-12-02",
       "publication_status": "PUBLIC_OR_PUBLIC_LOCATOR"
     },
     {
@@ -108,8 +108,8 @@
       "id": "concept:nine-triangles",
       "type": "concept",
       "title": "Nine Triangles",
-      "canonical_url": "https://blitzmetrics.com/nine-triangles/",
-      "summary": "Public locator for the Nine Triangles framework.",
+      "canonical_url": "https://theninetriangles.com/",
+      "summary": "Dennis Yu explains the framework and links to a guide for each of its nine triangles.",
       "related": [
         "program:ai-builder"
       ]

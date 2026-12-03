@@ -211,13 +211,13 @@
         "note": "Accepted operational reference version 2026-11-06, accepted by Dennis Yu (original acceptance 2026-08-09 via PR #1; funnel-name correction ruled by the owner on 2026-11-06 and landed via PR #146). Acceptance receipt and authority order live in that file. Changes require a new reviewed pull request and acceptance receipt."
       },
       "hub": {
-        "url": "https://blitzmetrics.com/nine-triangles/",
-        "role": "Current public concept locator. Preserve this mapping; a readable destination or completed task list alone does not establish definitive certification. Operational names remain governed by the accepted versioned reference."
+        "url": "https://theninetriangles.com/",
+        "role": "Dennis Yu’s public framework home links to all nine triangle guides. Use the accepted operational reference for the framework’s versioned names."
       },
       "skins": [
         {
           "url": "https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/",
-          "role": "Article cited by the accepted August operational reference. Its current relationship to the concept locator has not been verified; do not silently replace the current hub with this historical source URL."
+          "role": "Long-form essay on the framework in home-service businesses. The framework home links to this article through https://blitzmetrics.com/nine-triangles/, which redirects here."
         },
         {
           "url": "https://blitzmetrics.com/blitzmetrics-9-triangles-checklist/",
@@ -235,9 +235,9 @@
       "cadence": "Use the accepted version on framework-related work; propose source changes through its reviewed acceptance process.",
       "claim_id_pattern": "master:nine-triangles:<pass>:<YYYY-MM-DD>",
       "last_verified": {
-        "date": "2026-11-29",
-        "by": "Happy, framework coordination",
-        "what": "Verified the accepted operational reference on main: operational version 2026-11-06 (PR #146, reviewed head 5cb194c7b57e828bd46f90444fd24457803a8d04, merged a2773ca987b559b8429bc640fb763e85ea55383e), ACC current and AEC legacy under the owner's Nov 6, 2026 ruling. Updated this entry's stale August version note and the checklist skin's legacy-label wording to match. The prior verification (2026-11-03, Codex) confirmed the concept locator remains /nine-triangles/; that mapping is unchanged."
+        "date": "2026-12-02",
+        "by": "Home Codex",
+        "what": "Opened the framework home, followed its Goals, Content and Targeting guide, and checked its link to the long-form essay. The operational reference retains the version and owner acceptance verified on November 29."
       }
     }
   ]
