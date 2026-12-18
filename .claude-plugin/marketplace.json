@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "lss-everything",
-      "description": "Everything we use, in one install \u2014 all 51 Local Service Spotlight skills. Start here; this is what most people want.",
+      "description": "Everything we use, in one install \u2014 all 52 Local Service Spotlight skills. Start here; this is what most people want.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -65,7 +65,8 @@
         "./skills/google-ads-script",
         "./skills/personal-brand-strategist",
         "./skills/personal-brand-website-agent",
-        "./skills/fitting-reply"
+        "./skills/fitting-reply",
+        "./skills/thursday-office-hours-fb-posts"
       ]
     },
     {
@@ -88,7 +89,7 @@
     },
     {
       "name": "content-engine",
-      "description": "Turn one idea into everything \u2014 articles, video, repurposing, amplification, distribution. (9 skills)",
+      "description": "Turn one idea into everything \u2014 articles, video, repurposing, amplification, distribution. (10 skills)",
       "source": "./",
       "strict": false,
       "skills": [
@@ -100,7 +101,8 @@
         "./skills/social-amplification-engine",
         "./skills/video-repurposing-agent",
         "./skills/personal-brand-website-agent",
-        "./skills/cross-post-watch"
+        "./skills/cross-post-watch",
+        "./skills/thursday-office-hours-fb-posts"
       ]
     },
     {
