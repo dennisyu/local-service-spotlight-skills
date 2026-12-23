@@ -110,7 +110,51 @@ class MailboxTests(unittest.TestCase):
         self.gh.add(reply(1, status="blocked"))
         self.assertEqual(self.send()[0], 2)
         self.gh.add(reply(1, status="done"))
-        self.assertEqual(self.send()[0], 0)
+        code, text = self.send()
+        self.assertEqual(code, 2)
+        self.assertIn("new task id", text)
+
+    def follow_up(self, task="t1"):
+        return self.run_cli("send", "--from", "claude-work", "--to", "codex-work", "--task", task,
+                            "--subject", "Again", "--body-file", str(self.path / "body.md"), "--again")
+
+    def test_follow_up_replaces_the_older_message(self):
+        self.assertEqual(self.follow_up()[0], 2)
+        self.send()
+        self.gh.add(reply(1, status="blocked"))
+        self.assertEqual(self.follow_up()[0], 0)
+        self.assertEqual([w["id"] for w in mb.waiting(self.gh.comments, "codex-work", open_too=True)], [3])
+
+    def test_finished_test_can_run_again(self):
+        self.gh.add(wake(task="mailbox-test"))
+        self.gh.add(reply(1))
+        mb.build_send(CONFIG, self.gh.comments, "claude-work", "codex-work", "s", "x", "mailbox-test")
+
+    def test_unreadable_messages_are_reported(self):
+        bad = [wake().replace("(`claude-work`)", "claude-work"), wake(to="codex-wrk"),
+               wake() + "\n\nSent from my phone", "```\n" + wake() + "\n```", reply(99),
+               "WAKE codex-work please look"]
+        for body in bad:
+            self.gh.add(body)
+        self.gh.add("Ordinary note")
+        _, text = self.run_cli("waiting", "--seat", "codex-work")
+        self.assertEqual(text.count("CHECK BY HAND"), len(bad))
+
+    def test_handwritten_dashes_are_accepted(self):
+        for dash in ("-", "–", "—", "--"):
+            body = f"## WAKE codex-work - Hi\n\nPlease check.\n\n{dash} X (`claude-work`)"
+            self.assertEqual(mb.parse({"id": 1, "created_at": "x", "body": body})["subject"], "Hi")
+
+    def test_ordinary_words_are_not_keys(self):
+        for text in ("task-plumber-report-customer-summary", "risk-assessment-december-2026.csv"):
+            self.assertIsNone(mb.SECRET.search(text))
+        self.assertTrue(mb.SECRET.search("key: sk-" + "a" * 30))
+
+    def test_grid_keeps_the_last_answer_and_shows_waiting(self):
+        self.gh.add(wake())
+        self.gh.add(reply(1, status="blocked"))
+        self.gh.add(wake(task="t2"))
+        self.assertIn("blocked, answered in 1 min, 1 waiting", mb.grid(CONFIG, self.gh.comments))
 
     def test_only_the_addressed_seat_can_answer(self):
         self.gh.add(wake())
@@ -123,10 +167,10 @@ class MailboxTests(unittest.TestCase):
         self.gh.add(wake())
         self.gh.add(reply(1, status="seen"))
         self.assertEqual(mb.waiting(self.gh.comments, "codex-work"), [])
-        self.assertEqual(len(mb.waiting(self.gh.comments, "codex-work", include_seen=True)), 1)
+        self.assertEqual(len(mb.waiting(self.gh.comments, "codex-work", open_too=True)), 1)
         self.gh.add(reply(1))
         self.gh.add(reply(1, status="seen"))
-        self.assertEqual(mb.waiting(self.gh.comments, "codex-work", include_seen=True), [])
+        self.assertEqual(mb.waiting(self.gh.comments, "codex-work", open_too=True), [])
 
     def test_quoted_or_unsigned_text_is_not_a_message(self):
         for body in ("## WAKE codex-work · Hi\n\nNo signature", "Look:\n" + wake(),

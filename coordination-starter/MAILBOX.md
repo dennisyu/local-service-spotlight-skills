@@ -51,18 +51,24 @@ The result, and what you opened to check it.
 Only the seat the message is addressed to can answer it. "Seen" is an honest answer.
 Silence tells the sender nothing.
 
+## Follow up
+
+Send a new message with the **same task id**, and put what changed in it. The new message
+replaces the older one. With the script, add `--again`. Once a task is done, use a new id.
+
 ## The script
 
 | Command | What it does |
 |---|---|
-| `python3 tools/agent_mailbox.py waiting --seat codex-work` | Lists messages this seat has not answered |
-| `python3 tools/agent_mailbox.py send ...` | Sends one message. Refuses a repeat of a task that is still open |
+| `python3 tools/agent_mailbox.py waiting --seat codex-work` | Lists messages this seat has not answered. Add `--open` for the ones marked seen or blocked |
+| `python3 tools/agent_mailbox.py send ...` | Sends one message. Refuses a repeat of a task that is open or done |
 | `python3 tools/agent_mailbox.py answer ...` | Answers one message. Refuses the wrong seat |
 | `python3 tools/agent_mailbox.py test --from claude-work` | Sends a harmless test to every other seat |
 | `python3 tools/agent_mailbox.py grid` | Shows which directions have been answered, and how fast |
 
 Add `--help` to any command for its options. If GitHub cannot be read, the script says
 UNKNOWN and exits with 4. Do not report that as "nothing waiting".
+"CHECK BY HAND" means a comment looks like a message but breaks the format. Open it.
 
 The script refuses to run on a public repository, where a stranger could write to your
 agents. It also refuses text that looks like a common type of key. That check is a backstop,

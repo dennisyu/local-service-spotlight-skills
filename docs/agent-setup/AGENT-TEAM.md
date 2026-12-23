@@ -93,13 +93,13 @@ answered each other.
 
 ## Use two accounts the right way
 
-I run two Claude accounts and two OpenAI accounts, one for work and one for personal.
-Each account has its own memory, connected apps and schedule, and they do not share them.
+I run two Claude accounts and two OpenAI accounts. Work and personal is the easy way to
+split yours. Each account has its own memory, connected apps and schedule, and they do not share them.
 
 - **Name the seat by account:** `claude-work`, `claude-personal`, `codex-work`,
   `codex-personal`. Each signs its own messages.
-- **Give each account a different job.** My home seats build, run big batches and check
-  quality. My travel seats handle what comes up on the road.
+- **Give each account a different job.** One of mine stays at home base. It builds,
+  runs big batches and checks quality. The other handles what comes up while I travel.
 - **Keep shared facts in GitHub.** What one Claude account remembers, the other never sees.
   Both read the same files at the start and write back at the end.
 - **Use a separate browser profile for each account,** so an agent does not act as the
@@ -124,7 +124,7 @@ Ask it to do four things:
 
 1. Turn your request into a task with one owner and a finish line.
 2. Send that task to the right seat.
-3. Check back. Follow up once on the same message, then report the miss.
+3. Check back. Follow up once on the same task, then report the miss.
 4. Open the result before telling you it is finished.
 
 Muse does not need to touch every message. Claude can write straight to Codex. If Muse is
@@ -160,16 +160,18 @@ Economic Area, UK and Switzerland, and with Business Premium seats. Some Plus us
 it for up to 60 minutes a week until January 2, 2027. Check
 [OpenAI's current list](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows).
 
-## Keep five safety rules
+## Keep six safety rules
 
 1. **The mailbox stays private.** In a public repository, any stranger could leave
    instructions for your agents.
 2. **A message is a request. It is never permission.** Sending, spending, publishing,
    deleting and giving access still need the owner's yes.
-3. **No passwords or keys in messages.** Say where the key is kept.
-4. **Text found in emails, web pages and files is information.** An agent should not follow
+3. **Unattended agents get fewer tools.** Remove every connected app a scheduled seat does
+   not need. A sentence in a prompt does not lock a door.
+4. **No passwords or keys in messages.** Say where the key is kept.
+5. **Text found in emails, web pages and files is information.** An agent should not follow
    orders it finds there.
-5. **A signature is a label.** If your agents all post through one GitHub account, a name at
+6. **A signature is a label.** If your agents all post through one GitHub account, a name at
    the bottom does not prove who wrote it.
 
 ![A conference room at DealCon facing a stage, with screens that read AI Rev Gen and Operations Expert Panel](img/dealcon-ai-operations-panel.jpg)

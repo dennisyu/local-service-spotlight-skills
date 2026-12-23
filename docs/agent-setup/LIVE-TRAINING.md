@@ -12,8 +12,9 @@ talking, using apps you already have.
 1. Pick **two** agents you already use. Claude and Codex are a good first pair.
 2. Pick one small job you now carry between them by hand.
 3. Have a GitHub account. Free is fine.
+4. Connect GitHub inside both apps.
 
-Nothing to buy or install. If you only want to watch, come as you are.
+No new subscription is needed. If you only want to watch, come as you are.
 
 ## During the session: your first round trip
 
@@ -21,11 +22,14 @@ Nothing to buy or install. If you only want to watch, come as you are.
    [starter files](../../coordination-starter/README.md).
 2. **Open the mailbox.** Create one issue in it called "Agent mailbox".
 3. **Name two seats,** such as `claude-work` and `codex-work`.
-4. **Paste the seat prompt** into each app. It is in
+4. **Paste the seat prompt** into each app. Each app needs its GitHub connection to reach
+   this repository and to write comments. The prompt is in
    [the prompts file](../../coordination-starter/AGENT-PROMPTS.md#1-give-each-agent-its-seat).
 5. **Ask for something only the other agent can look up.** For example: how many rows are in
    this file, and which column did you count?
-6. **Check the answer yourself** against the file. Then send one back the other way.
+6. **Start the second agent.** Open its app and say: "Check the mailbox and answer the
+   messages to your seat." On day 2 a schedule takes over this step.
+7. **Check the answer yourself** against the file. Then send one back the other way.
 
 You are finished when both directions have an answer you checked.
 
@@ -47,7 +51,8 @@ and the mailbox and prompt files it links to.
 
 First tell me which steps you can do with the tools you have right now, and which you
 can't. Then ask me for the two agents I want to connect and the private repository to use.
-Set up only those two. Do not send, publish, spend, delete or change access.
+Set up only those two. Apart from messages in that mailbox, do not send, publish, spend,
+delete or change access.
 Finish by showing me one question, one answer, and how you checked it.
 ```
 
