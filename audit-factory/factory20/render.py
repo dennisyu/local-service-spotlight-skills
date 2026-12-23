@@ -81,12 +81,19 @@ class Ctx:
             d0 = _dt.date.today()
         out = []
         for a in self.audit.get("actions", []):
+            if str(a.get("state", "")).upper() in ("COMPLETE", "VERIFIED"):
+                continue  # the plan chart shows open work only; finished actions are reported in the text
             try:
                 due = (_dt.date.fromisoformat(str(a.get("due"))[:10]) - d0).days
             except ValueError:
                 due = int(a.get("window") or 30)
             win = int(a.get("window") or (7 if due <= 7 else 30 if due <= 30 else 60 if due <= 60 else 90))
             startd = {7: 0, 30: 7, 60: 30, 90: 60}.get(win, 0)
+            if a.get("start"):  # an explicit start date beats the window's default bucket start
+                try:
+                    startd = max(0, min((_dt.date.fromisoformat(str(a["start"])[:10]) - d0).days, due))
+                except ValueError:
+                    pass
             lane = (a.get("function") or "Owner").split("(")[0].strip()[:22]
             out.append({"id": a.get("id"), "lane": lane, "start": startd, "end": max(due, startd + 4),
                         "executor": a.get("executor", ""), "due": max(due, 0)})
@@ -165,9 +172,9 @@ def _receipt_blocks(a: dict, ledger: Ledger | None) -> list[dict]:
         short = {"INDEPENDENTLY-CORROBORATED": "independent", "FIRM-UNATTRIBUTED": "firm, unattributed"}
         items = [{"label": short.get(k, k.replace("-", " ").lower()), "value": v} for k, v in
                  sorted(st["by_class"].items(), key=lambda x: -x[1])]
-        blocks.append({"type": "bars", "span": 6, "title": f"Evidence ledger — {st['evidence']} rows by class",
+        blocks.append({"type": "bars", "span": 6, "title": f"Evidence ledger — {st['evidence']:,} rows by class",
                        "items": items,
-                       "caption": f"Kept beside the ledger, not counted in the {st['evidence']}: {st['ambiguous']} namesake rows, "
+                       "caption": f"Kept beside the ledger, not counted in the {st['evidence']:,}: {st['ambiguous']} namesake rows, "
                                   f"{st['conflicts']} conflict groups, {st['unknowns']} named unknowns."})
         # five most-cited facts: what a stranger should check first
         counts: dict[str, int] = {}
@@ -222,7 +229,7 @@ h1.hl { font: 800 26.5px/1.08 "Inter Display", Inter, sans-serif; letter-spacing
 .prose p { margin: 0 0 6px; font-size: 10.6px; line-height: 1.5 }
 .mut { color: var(--muted) }
 .chips { display: inline }
-.ev, .act { display: inline-block; font: 600 7.5px/1.35 "DejaVu Sans Mono", monospace; padding: 0 3px; margin: 1px 2px 0 0; border: 1px solid #c9ccd3; border-radius: 3px; color: #343a46; text-decoration: none; background: #fafafa }
+.ev, .act { display: inline-block; white-space: nowrap; font: 600 7.5px/1.35 "DejaVu Sans Mono", monospace; padding: 0 3px; margin: 1px 2px 0 0; border: 1px solid #c9ccd3; border-radius: 3px; color: #343a46; text-decoration: none; background: #fafafa }
 a.ev { color: #1d4ed8; border-color: #b8c6ef; background: #f3f6fe }
 .act { background: var(--accent); border-color: var(--accent); color: #111 }
 .badge { display: inline-block; font: 800 6.8px/1 Inter; letter-spacing: .08em; padding: 3px 5px; border-radius: 3px }

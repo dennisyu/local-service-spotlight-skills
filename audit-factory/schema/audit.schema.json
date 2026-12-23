@@ -101,7 +101,8 @@
         "acceptance_test": {"type": "string", "minLength": 12},
         "state": {"enum": ["PROPOSED", "STAGED", "APPROVED", "IN PROGRESS", "BLOCKED", "COMPLETE", "VERIFIED"]},
         "executor": {"enum": ["AGENT", "AGENT_AFTER_APPROVAL", "HUMAN"]},
-        "window": {"enum": ["7", "30", "60", "90", 7, 30, 60, 90]}
+        "window": {"enum": ["7", "30", "60", "90", 7, 30, 60, 90]},
+        "start": {"type": "string", "format": "date", "description": "Optional start date; the plan chart draws the bar from here instead of the window's default start"}
       }
     }
   }

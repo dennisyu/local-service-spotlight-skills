@@ -534,6 +534,49 @@ class PipelineTests(unittest.TestCase):
             self.assertFalse(any("deepseek" in m for m in models), models)
 
 
+class PlanAndChipTests(unittest.TestCase):
+    """2026-12-23 (Kyle Roof v3): finished actions drew bars, a 7-day test drew a month-long bar,
+    evidence chips broke at the hyphen, and quadrant labels could not be moved off the divider."""
+
+    def _ctx(self, actions, start="2027-01-04"):
+        a = copy.deepcopy(AUDIT)
+        a["meta"]["plan_start"] = start
+        a["actions"] = actions
+        return render.Ctx(a, LEDGER, DEMO)
+
+    def _act(self, i, due, **kw):
+        return dict({"id": i, "action": "x", "function": "Web", "due": due, "window": "60", "executor": "AGENT_AFTER_APPROVAL",
+                     "state": "PROPOSED"}, **kw)
+
+    def test_finished_actions_are_not_bars(self):
+        ids = [p["id"] for p in self._ctx([self._act("A1", "2026-11-14", state="COMPLETE"),
+                                           self._act("A2", "2026-11-12", state="VERIFIED"),
+                                           self._act("A3", "2027-02-01")]).plan_items()]
+        self.assertEqual(ids, ["A3"])
+
+    def test_explicit_start_beats_the_window_bucket(self):
+        it = self._ctx([self._act("A20", "2027-03-06", start="2027-02-27")]).plan_items()[0]
+        self.assertEqual((it["start"], it["end"]), (54, 61))
+        it = self._ctx([self._act("A20", "2027-03-06")]).plan_items()[0]
+        self.assertEqual(it["start"], 30)
+
+    def test_start_after_due_is_clamped(self):
+        it = self._ctx([self._act("A9", "2027-01-20", start="2027-03-01")]).plan_items()[0]
+        self.assertLessEqual(it["start"], it["due"])
+
+    def test_chips_never_wrap(self):
+        self.assertRegex(render.CSS, r"\.ev, \.act \{[^}]*white-space: nowrap")
+
+    def test_matrix_label_side_override(self):
+        from factory20 import components as C
+        b = {"type": "matrix", "span": 6, "quadrants": ["A", "B", "C", "D"],
+             "points": [{"label": "Left label", "x": 0.3, "y": 0.5, "side": "left"},
+                        {"label": "Auto label", "x": 0.3, "y": 0.4}]}
+        svg = C.matrix(b, self._ctx([]))
+        self.assertIn('text-anchor="end">Left label', svg)
+        self.assertIn('text-anchor="start">Auto label', svg)
+
+
 class SchemaTests(unittest.TestCase):
     @unittest.skipUnless(importlib.util.find_spec("jsonschema"), "jsonschema not installed")
     def test_demo_matches_schema(self):
