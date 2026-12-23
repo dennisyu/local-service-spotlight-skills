@@ -8,6 +8,8 @@ you already have; a second subscription is not required for the first exercise.
 | You need | Start here | Proof to keep |
 |---|---|---|
 | Understand the system | [Current company guide](https://dennisyu.com/how-agents-run-the-company/) | Task owner, permissions and acceptance criteria |
+| Get two or more agents to ask and answer each other | [Get your AI agents to talk to each other](docs/agent-setup/AGENT-TEAM.md) | A checked answer in each direction |
+| Follow up after a live training | [One-page training guide](docs/agent-setup/LIVE-TRAINING.md) | Your first round trip |
 | Create your own workspace | [Starter files](coordination-starter/README.md) | Your workspace location and source revision |
 | Let another agent continue | Steps 3–5 below | Receiver read of the exact artifact revision |
 | Test real-time delivery to a private agent service | [GitHub and Cloudflare Tunnel for AI agent handoffs](coordination-starter/COORDINATION.md#github-and-cloudflare-tunnel-for-ai-agent-handoffs) | Receiver acknowledgment, exact result and sender readback |
