@@ -3,9 +3,11 @@
 You watched the agents hand work to each other. This page helps you get your first two
 talking, using apps you already have.
 
-![Scan this code to open this page on your phone](img/live-training-qr.png)
-
 ![Dennis Yu teaching on the Affiliate World Dubai main stage](img/dennis-yu-affiliate-world-dubai.jpg)
+
+<img src="img/live-training-qr.png" width="150" alt="Scan this code to open this page on your phone">
+
+*On a computer? Scan this to keep the page on your phone.*
 
 ## Before the session
 
