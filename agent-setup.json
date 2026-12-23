@@ -1,12 +1,16 @@
 {
   "schema_version": 1,
   "title": "Dennis Yu's portable agent setup",
-  "version": "2026-10-29.1",
+  "version": "2026-12-23.1",
   "entrypoint": "START-HERE.md",
   "canonical_repository": "https://github.com/dennisyu/local-service-spotlight-skills",
   "source_revision": "Resolve the repository commit used; do not infer an installed version from this index.",
   "docs": [
     "START-HERE.md",
+    "docs/agent-setup/AGENT-TEAM.md",
+    "docs/agent-setup/LIVE-TRAINING.md",
+    "coordination-starter/MAILBOX.md",
+    "coordination-starter/AGENT-PROMPTS.md",
     "coordination-starter/COORDINATION.md",
     "HOW-KNOWLEDGE-PROPAGATES.md",
     "docs/agent-setup/LEARN-DO-TEACH.md",
