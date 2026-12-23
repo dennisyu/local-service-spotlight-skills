@@ -125,6 +125,13 @@ class MailboxTests(unittest.TestCase):
         self.assertEqual(self.follow_up()[0], 0)
         self.assertEqual([w["id"] for w in mb.waiting(self.gh.comments, "codex-work", open_too=True)], [3])
 
+    def test_finishing_the_original_closes_its_follow_up(self):
+        self.send()
+        self.follow_up()
+        self.gh.add(reply(1))
+        self.assertEqual(mb.waiting(self.gh.comments, "codex-work", open_too=True), [])
+        self.assertEqual(self.follow_up()[0], 2)
+
     def test_finished_test_can_run_again(self):
         self.gh.add(wake(task="mailbox-test"))
         self.gh.add(reply(1))
@@ -133,7 +140,7 @@ class MailboxTests(unittest.TestCase):
     def test_unreadable_messages_are_reported(self):
         bad = [wake().replace("(`claude-work`)", "claude-work"), wake(to="codex-wrk"),
                wake() + "\n\nSent from my phone", "```\n" + wake() + "\n```", reply(99),
-               "WAKE codex-work please look"]
+               "WAKE codex-work please look", "## Wake codex-work · Hi"]
         for body in bad:
             self.gh.add(body)
         self.gh.add("Ordinary note")

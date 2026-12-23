@@ -53,8 +53,8 @@ Silence tells the sender nothing.
 
 ## Follow up
 
-Send a new message with the **same task id**, and put what changed in it. The new message
-replaces the older one. With the script, add `--again`. Once a task is done, use a new id.
+Send a new message with the **same task id**, say what changed, and repeat the whole
+ask or link the first message. The new message replaces the older one. With the script, add `--again`. Once a task is done, use a new id.
 
 ## The script
 
