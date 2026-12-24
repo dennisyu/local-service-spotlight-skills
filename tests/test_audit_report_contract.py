@@ -156,10 +156,10 @@ class AuditContractTest(unittest.TestCase):
 
     def test_retired_claim_split_across_lines_is_still_found(self):
         with tempfile.TemporaryDirectory() as d:
-            root = Path(d); body = "He said he won Funeral Home\nof the year and had an eight-\nfigure exit. Public record:\nfinalist, 2023."
+            root = Path(d); body = "Lines removed: 'top award\nwinner' and 'best-\nselling author'. Public record:\nfinalist, 2023."
             (root/"audit.txt").write_text(body)
             manifest = {"expected_artifacts":["audit.txt"], "shared_facts":{"C9":{"revision":"r3","dependents":["audit.txt"],
-                        "required_text":"Public record: finalist, 2023.","retired_text":["funeral home of the year","eight-figure exit"]}},
+                        "required_text":"Public record: finalist, 2023.","retired_text":["top award winner","best-selling author"]}},
                         "artifacts":[{"path":"audit.txt","sha256":hashlib.sha256(body.encode()).hexdigest(),"shared_fact_revisions":{"C9":"r3"}}]}
             with self.assertRaisesRegex(AuditContractError,"retired claim C9 survived"): validate_batch(manifest,root)
             manifest["artifacts"][0]["retired_quote_allowance"] = {"C9":{"max_count":1,"reason":"quoted once as the line being retired"}}
