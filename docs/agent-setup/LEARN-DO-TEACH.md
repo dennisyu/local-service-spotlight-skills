@@ -76,6 +76,8 @@ fixture, a known bad fixture and, where useful, a separate reviewer-selected
 challenge. Keep semantic judgment, rights and runtime access as explicit review
 items when software does not verify them.
 
+For a worked operational example, see [Cut GitHub Actions costs without cutting checks](GITHUB-ACTIONS-COST.md).
+
 ## 5. Replay with a fresh operator
 
 Give another person or agent the published method, pinned inputs, permissions

@@ -8,8 +8,11 @@ you already have; a second subscription is not required for the first exercise.
 | You need | Start here | Proof to keep |
 |---|---|---|
 | Understand the system | [Current company guide](https://dennisyu.com/how-agents-run-the-company/) | Task owner, permissions and acceptance criteria |
+| Get two or more agents to ask and answer each other | [Get your AI agents to talk to each other](docs/agent-setup/AGENT-TEAM.md) | A checked answer in each direction |
+| Follow up after a live training | [One-page training guide](docs/agent-setup/LIVE-TRAINING.md) | Your first round trip |
 | Create your own workspace | [Starter files](coordination-starter/README.md) | Your workspace location and source revision |
 | Let another agent continue | Steps 3–5 below | Receiver read of the exact artifact revision |
+| Test real-time delivery to a private agent service | [GitHub and Cloudflare Tunnel for AI agent handoffs](coordination-starter/COORDINATION.md#github-and-cloudflare-tunnel-for-ai-agent-handoffs) | Receiver acknowledgment, exact result and sender readback |
 | Install skills in a supported product | [Illustrated installation guide](https://localservicespotlight.com/install/) | Installed revision and fresh activation result |
 | Turn a lesson into a repeatable method | [Learn → Do → Teach](docs/agent-setup/LEARN-DO-TEACH.md) | Corrected procedure, negative test and cold replay |
 
@@ -270,6 +273,27 @@ See [GitHub's outside-collaborator guidance](https://docs.github.com/en/organiza
    standard. Retain runtime-specific activation receipts privately. Repeat the
    same checks for each newly connected person or agent instead of declaring all
    agents current from one successful run.
+
+## How many jobs can an agent run in parallel?
+
+**Source check: December 7, 2026.** Count the right thing: running jobs at the
+same time, subagents within one job, and enabled schedules are different limits.
+Plan, rollout, interface and usage limits can affect the capacity you actually see.
+
+| Surface | What the vendor documents | What to verify locally |
+|---|---|---|
+| Gemini Apps, Tasks | [Google documents up to 15 simultaneously running tasks](https://support.google.com/gemini/answer/17094710) for [eligible **personal** Google Accounts](https://support.google.com/gemini/answer/17094507), not work or school accounts. Eligibility depends on region and app, and requires age 18+ and History on. Scheduled runs don't start while all 15 are occupied. [Enabled task schedules](https://support.google.com/gemini/answer/17094710) are a separate limit: 50 on AI Pro/Ultra, 10 on AI Plus/free where available. [Chat scheduled actions](https://support.google.com/gemini/answer/16316416) and compute-based usage have separate limits. | On an eligible personal account, check for Task mode and verify actual overlap in the task status view. Don't infer company Workspace access or tested capacity from the published cap. |
+| Cursor 2.0 editor release | [Cursor's release notes](https://cursor.com/changelog/2-0) advertised up to eight agents for one prompt. That is a versioned editor feature, not a capacity claim for current cloud runs. | Check your current editor version, execution mode and pricing before scaling. |
+| Meta Muse Spark | [Meta describes parallel subagents](https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/). This announcement does not provide a numeric cap for Meta Muse Spark or measure any separately named team agent. | Record observed overlap, or mark the number unknown. |
+
+**Learn → Do → Teach; Content → Checklist → Software.** Learn by checking the
+exact product and vendor docs. Do two harmless, independent jobs with separate
+outputs; record overlapping start/end times and verify both outputs. A queued job
+or enabled schedule does not prove overlap. Teach the smallest reliable test in
+the [existing guide](https://dennisyu.com/how-agents-run-the-company/the-bench/):
+what worked, the constraints and one failure case. Turn it into a checklist and
+then a repeatable check where supported. Keep actual account receipts and private
+inputs in your team's own record; publish dated findings, not private evidence.
 
 ## Problems and recovery
 
