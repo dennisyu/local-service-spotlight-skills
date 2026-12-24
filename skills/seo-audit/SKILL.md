@@ -1249,6 +1249,18 @@ Before writing or reviewing an article, open the current [Article Guidelines](ht
   links in the article body; a catalog listing or sitewide footer is insufficient.
   One topic keeps one owner across our sites. Do not mass-add unrelated links or
   use a quota to turn every provider citation into an internal link.
+- **When checking coverage across pages, start with the existing Asset Tracker.** Match each
+  subject by name, aliases and a second identifying fact. Use the canonical registry for
+  concept ownership and the Task Library for recipes. In the private work record, prioritize
+  active clients, team members, figureheads, friends and their companies alongside
+  revenue-driving subjects and topics the business wants to teach. A dated source and a specific reader need
+  determine which page to improve first among equally valuable subjects. Preserve a place in
+  the inventory for lower-priority people, places, objects and topics.
+- **Show what someone actually did.** Connect a dated firsthand artifact to the contributor,
+  the action or decision and the observed result or lesson. A recording timecode, a job photo
+  or a deliverable revision lets a reviewer check the claim. Use only the portion permitted
+  for that site. Keep relationship status, permissions and unpublished evidence in the
+  private inventory. A missing source stays an open gap with the owning function.
 - **Keep primary citations and execution links when they do a different job.**
   A provider's API reference can substantiate a technical claim; its download or
   sign-in page can be the required action. Label those links by their purpose
@@ -1336,6 +1348,18 @@ entity-linking preflight and a live link audit.
 - **Every page means every page.** The former prose/policy exemption is removed
   by Dennis's 2026-09-05 instruction. A short policy can use a concise diagram
   explaining its actual process. Do not invent a person or pad a page with stock.
+- **Standing rule, reaffirmed (Dennis 2026-11-26 t1506u): "We always want to
+  have a visual item above the fold."** Every published article or page needs
+  at least one qualifying visual in the first desktop (1280x800) and mobile
+  (390x844) screen without scrolling: a real photograph, a chart or diagram
+  built from real data, or a verified video embed. Stock, AI-generated or
+  decorative imagery never qualifies. This applies retroactively to every
+  article already published, not just new ones: audit, then fix by moving an
+  existing on-page visual up, reusing an image already published on the same
+  domain (with a hash receipt), or building a real-data diagram. Respect
+  PHOTO-TAKEDOWNS and never add a new identifiable-person photo without source
+  and permission. Publish the fix on the owner's own sites without asking and
+  QA after go-live (Dennis 2026-11-26 t1505u).
 - **Keep media invited and silent during QA.** First paint must not autoplay.
   YouTube uses youtube-nocookie.com, rel=0, cc_load_policy=1 and a page-language
   cc_lang_pref. A click-to-play poster counts only when the real relevant image
@@ -1802,7 +1826,16 @@ Use these terms to choose the setup your business needs. Start with one guide an
 
 - **Before asking for another login, test the access already authorized for this
   task.** Check an existing connector, then the intended signed-in browser profile
-  through a supported bridge. Repeated provisioning wastes the user's time.
+  through a supported bridge. Renew an expired session through its supported
+  provider before escalating. Repeated provisioning wastes the user's time.
+- **After the user says they signed in, verify current access and resume.** An
+  earlier timed-out prompt is not evidence that this return failed. Browser and
+  CLI/SDK access are separate: use a supported same-account session/provider
+  bridge when the browser is authenticated but programmatic credentials expired.
+- Keep provider-managed refresh and persistent session caches when permitted.
+  Do not log out, clear working sessions, create a new profile or request login
+  on each task. Do not add a keep-alive job or alter security settings as a
+  workaround. Respect explicit logout and isolation requirements.
 - Identify the executing app, device or cloud computer, browser profile and account.
   A model name is not an access environment. An installed skill is not a connection,
   and a connected browser is not proof that the target site is signed in.
@@ -1813,9 +1846,15 @@ Use these terms to choose the setup your business needs. Start with one guide an
   for it again merely because the model changed. Authentication does not authorize
   new actions; honor fresh platform consent, MFA, passkeys, CAPTCHA and access limits.
   Silence never supplies missing approval.
+- Complete authorized renewal and ordinary sign-in navigation yourself. Ask only
+  for an actual remaining human verification/consent step; never answer that step
+  for the user. Keep one existing authentication owner and handoff across agents.
 - Verify one harmless read in the intended account and record only non-secret access
   metadata in the existing private register. Report installed, connected, signed-in
   and tested states separately. A successful site does not prove every site works.
+- Preserve pre-credential gates, original operation receipts and unknown outcomes.
+  Renewed authentication does not clear a STOP, authorize another send, reset a
+  counter, change principals or grant additional access.
 - Publish the procedure and supported capability limits, never the user's access
   inventory. Use `reuse-agent-access` for the full workflow when that skill is installed.
 
@@ -2325,3 +2364,38 @@ No honest regex can trace where a claim first appeared or decide whether a quote
 retired. Enforce this rule in `evidence-verification`, in the audit acceptance tests and in the
 batch retired-claim check. Reviewers judge the framing.
 <!-- shared-rule:our-own-copy-is-never-a-source:end -->
+
+<!-- shared-rule:positive-mentions-leaderboards-are-verifiable:start -->
+## Positive-mentions leaderboards must be recountable and source-backed
+
+### Pin the question and the counting rule
+
+- Freeze the subject roster, source window, snapshot date and exact eligible record classes. Rank a defined public index, not a person's inherent reputation, expertise or commercial success.
+- Our own display is not independent corroboration. Trace a statement to its attributable original or clearly label a copy; do not put an unverified copied statement in a verified-original count. Apply [the original-evidence rule](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/standards/our-own-copy-is-never-a-source.md).
+- Each displayed count must equal the eligible source records visible on the linked person's proof page. A generic bio, private spreadsheet or examples-only gallery cannot substantiate a larger public number. Keep private inventory totals separate and do not leak confidential relationships or source material.
+- Count a source statement once. Reposts, quote cards, clip versions and repeat placements do not create new endorsements. Preserve stable IDs, aliases and correction history. Separate personal credit from joint/group praise, company-wide reviews, appearances and unresolved candidates.
+- Ties share a rank; specify whether subsequent ranks use competition or dense ranking. A secondary alphabetical display does not break the tie. Zero means no eligible item in this snapshot. UNKNOWN and missing coverage are not zero. Keep source publication date and date first added to the index separate; an older statement indexed this month is not a new statement this month.
+
+### Keep each statement beside its actual source
+
+- Verify who praised whom, exact words or factual reference, source identity, date and expected destination. Resolve namesakes before public use. Label attributed copies, excerpts, platform-login requirements and unavailable originals honestly.
+- A featured mention keeps the speaker's name, relevant role/profile and authentic portrait or permitted source-media presentation together on desktop and mobile. Identify an unnamed organization as an organization; never invent its human speaker.
+- Record the actual source and destination-specific basis for image/quote/media reuse. Apply current photo provenance, per-domain published-byte reuse and takedown rules. Public availability alone grants no new photo, edit, advertising or endorsement rights.
+- A company logo identifies an evidenced affiliation. Personal praise does not become a corporate endorsement, sponsorship, client or partner relationship merely because its logo appears nearby.
+- Original social/video embeds must identify and load the expected source, with a descriptive original link and a usable blocked-embed fallback. No automatic or audible playback. Distinguish source metadata/caption checks from actual recording review. Keep current player and caption rules.
+- Quote-card backgrounds follow their own production rule for a genuine photo/frame of both people. A profile avatar, designed thumbnail and quote-card background are different assets; do not mislabel or fabricate them.
+
+### Review and release the exact edition
+
+- Preserve the maintained Article Guidelines: specific reader/result/source brief, existing canonical topic, first-mention entity links, useful first-screen visual, accessible navigation, source-based writing and explicit next step.
+- Recompute counts and ranks from the same eligible IDs, inspect every required person-page destination, and review every flagged identity/deduplication/source issue. A public source-reference list is not a list of approved paid testimonials.
+- Item Who / Where / What scores, the person's mention count and the article-quality grade are separate measures. Missing score components stay unscored. A higher authority score grants no reuse, publishing or spend permission.
+- Bind independent content/privacy and design review to the exact final data, media and rendered pages. Test ordinary anonymous desktop and mobile first paint, links, actual media, keyboard use and JavaScript-disabled/delayed behavior. Preserve the preimage and authorized rollback.
+- Fix defects in the authoritative source, regenerate affected outputs and retest. A material change reopens affected reviews. No A from an unresolved material defect, required unknown, private disclosure, broken primary proof path or missing independent review. Numeric report-quality acceptance additionally follows its current profile and real calibration; do not invent a score or change weights to pass.
+- Verify actual authorized publication separately from source approval, save success or image upload. Record the served content/counts, canonical, expected destinations and render evidence. Published standards, agent receipt, installed instructions, source execution and business results remain separate.
+- After the accepted edition is live, hand the same versioned method and artifacts to the next agent. Require its actual source read and a checked scoped exercise. A sent handoff does not prove adoption. This rule creates no new collector, timer, source access or ad budget.
+
+These are editorial verification requirements. Source copies alone do not certify identities, media rights, review independence, a working published page or receiver adoption; no honest keyword-only machine check can decide those judgments.
+
+The maintained [positive-mentions recipe](https://blitzmetrics.com/how-to-collect-organize-positive-mentions-to-build-authority/) owns collection and item verification. [Article Guidelines](https://localservicespotlight.com/article-guidelines/) owns editorial review. The current photo/provenance and publishing rules remain mandatory.
+<!-- shared-rule:positive-mentions-leaderboards-are-verifiable:end -->

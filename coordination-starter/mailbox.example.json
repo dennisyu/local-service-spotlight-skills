@@ -1,0 +1,11 @@
+{
+  "repo": "your-org/your-private-workspace",
+  "issue": 1,
+  "seats": [
+    {"id": "muse-pm", "name": "Muse", "job": "Project manager: assigns, follows up, reports"},
+    {"id": "claude-work", "name": "Claude, work account", "job": "Writing, judgment, review"},
+    {"id": "claude-personal", "name": "Claude, personal account", "job": "Personal projects, second reader"},
+    {"id": "codex-work", "name": "Codex, work account", "job": "Builds and tests"},
+    {"id": "codex-personal", "name": "Codex, personal account", "job": "Checks what the other Codex built"}
+  ]
+}

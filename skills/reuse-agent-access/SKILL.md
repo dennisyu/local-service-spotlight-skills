@@ -1,18 +1,18 @@
 ---
 name: reuse-agent-access
-description: Reduce repeated sign-ins when setting up agents or moving work between AI apps. Discover and verify existing authorized connectors and browser sessions, use supported import or secure login only when needed, and publish reusable instructions without exposing credentials.
+description: Reuse and renew authorized browser, CLI and SDK sessions before asking for another login. Verify the intended account, resume after completed sign-in, and request only a genuinely missing human step without exposing credentials.
 ---
 
 # Reuse agent access
 
-Use this when your AI helpers keep asking you to sign in again. Find a working
-connection they can already use, then test it before asking for more access.
+Use this when your AI helpers keep asking you to sign in again. Reuse a working
+connection or renew its existing session before asking the user to sign in.
 This is the access step before a task runs; it does not grant permission to send,
 publish, purchase, delete or change account roles.
 
 ```mermaid
 flowchart LR
-    A[Identify app, device and account] --> B[Existing authorized connector]
+    A[Identify app, device and account] --> B[Existing access and supported renewal]
     B -->|Unavailable| C[Supported bridge to signed-in browser]
     C -->|Unavailable| D[Native import if supported and authorized]
     D -->|Unavailable| E[Secure login in persistent session]
@@ -47,7 +47,8 @@ documentation as a dated observation, without generalizing one build to everyone
 1. **Existing connector.** Try a harmless authorized read using an available app
    connector, API or CLI. Verify intended account and sufficient scope without
    revealing credentials. A missing connector in one chat does not prove it is
-   unavailable in every runtime.
+   unavailable in every runtime. An expired token calls for supported renewal of
+   this same session/provider, not an immediate request for another login.
 2. **Existing browser session.** Select the intended browser and profile through
    the app's supported extension or bridge. Open a task-specific tab or group.
    Confirm the site's non-secret account identity and perform a harmless read.
@@ -61,6 +62,38 @@ documentation as a dated observation, without generalizing one build to everyone
    own session, use its secure login form, password-manager interface or human
    takeover. Keep that session for later work when supported. Present the exact
    remaining login/consent action once, then resume after completion.
+
+## Reuse completed sign-in and renew sessions
+
+Marker: `SESSION-REUSE-AND-RENEWAL-20261213`.
+
+- **A user return is a reason to verify and resume.** When the user says they
+  signed in, test the current intended session. An earlier expired callback,
+  closed prompt, app restart or model change does not establish that the new
+  sign-in failed. Do not ask them to repeat it without a fresh service result.
+- **Browser and programmatic access are separate.** If the intended browser is
+  signed in but its CLI/SDK credentials expired, use that service's supported
+  same-account login/provider bridge. Do not start another browser sign-in,
+  copy cookies, dump tokens or substitute another principal. For AWS, read
+  [AWS session renewal](references/aws-sessions.md).
+- **Let supported providers do routine renewal.** Use the existing refresh token,
+  login cache, credential provider or approved secure sign-in interface. Keep
+  persistent sessions when the environment permits; do not log out, clear their
+  cache, create a fresh profile or call login on every task. Respect explicit
+  logout/isolation requirements. Do not add a keep-alive job or change security
+  settings to extend a session.
+- **Ask only for the actual missing human step.** Complete authorized sign-in
+  navigation and existing-session selection yourself. Ask once when the service
+  actually requires fresh human verification or consent and authorized renewal
+  cannot complete it. One owner maintains the handoff; other agents reuse that
+  status instead of opening duplicate prompts. If it expires, verify current
+  access again before arranging another challenge with the user present.
+- **Resume the preserved task, not a failed effect.** Verify the intended account
+  with a harmless read inside any required pre-credential/proof gate. Recheck the
+  caller/provider before effects. Authentication renewal neither clears an
+  operation's STOP nor retries an unknown command, resets a budget, changes an
+  identity or expands permission. Continue independent authorized work while a
+  genuine human-only step waits.
 
 Check each materially different route once. If the same failure remains, record
 the actual error, required human or owning function, next action and review date;
@@ -78,6 +111,8 @@ browser profiles, request the same login, or reinstall tools without new evidenc
 - Prior consent persists only within its actual scope. A new vendor, destination,
   permission scope or sensitive operation may need consent; a changed model name
   alone does not. Never automate a human approval or MFA/passkey/CAPTCHA challenge.
+  This does not prohibit supported token renewal, active-session reuse or routine
+  sign-in navigation that requires no fresh human verification or consent.
 - Give simultaneous agents separate task tabs. Do not navigate, sign out, close
   or modify another agent's or the user's working tab. Separate tabs share account
   state; they are not security isolation. Use separate supported profiles/accounts
@@ -99,6 +134,7 @@ Record:
 | Service / scope | Domain and the operation already authorized |
 | Status | DISCOVERED, CONNECTED, AUTHENTICATED, VERIFIED_READ, or NEEDS_USER_ACTION |
 | Last verified | Timestamp with timezone, harmless check and redacted result |
+| Renewal | Supported method, last successful renewal and expiry if exposed; no tokens |
 | Next action | Only if unresolved: exact action, responsible function/user and review date |
 
 CONNECTED means the tool reaches its endpoint. AUTHENTICATED means the intended
@@ -787,6 +823,18 @@ Before writing or reviewing an article, open the current [Article Guidelines](ht
   links in the article body; a catalog listing or sitewide footer is insufficient.
   One topic keeps one owner across our sites. Do not mass-add unrelated links or
   use a quota to turn every provider citation into an internal link.
+- **When checking coverage across pages, start with the existing Asset Tracker.** Match each
+  subject by name, aliases and a second identifying fact. Use the canonical registry for
+  concept ownership and the Task Library for recipes. In the private work record, prioritize
+  active clients, team members, figureheads, friends and their companies alongside
+  revenue-driving subjects and topics the business wants to teach. A dated source and a specific reader need
+  determine which page to improve first among equally valuable subjects. Preserve a place in
+  the inventory for lower-priority people, places, objects and topics.
+- **Show what someone actually did.** Connect a dated firsthand artifact to the contributor,
+  the action or decision and the observed result or lesson. A recording timecode, a job photo
+  or a deliverable revision lets a reviewer check the claim. Use only the portion permitted
+  for that site. Keep relationship status, permissions and unpublished evidence in the
+  private inventory. A missing source stays an open gap with the owning function.
 - **Keep primary citations and execution links when they do a different job.**
   A provider's API reference can substantiate a technical claim; its download or
   sign-in page can be the required action. Label those links by their purpose
@@ -932,7 +980,16 @@ entity-linking preflight and a live link audit.
 
 - **Before asking for another login, test the access already authorized for this
   task.** Check an existing connector, then the intended signed-in browser profile
-  through a supported bridge. Repeated provisioning wastes the user's time.
+  through a supported bridge. Renew an expired session through its supported
+  provider before escalating. Repeated provisioning wastes the user's time.
+- **After the user says they signed in, verify current access and resume.** An
+  earlier timed-out prompt is not evidence that this return failed. Browser and
+  CLI/SDK access are separate: use a supported same-account session/provider
+  bridge when the browser is authenticated but programmatic credentials expired.
+- Keep provider-managed refresh and persistent session caches when permitted.
+  Do not log out, clear working sessions, create a new profile or request login
+  on each task. Do not add a keep-alive job or alter security settings as a
+  workaround. Respect explicit logout and isolation requirements.
 - Identify the executing app, device or cloud computer, browser profile and account.
   A model name is not an access environment. An installed skill is not a connection,
   and a connected browser is not proof that the target site is signed in.
@@ -943,9 +1000,15 @@ entity-linking preflight and a live link audit.
   for it again merely because the model changed. Authentication does not authorize
   new actions; honor fresh platform consent, MFA, passkeys, CAPTCHA and access limits.
   Silence never supplies missing approval.
+- Complete authorized renewal and ordinary sign-in navigation yourself. Ask only
+  for an actual remaining human verification/consent step; never answer that step
+  for the user. Keep one existing authentication owner and handoff across agents.
 - Verify one harmless read in the intended account and record only non-secret access
   metadata in the existing private register. Report installed, connected, signed-in
   and tested states separately. A successful site does not prove every site works.
+- Preserve pre-credential gates, original operation receipts and unknown outcomes.
+  Renewed authentication does not clear a STOP, authorize another send, reset a
+  counter, change principals or grant additional access.
 - Publish the procedure and supported capability limits, never the user's access
   inventory. Use `reuse-agent-access` for the full workflow when that skill is installed.
 
@@ -1088,6 +1151,18 @@ Use these terms to choose the setup your business needs. Start with one guide an
 - **Every page means every page.** The former prose/policy exemption is removed
   by Dennis's 2026-09-05 instruction. A short policy can use a concise diagram
   explaining its actual process. Do not invent a person or pad a page with stock.
+- **Standing rule, reaffirmed (Dennis 2026-11-26 t1506u): "We always want to
+  have a visual item above the fold."** Every published article or page needs
+  at least one qualifying visual in the first desktop (1280x800) and mobile
+  (390x844) screen without scrolling: a real photograph, a chart or diagram
+  built from real data, or a verified video embed. Stock, AI-generated or
+  decorative imagery never qualifies. This applies retroactively to every
+  article already published, not just new ones: audit, then fix by moving an
+  existing on-page visual up, reusing an image already published on the same
+  domain (with a hash receipt), or building a real-data diagram. Respect
+  PHOTO-TAKEDOWNS and never add a new identifiable-person photo without source
+  and permission. Publish the fix on the owner's own sites without asking and
+  QA after go-live (Dennis 2026-11-26 t1505u).
 - **Keep media invited and silent during QA.** First paint must not autoplay.
   YouTube uses youtube-nocookie.com, rel=0, cc_load_policy=1 and a page-language
   cc_lang_pref. A click-to-play poster counts only when the real relevant image
@@ -1640,6 +1715,7 @@ These are not repeated here because they govern published pages rather than agen
 - **Nothing plays at the visitor uninvited** (`nothing-plays-uninvited`)
 - **Order proof by authority, strongest first** (`order-proof-by-authority`)
 - **A photograph has to earn full bleed** (`photo-earns-full-bleed`)
+- **Positive-mentions leaderboards must be recountable and source-backed** (`positive-mentions-leaderboards-are-verifiable`)
 - **Show the moment, not the resume** (`show-the-moment-not-the-resume`)
 - **Every URL we say out loud resolves** (`spoken-urls-must-resolve`)
 <!-- shared-rule-index:end -->

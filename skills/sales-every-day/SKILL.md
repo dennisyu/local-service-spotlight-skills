@@ -682,6 +682,18 @@ Before writing or reviewing an article, open the current [Article Guidelines](ht
   links in the article body; a catalog listing or sitewide footer is insufficient.
   One topic keeps one owner across our sites. Do not mass-add unrelated links or
   use a quota to turn every provider citation into an internal link.
+- **When checking coverage across pages, start with the existing Asset Tracker.** Match each
+  subject by name, aliases and a second identifying fact. Use the canonical registry for
+  concept ownership and the Task Library for recipes. In the private work record, prioritize
+  active clients, team members, figureheads, friends and their companies alongside
+  revenue-driving subjects and topics the business wants to teach. A dated source and a specific reader need
+  determine which page to improve first among equally valuable subjects. Preserve a place in
+  the inventory for lower-priority people, places, objects and topics.
+- **Show what someone actually did.** Connect a dated firsthand artifact to the contributor,
+  the action or decision and the observed result or lesson. A recording timecode, a job photo
+  or a deliverable revision lets a reviewer check the claim. Use only the portion permitted
+  for that site. Keep relationship status, permissions and unpublished evidence in the
+  private inventory. A missing source stays an open gap with the owning function.
 - **Keep primary citations and execution links when they do a different job.**
   A provider's API reference can substantiate a technical claim; its download or
   sign-in page can be the required action. Label those links by their purpose
@@ -769,6 +781,18 @@ entity-linking preflight and a live link audit.
 - **Every page means every page.** The former prose/policy exemption is removed
   by Dennis's 2026-09-05 instruction. A short policy can use a concise diagram
   explaining its actual process. Do not invent a person or pad a page with stock.
+- **Standing rule, reaffirmed (Dennis 2026-11-26 t1506u): "We always want to
+  have a visual item above the fold."** Every published article or page needs
+  at least one qualifying visual in the first desktop (1280x800) and mobile
+  (390x844) screen without scrolling: a real photograph, a chart or diagram
+  built from real data, or a verified video embed. Stock, AI-generated or
+  decorative imagery never qualifies. This applies retroactively to every
+  article already published, not just new ones: audit, then fix by moving an
+  existing on-page visual up, reusing an image already published on the same
+  domain (with a hash receipt), or building a real-data diagram. Respect
+  PHOTO-TAKEDOWNS and never add a new identifiable-person photo without source
+  and permission. Publish the fix on the owner's own sites without asking and
+  QA after go-live (Dennis 2026-11-26 t1505u).
 - **Keep media invited and silent during QA.** First paint must not autoplay.
   YouTube uses youtube-nocookie.com, rel=0, cc_load_policy=1 and a page-language
   cc_lang_pref. A click-to-play poster counts only when the real relevant image
@@ -1048,7 +1072,16 @@ Use these terms to choose the setup your business needs. Start with one guide an
 
 - **Before asking for another login, test the access already authorized for this
   task.** Check an existing connector, then the intended signed-in browser profile
-  through a supported bridge. Repeated provisioning wastes the user's time.
+  through a supported bridge. Renew an expired session through its supported
+  provider before escalating. Repeated provisioning wastes the user's time.
+- **After the user says they signed in, verify current access and resume.** An
+  earlier timed-out prompt is not evidence that this return failed. Browser and
+  CLI/SDK access are separate: use a supported same-account session/provider
+  bridge when the browser is authenticated but programmatic credentials expired.
+- Keep provider-managed refresh and persistent session caches when permitted.
+  Do not log out, clear working sessions, create a new profile or request login
+  on each task. Do not add a keep-alive job or alter security settings as a
+  workaround. Respect explicit logout and isolation requirements.
 - Identify the executing app, device or cloud computer, browser profile and account.
   A model name is not an access environment. An installed skill is not a connection,
   and a connected browser is not proof that the target site is signed in.
@@ -1059,9 +1092,15 @@ Use these terms to choose the setup your business needs. Start with one guide an
   for it again merely because the model changed. Authentication does not authorize
   new actions; honor fresh platform consent, MFA, passkeys, CAPTCHA and access limits.
   Silence never supplies missing approval.
+- Complete authorized renewal and ordinary sign-in navigation yourself. Ask only
+  for an actual remaining human verification/consent step; never answer that step
+  for the user. Keep one existing authentication owner and handoff across agents.
 - Verify one harmless read in the intended account and record only non-secret access
   metadata in the existing private register. Report installed, connected, signed-in
   and tested states separately. A successful site does not prove every site works.
+- Preserve pre-credential gates, original operation receipts and unknown outcomes.
+  Renewed authentication does not clear a STOP, authorize another send, reset a
+  counter, change principals or grant additional access.
 - Publish the procedure and supported capability limits, never the user's access
   inventory. Use `reuse-agent-access` for the full workflow when that skill is installed.
 
@@ -1591,6 +1630,7 @@ These are not repeated here because they govern published pages rather than agen
 - **Nothing plays at the visitor uninvited** (`nothing-plays-uninvited`)
 - **Order proof by authority, strongest first** (`order-proof-by-authority`)
 - **A photograph has to earn full bleed** (`photo-earns-full-bleed`)
+- **Positive-mentions leaderboards must be recountable and source-backed** (`positive-mentions-leaderboards-are-verifiable`)
 - **Show the moment, not the resume** (`show-the-moment-not-the-resume`)
 - **Every URL we say out loud resolves** (`spoken-urls-must-resolve`)
 <!-- shared-rule-index:end -->
