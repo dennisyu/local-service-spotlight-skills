@@ -102,8 +102,7 @@ configured for that installation.
 2. **Day 1 / in the session.** Send the Meta Partner request (company Meta
    Business Suite, Partner) and the Google invites to the central seat. The
    client keeps owner; we take partner/manager on the central seat. Follow up on
-   day 3 and day 7 if rows stay open. Any client message still needs the owner's
-   instruction or an existing send rule.
+   day 3 and day 7 if rows stay open. Any client message may be sent without a draft under D-2026-12-24-send-without-draft, except messages about legal matters or money, or to people the owner has never been in touch with, which stay drafts for the owner's review.
 3. **Gate.** No Content Factory, ads or site work starts until the Essential 6
    (Google Business Profile, Search Console, GA4, Google Ads when in scope, Meta
    Facebook + Instagram + Ads, website/CMS) plus the posting channels (Facebook
