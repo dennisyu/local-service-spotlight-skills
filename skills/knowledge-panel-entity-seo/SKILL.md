@@ -67,8 +67,12 @@ for related public-association entities, without inferring friendship or endorse
    [Get verified on Google](https://support.google.com/knowledgepanel/answer/7534902?hl=en)
    (verify the current procedure before use): the authorized owner finds the correct panel in Google
    Search, selects "Claim this knowledge panel" if available, reviews the information,
-   and verifies through an official site/profile Google offers. Search Console is one
-   possible verification route, not a universal application form. Google may request
+   and verifies through an official site/profile Google offers. Keep the reason in the
+   claim form's "why are you claiming" box under 500 characters: the box has a character
+   cap, our team has run out of room many times pasting AI-written text, and Google does
+   not publish the number. Write two or three verifiable facts (who you are, one named
+   credential or feature, the official site) and count the characters before pasting.
+   Search Console is one possible verification route, not a universal application form. Google may request
    additional information; not every panel is claimable. Record the actual state and
    receipt, without promising a review time. Local service businesses use the separate
    Google Business Profile route. Any claim submission or feedback needs the applicable
