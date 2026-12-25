@@ -48,7 +48,7 @@ def have_browser():
     try:
         from playwright.sync_api import sync_playwright
         with sync_playwright() as p:
-            p.chromium.launch().close()
+            render.launch_chromium(p).close()
         return True
     except Exception:
         return False
@@ -465,6 +465,8 @@ class ImageDoNotPrintTests(unittest.TestCase):
 
 # ---------------------------------------------------------------- renderer geometry (no browser)
 SVG_RECT = re.compile(r'<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"[^>]*data-id="([^"]*)"')
+# a person's dated decision is a diamond: M left L top L right L bottom Z
+SVG_DIAMOND = re.compile(r'<path d="M([\d.]+) ([\d.]+) L[\d.]+ ([\d.]+) L([\d.]+) [\d.]+ L[\d.]+ ([\d.]+) Z"[^>]*data-id="([^"]*)"')
 
 
 def ctx_for(audit):
@@ -472,8 +474,13 @@ def ctx_for(audit):
 
 
 def bars_in(svg_html):
-    return [(m.group(5), float(m.group(1)), float(m.group(2)), float(m.group(3)), float(m.group(4)))
-            for m in SVG_RECT.finditer(svg_html)]
+    """(id, x, y, w, h) for every swimlane bar and decision diamond (bounding box)."""
+    out = [(m.group(5), float(m.group(1)), float(m.group(2)), float(m.group(3)), float(m.group(4)))
+           for m in SVG_RECT.finditer(svg_html)]
+    for m in SVG_DIAMOND.finditer(svg_html):
+        x0, top, x1, bottom = float(m.group(1)), float(m.group(3)), float(m.group(4)), float(m.group(5))
+        out.append((m.group(6), x0, top, x1 - x0, bottom - top))
+    return out
 
 
 def overlaps(a, b):
@@ -523,11 +530,29 @@ class SwimlaneTests(unittest.TestCase):
         self.assertEqual(bands[0], 8 + 13 * 5)                        # max(34, 8 + 13 * rows)
         self.assert_every_bar_visible(html_, [f"A{k}" for k in range(1, 7)])
 
-    def test_alternating_colour_follows_the_row(self):
+    def test_colour_follows_the_executor_not_register_order(self):
+        # the old renderer coloured every second bar of a lane by its place in the register;
+        # colour now says who does the work, whatever row or order a bar lands in
         start = AUDIT["meta"]["plan_start"]
-        acts = [self.action("A1", "Web", 7, start), self.action("A2", "Social", 7, start)]
+        acts = [{**self.action(f"A{k}", "Web", 7, start), "executor": "AGENT_AFTER_APPROVAL"} for k in (1, 2, 3)]
+        acts.append({**self.action("A4", "Web", 30, "2026-12-01"), "executor": "AGENT"})
         html_ = self.plan(acts)
-        self.assertNotIn('class="bar alt"', html_)                     # both sit in row 0 of their lane
+        classes = {m.group(2): m.group(1) for m in re.finditer(r'class="(bar[^"]*)" data-id="([^"]*)"', html_)}
+        self.assertEqual({classes[f"A{k}"] for k in (1, 2, 3)}, {"bar"})   # three rows, one colour
+        self.assertEqual(classes["A4"], "bar ro")
+
+    def test_a_dated_person_decision_is_a_diamond_that_hides_nothing(self):
+        start = AUDIT["meta"]["plan_start"]
+        acts = [{**self.action(f"A{k}", "Owner decision", 7, start), "executor": "HUMAN"} for k in (1, 2, 3)]
+        html_ = self.plan(acts)
+        self.assertEqual(len(SVG_DIAMOND.findall(html_)), 3)
+        self.assert_every_bar_visible(html_, ["A1", "A2", "A3"])
+
+    def test_one_row_lane_keeps_the_34px_floor(self):
+        start = AUDIT["meta"]["plan_start"]
+        html_ = self.plan([self.action("A1", "Web", 7, start)])
+        bands = [float(h) for h in re.findall(r'height="([\d.]+)" class="laneband"', html_)]
+        self.assertEqual(bands, [34.0])
 
     def test_pack_rows_needs_a_two_pixel_gap(self):
         self.assertEqual(C.pack_rows([(0, 30), (32, 60), (31, 50)]), [0, 0, 1])

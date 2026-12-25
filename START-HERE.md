@@ -8,8 +8,11 @@ you already have; a second subscription is not required for the first exercise.
 | You need | Start here | Proof to keep |
 |---|---|---|
 | Understand the system | [Current company guide](https://dennisyu.com/how-agents-run-the-company/) | Task owner, permissions and acceptance criteria |
+| Get two or more agents to ask and answer each other | [Get your AI agents to talk to each other](docs/agent-setup/AGENT-TEAM.md) | A checked answer in each direction |
+| Follow up after a live training | [One-page training guide](docs/agent-setup/LIVE-TRAINING.md) | Your first round trip |
 | Create your own workspace | [Starter files](coordination-starter/README.md) | Your workspace location and source revision |
 | Let another agent continue | Steps 3–5 below | Receiver read of the exact artifact revision |
+| Test real-time delivery to a private agent service | [GitHub and Cloudflare Tunnel for AI agent handoffs](coordination-starter/COORDINATION.md#github-and-cloudflare-tunnel-for-ai-agent-handoffs) | Receiver acknowledgment, exact result and sender readback |
 | Install skills in a supported product | [Illustrated installation guide](https://localservicespotlight.com/install/) | Installed revision and fresh activation result |
 | Turn a lesson into a repeatable method | [Learn → Do → Teach](docs/agent-setup/LEARN-DO-TEACH.md) | Corrected procedure, negative test and cold replay |
 
@@ -214,6 +217,83 @@ verified. Then repeat the practice against that shared record and preserve the
 receiver's actual acknowledgment. A local pass does not prove shared access,
 claim serialization or unattended pickup. Add a schedule only when needed and
 authorized, then verify its first firing separately using [ACCEPTANCE.md](ACCEPTANCE.md).
+
+### Add people and agent identities without confusing access with adoption
+
+Use this checklist when a small team grows. It is a recommended rollout pattern,
+not permission to invite anyone, change security settings or buy seats.
+
+| Participant | Recommended access pattern | Evidence before assigning real work |
+|---|---|---|
+| Internal teammate | Their own verified GitHub account; a role-based team with only the needed repositories | Accepted invitation, actual repository role, harmless read of the agreed revision |
+| Long-lived operations or review agent | A scoped, organization-owned GitHub App **if its runtime supports that authentication** | Actual authenticated actor, selected repositories, tested read and permitted write route |
+| Temporary worker/subagent | The approved runtime route and task scope; do not assume it needs a new paid account | Record the real actor and worker separately; test access in that runtime |
+| Client | Outside-collaborator access to a separate repository containing only material approved for that client | Verify the full repository and history are safe for that audience, then test the intended access |
+
+A connector authenticated as a human is not a distinct agent identity just because
+a task calls it “Ops” or “Reviewer.” Record the account/app that actually performed
+the action and the agent that did the work. Do not share human passwords or tokens
+between people, or claim independent permissions where both workers use one
+credential. Independent review still requires a reviewer who did not write the
+change; a second label alone does not prove that.
+
+GitHub Apps have repository-specific permissions and do not consume a user seat,
+but an existing assistant connector may not accept a custom App identity. Prove
+compatibility before building an integration or buying machine-user seats.
+See [GitHub's App guidance](https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/deciding-when-to-build-a-github-app).
+For clients, outside collaborators cannot join organization teams and private
+repository access can consume a paid license. Check the actual plan and existing
+licenses before inviting or purchasing.
+See [GitHub's outside-collaborator guidance](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-outside-collaborators/adding-outside-collaborators-to-repositories-in-your-organization).
+
+**Pilot before expanding:**
+
+1. Name an operations worker, a separate reviewer and an accountable human owner.
+   Keep billing, organization administration and access approval with authorized
+   humans; an operations assignment is not an administrator grant.
+2. Use the existing private team record. Record proposed account/app, repositories,
+   role, owner and expiry/review date there. Keep private roster and access evidence
+   out of this public source. Verify recipient identity and authorization before
+   issuing an invitation or changing access.
+3. Have each participant read the same harmless probe in its actual runtime and
+   report the exact revision. “Invite sent” is not “accepted”; “accepted” is not
+   “agent can read.” Record each separately.
+4. Run one authorized bounded task with a claimed owner, exact-source links,
+   checked artifact and independent review. Complete the handoff in guide sections 3–5 above
+   before expanding to the next teammates. Each human teammate should explain
+   back which record is authoritative, who owns the task, what their agent may
+   do, and when to escalate. Have the human and their agent jointly demonstrate
+   one handoff to another worker, including the receiver's exact-revision read
+   and next action. Record misunderstandings and correct the existing guide;
+   opening a link or accepting an invitation is not evidence of understanding.
+5. Keep client work separate from the internal coordination repository. A folder
+   name, branch or instruction saying “do not read other clients” is not an access
+   boundary. Review repository contents and history before any client grant.
+6. Record one reusable lesson in this existing guide or the relevant canonical
+   standard. Retain runtime-specific activation receipts privately. Repeat the
+   same checks for each newly connected person or agent instead of declaring all
+   agents current from one successful run.
+
+## How many jobs can an agent run in parallel?
+
+**Source check: December 7, 2026.** Count the right thing: running jobs at the
+same time, subagents within one job, and enabled schedules are different limits.
+Plan, rollout, interface and usage limits can affect the capacity you actually see.
+
+| Surface | What the vendor documents | What to verify locally |
+|---|---|---|
+| Gemini Apps, Tasks | [Google documents up to 15 simultaneously running tasks](https://support.google.com/gemini/answer/17094710) for [eligible **personal** Google Accounts](https://support.google.com/gemini/answer/17094507), not work or school accounts. Eligibility depends on region and app, and requires age 18+ and History on. Scheduled runs don't start while all 15 are occupied. [Enabled task schedules](https://support.google.com/gemini/answer/17094710) are a separate limit: 50 on AI Pro/Ultra, 10 on AI Plus/free where available. [Chat scheduled actions](https://support.google.com/gemini/answer/16316416) and compute-based usage have separate limits. | On an eligible personal account, check for Task mode and verify actual overlap in the task status view. Don't infer company Workspace access or tested capacity from the published cap. |
+| Cursor 2.0 editor release | [Cursor's release notes](https://cursor.com/changelog/2-0) advertised up to eight agents for one prompt. That is a versioned editor feature, not a capacity claim for current cloud runs. | Check your current editor version, execution mode and pricing before scaling. |
+| Meta Muse Spark | [Meta describes parallel subagents](https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/). This announcement does not provide a numeric cap for Meta Muse Spark or measure any separately named team agent. | Record observed overlap, or mark the number unknown. |
+
+**Learn → Do → Teach; Content → Checklist → Software.** Learn by checking the
+exact product and vendor docs. Do two harmless, independent jobs with separate
+outputs; record overlapping start/end times and verify both outputs. A queued job
+or enabled schedule does not prove overlap. Teach the smallest reliable test in
+the [existing guide](https://dennisyu.com/how-agents-run-the-company/the-bench/):
+what worked, the constraints and one failure case. Turn it into a checklist and
+then a repeatable check where supported. Keep actual account receipts and private
+inputs in your team's own record; publish dated findings, not private evidence.
 
 ## Problems and recovery
 

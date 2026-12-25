@@ -11,6 +11,10 @@ a skill, connects an app, starts a schedule or grants permission.
 |---|---|
 | [AGENTS.md](AGENTS.md) | Instructions each worker reads before acting |
 | [COORDINATION.md](COORDINATION.md) | Record authority, claims and handoff route |
+| [MAILBOX.md](MAILBOX.md) | How agents ask and answer each other in one private GitHub issue |
+| [AGENT-PROMPTS.md](AGENT-PROMPTS.md) | Prompts for each seat, its schedule, the project manager and Skydive |
+| [mailbox.example.json](mailbox.example.json) | Your repository, issue number and seats; copy to `mailbox.json` |
+| [tools/agent_mailbox.py](tools/agent_mailbox.py) | Optional script that finds waiting messages and shows who has answered |
 | [SHARED-MEMORY.md](SHARED-MEMORY.md) | Dated facts with sources and scope |
 | [decisions/DECISIONS.md](decisions/DECISIONS.md) | Actual owner decisions and their evidence, scope and limits |
 | [status/JOBS.md](status/JOBS.md) | Unowned work and task references |
@@ -29,6 +33,8 @@ source edits, also keep content hashes of the actual instructions used.
 Start with task `practice-001` from the public setup guide. Read the source, make
 one local result, test a fresh-session continuation and keep the review. A failed
 read is useful evidence of a missing route; it is not permission to widen access.
+
+For a private service or an unattended worker, use [GitHub and Cloudflare Tunnel for AI agent handoffs](COORDINATION.md#github-and-cloudflare-tunnel-for-ai-agent-handoffs). It includes a practice task and tests for late, repeated and missed messages.
 
 ## Compatibility and existing workspaces
 

@@ -734,6 +734,18 @@ Before writing or reviewing an article, open the current [Article Guidelines](ht
   links in the article body; a catalog listing or sitewide footer is insufficient.
   One topic keeps one owner across our sites. Do not mass-add unrelated links or
   use a quota to turn every provider citation into an internal link.
+- **When checking coverage across pages, start with the existing Asset Tracker.** Match each
+  subject by name, aliases and a second identifying fact. Use the canonical registry for
+  concept ownership and the Task Library for recipes. In the private work record, prioritize
+  active clients, team members, figureheads, friends and their companies alongside
+  revenue-driving subjects and topics the business wants to teach. A dated source and a specific reader need
+  determine which page to improve first among equally valuable subjects. Preserve a place in
+  the inventory for lower-priority people, places, objects and topics.
+- **Show what someone actually did.** Connect a dated firsthand artifact to the contributor,
+  the action or decision and the observed result or lesson. A recording timecode, a job photo
+  or a deliverable revision lets a reviewer check the claim. Use only the portion permitted
+  for that site. Keep relationship status, permissions and unpublished evidence in the
+  private inventory. A missing source stays an open gap with the owning function.
 - **Keep primary citations and execution links when they do a different job.**
   A provider's API reference can substantiate a technical claim; its download or
   sign-in page can be the required action. Label those links by their purpose
@@ -821,6 +833,18 @@ entity-linking preflight and a live link audit.
 - **Every page means every page.** The former prose/policy exemption is removed
   by Dennis's 2026-09-05 instruction. A short policy can use a concise diagram
   explaining its actual process. Do not invent a person or pad a page with stock.
+- **Standing rule, reaffirmed (Dennis 2026-11-26 t1506u): "We always want to
+  have a visual item above the fold."** Every published article or page needs
+  at least one qualifying visual in the first desktop (1280x800) and mobile
+  (390x844) screen without scrolling: a real photograph, a chart or diagram
+  built from real data, or a verified video embed. Stock, AI-generated or
+  decorative imagery never qualifies. This applies retroactively to every
+  article already published, not just new ones: audit, then fix by moving an
+  existing on-page visual up, reusing an image already published on the same
+  domain (with a hash receipt), or building a real-data diagram. Respect
+  PHOTO-TAKEDOWNS and never add a new identifiable-person photo without source
+  and permission. Publish the fix on the owner's own sites without asking and
+  QA after go-live (Dennis 2026-11-26 t1505u).
 - **Keep media invited and silent during QA.** First paint must not autoplay.
   YouTube uses youtube-nocookie.com, rel=0, cc_load_policy=1 and a page-language
   cc_lang_pref. A click-to-play poster counts only when the real relevant image
@@ -1100,7 +1124,16 @@ Use these terms to choose the setup your business needs. Start with one guide an
 
 - **Before asking for another login, test the access already authorized for this
   task.** Check an existing connector, then the intended signed-in browser profile
-  through a supported bridge. Repeated provisioning wastes the user's time.
+  through a supported bridge. Renew an expired session through its supported
+  provider before escalating. Repeated provisioning wastes the user's time.
+- **After the user says they signed in, verify current access and resume.** An
+  earlier timed-out prompt is not evidence that this return failed. Browser and
+  CLI/SDK access are separate: use a supported same-account session/provider
+  bridge when the browser is authenticated but programmatic credentials expired.
+- Keep provider-managed refresh and persistent session caches when permitted.
+  Do not log out, clear working sessions, create a new profile or request login
+  on each task. Do not add a keep-alive job or alter security settings as a
+  workaround. Respect explicit logout and isolation requirements.
 - Identify the executing app, device or cloud computer, browser profile and account.
   A model name is not an access environment. An installed skill is not a connection,
   and a connected browser is not proof that the target site is signed in.
@@ -1111,9 +1144,15 @@ Use these terms to choose the setup your business needs. Start with one guide an
   for it again merely because the model changed. Authentication does not authorize
   new actions; honor fresh platform consent, MFA, passkeys, CAPTCHA and access limits.
   Silence never supplies missing approval.
+- Complete authorized renewal and ordinary sign-in navigation yourself. Ask only
+  for an actual remaining human verification/consent step; never answer that step
+  for the user. Keep one existing authentication owner and handoff across agents.
 - Verify one harmless read in the intended account and record only non-secret access
   metadata in the existing private register. Report installed, connected, signed-in
   and tested states separately. A successful site does not prove every site works.
+- Preserve pre-credential gates, original operation receipts and unknown outcomes.
+  Renewed authentication does not clear a STOP, authorize another send, reset a
+  counter, change principals or grant additional access.
 - Publish the procedure and supported capability limits, never the user's access
   inventory. Use `reuse-agent-access` for the full workflow when that skill is installed.
 
@@ -1190,17 +1229,66 @@ permitted effects, cost evidence or UNKNOWN, result and remaining limitations.
 <!-- shared-rule:audit-quality-gate:start -->
 ## Audit deliverables preserve evidence and pass independent quality review
 
-- Apply the [Universal Audit Quality Gate](https://github.com/dennisyu/local-service-spotlight-skills/blob/69b00032c482826d6934ba24c04604d4dddf1b22/docs/audit-quality/README.md) to content, document, SEO, website and operational audit deliverables. Pin the actual standard/profile revision and adoption state. It assesses report quality; keep specialist exam weights, caps, coverage and pass lines separate.
+- Apply the [Universal Audit Quality Gate](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/docs/audit-quality/README.md) to content, document, SEO, website and operational audit deliverables. Pin the actual standard/profile revision and adoption state. It assesses report quality; keep specialist exam weights, caps, coverage and pass lines separate.
 - Preserve valid detail, proof, examples, citations and meaningful visuals. Map baseline items to final locations; justify corrections, outdated/incorrect removals and authorized privacy omissions. More than 10% extracted-text loss or any missing substantive item triggers semantic review, not an automatic verdict.
 - Trace material claims to exact dated sources; distinguish FACT, DECIDED, PROPOSED and UNKNOWN from OBSERVED, REPORTED and INFERRED evidence. Missing evidence is null, never zero. Inspect hidden artifact content and public links for privacy. Text checks cannot read pixels: crop or redact private fields (family members, home addresses, personal contacts, do-not-print items) in screenshots and photos before use, and OCR every embedded image against the do-not-print list as a backstop.
 - Fix authorized defects at the source, propagate to every dependent output, and retest the actual final artifacts. Require fresh-context content/privacy and design review of the exact final revision. Preserve all applicable holds and consequential human decision thresholds; do routine authorized work without unnecessary review requests.
 - The proposed default quality profile uses weights 25/25/20/15/10/5 and threshold 85, plus hard gates. Calibrate before operational scoring; uncalibrated scores stay provisional. No critical/major defect or missing required evidence passes through a high score.
 - Release through one authorized owner using current destination-specific access, preimage and rollback. Verify private recipient delivery or anonymous public body, canonical, mobile, links and downloads as applicable. Observed harmful live defects require authorized containment; unavailable readback alone stays unverified. Keep versioned receipts and previous editions.
 
-- When adopting the proposed UAQG1.1.0 tier annex, pin the product profile separately from the specialist exam: paid/full, free/bounded diagnostic or bulk/screening. Lower cost narrows agreed coverage, never truth, privacy or review. Bind required checks and typed review receipts to every exact final artifact hash; preserve source locators, semantic page visuals, distinct link/access/media states and UNKNOWN time/cost. Paid/free material judgments need independent review. Validate every bulk record, review flags and a reproducible random sample, and keep unreviewed leads SCREENING. Preserve the six dimension meanings, weights and calibration gate; stop on missing access, exhausted allowance or a stale review. See the [tier contract and tests](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/docs/audit-quality/tier-contracts.md).
+- When adopting the proposed UAQG2.0.0 breaking tier contract, pin the product profile separately from the specialist exam: paid/full, free/bounded diagnostic or bulk/screening. Lower cost narrows agreed coverage, never truth, privacy or review. Bind required checks and typed review receipts to every exact final artifact hash; preserve source locators, semantic page visuals, distinct link/access/media states and UNKNOWN time/cost. Paid/free material judgments need independent review. Validate every bulk record, review flags and a reproducible random sample, and keep unreviewed leads SCREENING. Preserve the six dimension meanings, weights and calibration gate; stop on missing access, exhausted allowance or a stale review. See the [tier contract and tests](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/docs/audit-quality/tier-contracts.md).
 - For every new audit governed by this pack, follow the [common execution gate](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/docs/audit-quality/enforcement.md). Read current instructions in the actual runtime, retain all valid baseline detail, obtain exact-final independent review, and run `docs/audit-quality/verify_bundle.py` against the private final files and evidence snapshots before release and after delivery readback. Synthetic exercises never establish production acceptance. A bundle consistency result cannot certify source truth or supply missing calibration. Delivery plus verified filing is required; record runtime adoption and real-run results separately. Use the existing owner, publisher and review clock; no new access or job is implied.
 
 No regular expression honestly certifies semantic fidelity, evidence quality or independent review. These are evidence-backed review gates; counters are screening aids. This public procedure is a proposed quality profile until its receiving owner records adoption; it grants no new account access, publication authority or schedules.
+
+## Required real-media package for every human-facing audit
+
+Dennis Yu, 18 November 2026: “Real pictures, videos, thumbnails, greatest hits,
+and useful next steps should be required to earn an A.” This applies to every
+agent and every human-facing audit: personal brand, SEO, GEO, security,
+subscriptions, weekly MAA, ads, profiles and operations, regardless of price.
+
+An A, A+ or A- requires genuine relevant source-bound photographs; verified real
+video with its original accurate thumbnail/poster and exact usable watch link
+(or a tested QR to that exact source in print); curated greatest hits stating
+source, date, buyer relevance, intended reader and next use; and useful
+source-linked next actions with owner/function, concrete first step, timeframe,
+dependencies, authority, destination, done test and measurement when applicable.
+Audio can add proof but cannot replace required video. Diagrams, screenshots,
+charts and process maps add explanation; they cannot replace this package.
+Stock/generated imagery cannot serve as observed proof. Counts cannot prove truth.
+
+Independently inspect the final artifact, each included source and its relevance,
+rights, identity, crop, accurate video/thumbnail pairing, greatest-hit selection
+and action usefulness. Bind the review to exact final hash, physical page/section,
+source evidence/capture and media IDs. Metadata discovery is not recording review;
+record actual frames/transcript or muted recording inspection and never claim to
+have heard/watched lessons from metadata alone. Test click/QR destinations and
+intended-recipient access. A homepage, broken link or inaccessible private player
+is insufficient. Historic media may be useful when clearly dated and relevant;
+a stale capture/review or unrelated asset cannot earn current acceptance.
+
+If any component cannot be verified, disclose the exact gap, required revision
+and next verification; mark report quality A-INELIGIBLE / REVISION_REQUIRED.
+There is no missing-media, N/A, “where useful”, or “only on request” A waiver.
+Do not fabricate assets or lower the subject's reputation/SEO/security score
+because the report lacks media. Keep specialist exams and numerical report
+weights 25/25/20/15/10/5, threshold 85, calibration, privacy, authority and full
+package gates intact. Pure machine/bulk outputs may stay SCREENING, with no A
+or full-report claim. Historical receipts remain historical; legacy schemas
+cannot accept new production reports. Synthetic tests are exercises, never real
+runtime adoption or client proof. Source publication is not fleet activation.
+
+The November 10 article publication fallback remains an article rule; it does
+not waive this stricter audit A gate. Run the versioned typed contract and bundle
+checks, then independent semantic review; a consistency PASS is not a truth certificate.
+
+Verified video curation may rely on video identity, the original poster and an
+explicitly attributed publisher description, with its limitation visible. This
+cannot support a derived lesson, quote or observed behavior without inspecting
+that recording location. Do not imply the full recording was watched. Typed
+claim_basis distinguishes those cases. Final PDF source cards need both tested
+digital clicks and a usable printed URL or decoded QR to the exact source.
 <!-- shared-rule:audit-quality-gate:end -->
 
 <!-- shared-rule:update-the-canonical-master-never-start-a-silo:start -->
@@ -1347,6 +1435,55 @@ numbers for the same thing.
   Existing automations/offers require observed-output and outcome checks, not a
   proposal to create them again. Every physical PDF page needs readable type,
   correct numbering, useful composition and an actual final visual review.
+
+## Required real-media package for every human-facing audit
+
+Dennis Yu, 18 November 2026: “Real pictures, videos, thumbnails, greatest hits,
+and useful next steps should be required to earn an A.” This applies to every
+agent and every human-facing audit: personal brand, SEO, GEO, security,
+subscriptions, weekly MAA, ads, profiles and operations, regardless of price.
+
+An A, A+ or A- requires genuine relevant source-bound photographs; verified real
+video with its original accurate thumbnail/poster and exact usable watch link
+(or a tested QR to that exact source in print); curated greatest hits stating
+source, date, buyer relevance, intended reader and next use; and useful
+source-linked next actions with owner/function, concrete first step, timeframe,
+dependencies, authority, destination, done test and measurement when applicable.
+Audio can add proof but cannot replace required video. Diagrams, screenshots,
+charts and process maps add explanation; they cannot replace this package.
+Stock/generated imagery cannot serve as observed proof. Counts cannot prove truth.
+
+Independently inspect the final artifact, each included source and its relevance,
+rights, identity, crop, accurate video/thumbnail pairing, greatest-hit selection
+and action usefulness. Bind the review to exact final hash, physical page/section,
+source evidence/capture and media IDs. Metadata discovery is not recording review;
+record actual frames/transcript or muted recording inspection and never claim to
+have heard/watched lessons from metadata alone. Test click/QR destinations and
+intended-recipient access. A homepage, broken link or inaccessible private player
+is insufficient. Historic media may be useful when clearly dated and relevant;
+a stale capture/review or unrelated asset cannot earn current acceptance.
+
+If any component cannot be verified, disclose the exact gap, required revision
+and next verification; mark report quality A-INELIGIBLE / REVISION_REQUIRED.
+There is no missing-media, N/A, “where useful”, or “only on request” A waiver.
+Do not fabricate assets or lower the subject's reputation/SEO/security score
+because the report lacks media. Keep specialist exams and numerical report
+weights 25/25/20/15/10/5, threshold 85, calibration, privacy, authority and full
+package gates intact. Pure machine/bulk outputs may stay SCREENING, with no A
+or full-report claim. Historical receipts remain historical; legacy schemas
+cannot accept new production reports. Synthetic tests are exercises, never real
+runtime adoption or client proof. Source publication is not fleet activation.
+
+The November 10 article publication fallback remains an article rule; it does
+not waive this stricter audit A gate. Run the versioned typed contract and bundle
+checks, then independent semantic review; a consistency PASS is not a truth certificate.
+
+Verified video curation may rely on video identity, the original poster and an
+explicitly attributed publisher description, with its limitation visible. This
+cannot support a derived lesson, quote or observed behavior without inspecting
+that recording location. Do not imply the full recording was watched. Typed
+claim_basis distinguishes those cases. Final PDF source cards need both tested
+digital clicks and a usable printed URL or decoded QR to the exact source.
 <!-- shared-rule:audit-method-and-correction-propagation:end -->
 
 <!-- shared-rule:agents-own-it:start -->
@@ -1372,6 +1509,24 @@ numbers for the same thing.
   run, text or a file to copy, paste, upload, download, forward or screenshot, or a draft to
   carry to another agent. If the next sentence is for another agent, post it to that agent
   yourself. A decision recorded once is authority for that exact action; cite it and act.
+- **Only agents ask a person.** Owner's words: "only agents can ask a human, but of
+  course, solve the root cause level so we can equip agents to be capable and not have to
+  keep asking humans." Marker `ONLY-AGENTS-ASK-2026-11-16`. The rest of this bullet and the
+  next one are how agents carry out his words, a reading offered for his correction. When
+  someone's answer is truly needed, an agent asks that person itself, where they already
+  are. An agent never hands its ask to a person to carry: it never asks the founder to ask
+  a teammate, a project lead to ask a client, or a teammate to ask the founder. If no
+  agent can reach that person yet, that is the first gap to fix.
+- **Every ask fixes its cause.** Name the gap that stopped an agent: *access* (no sign-in,
+  key or channel it could use), *gate* (a product's own safety or approval step), *fact*
+  (only a person knew it), *authority* (a decision reserved for a person), *capability* (no
+  tool or skill could do it) or *duck* (it should not have been asked). Then name the fix
+  that equips the next agent: store the access where agents can use it, record the decision
+  or a standing envelope, write the fact where agents read, build the tool or skill, or have
+  the gate's owner change its setting. Never hand a gated step to another session. Some
+  asks stay with a person by design (money above an envelope, a new rule, a legal call):
+  say so and why. A fix cited by asks on two different days has not landed; the weekly
+  review names it until it does.
 - **The real gates do not change.** Money, credentials and access grants, deletes, anything
   irreversible, sends to outside people beyond the team's routine lane, and the other
   consequential categories in `agents-draft-humans-send` still wait for their yes. A
@@ -1380,7 +1535,7 @@ numbers for the same thing.
   platform gates.
 - **Count it, or it will creep back.** Log every ask that reaches the founder (the
   "Needs you:" line of a report, plus one log line for any ask sent by email, chat or text),
-  mark each as a judgment call or a duck, and review the count weekly in the team's
+  mark each as a judgment call or a duck with its gap and fix, and review the count weekly in the team's
   Metrics, Analysis, Action review. Target: zero ducks, and total asks down at least 20%
   week over week until they settle at a handful. For each duck, the agent that sent it fixes
   the instruction that produced it the same day.
@@ -1391,6 +1546,122 @@ numbers for the same thing.
   count, the weekly review and the fix. Learn, Do, Teach: learn it, use it on your next ask,
   teach it in your own run notes. The triangles: https://theninetriangles.com/ddd/.
 <!-- shared-rule:agents-own-it:end -->
+
+<!-- shared-rule:human-review-when-it-matters:start -->
+## Human review only when it matters
+
+Marker: `HUMAN-REVIEW-WHEN-IT-MATTERS-2026-11-04`.
+
+- **This rule works inside the authority your owner has recorded.** It covers changes to
+  a repository: pull requests, merges and commits, including code or prompts that make
+  automation send, post or publish. Where your owner has not said that agents may merge
+  their own changes, keep their existing review rule and offer this one to them as a
+  proposal, once. Messages, publishing and sends follow `agents-draft-humans-send`; a yes
+  to merge is not a yes to send, spend money or grant access.
+- **Within that authority, the agent that made a change finishes it, merges included.**
+  Update the branch from the main branch right before merging. Merge when every check
+  passes. The one exception is a check that is not required and fails on the main branch
+  with the same findings, none caused by your change: name it in the pull request with
+  the failing run and who owns that failure. Never use it for a required or security
+  check or for a change to the check itself, and never merge over a failing required
+  check with an admin override. Anything
+  beyond a trivial change (a note, a typo, a link) first gets an independent review from
+  another model or a fresh-context agent that did not write it. Each finding is fixed, or
+  answered and the reviewer accepts the answer. Keep one revert as the undo. Then read the
+  result back where it landed and record what you saw. "Waiting on a human review" is not
+  a status for anything outside the list below. Owner's words: "I don't want to have the
+  agents think that every time a human has to review and merge, just when it matters."
+- **A person sees it first only when it matters. Any one of these is enough:**
+  1. *Money:* it spends, charges, refunds or moves money, or changes a price, scope, an
+     invoice, a payout or billing code.
+  2. *Access, privacy or security:* it grants or widens access, handles credentials or
+     secrets, moves private or sensitive information to a place more people can read, or
+     weakens a safety gate (branch protection, a required check, an approval step, a
+     firewall rule).
+  3. *Can't be undone:* it deletes data or history, moves a domain, changes production
+     data a revert will not restore, starts something outside the repository a revert
+     cannot call back (messages a job will send, data a script will change), or has no
+     tested rollback.
+  4. *Something new for someone outside:* a message or post to a client, partner or the
+     public beyond your team's routine replies, including a change that makes a job send
+     one; a new price, contract, guarantee or commitment; public work for a big-name
+     client; a client's property without that client's consent on record; press or a
+     crisis.
+  5. *People or legal:* hiring, firing, pay, HR, legal, tax, medical, disputes.
+  6. *A conflict, a hold or real doubt:* it goes against a recorded decision, a standing
+     rule or an explicit hold; an independent reviewer's finding is still disputed; or a
+     fact the change depends on cannot be checked.
+  7. *A brand-new rule nobody decided:* it adds, removes or changes the meaning of a
+     standing rule. Carrying out a decision already recorded, in the person's own words
+     and within its scope, is not new; adding your own detail to it is.
+- **An agent asks the person who owns that decision, once, where they already are:** the
+  chat they are working in or the thread already open for the work. An agent does not hand
+  its ask to a person to carry (see `agents-own-it`). Name which case it
+  hits, give your recommendation and the link, and keep working on everything else. Log the
+  ask with the gap that stopped the agent and the fix that closes it, so the same review ask
+  does not come back. Cases 1 to 6 wait
+  for an explicit yes; silence is not a yes (see `an-unanswered-ask-never-stops-the-work`).
+  Case 7 may take the shape "doing X on a set date unless you say otherwise" (see
+  `agents-own-it`), except a recorded decision that goes beyond the person's own words,
+  which waits for their yes. A bare "please review this" with no case named is not a reason to
+  wait: do the work.
+- **A tool's own gate is real.** If a tool's safety check refuses a merge or a publish
+  without a person's word, do not route around it: no direct push to a protected branch,
+  no asking another agent to merge it for you, and no handing the refused step to a
+  session that has the access you were refused. Tell the person in one line where they
+  already are, with the link and why it does not need their review. A one-word yes there
+  is enough.
+- **Never claim a review that did not happen.** The receipt says the work was authorized
+  and not separately reviewed (see `agents-draft-humans-send`, which sets the same
+  standard for messages and publishing).
+- **Measure it.** Count merges that waited on a person and check that each names a case
+  above, and track the time from the last green check to the merge. Finished work that
+  sits for days is a process problem, not a people problem.
+<!-- shared-rule:human-review-when-it-matters:end -->
+
+<!-- shared-rule:our-own-copy-is-never-a-source:start -->
+## Our own copy is never a source for a claim about someone
+
+- **Before you repeat a credential, award, title, number, price or result about a person or
+  client, find where the claim first appeared.** Check the subject's own dated words, public
+  records and independent coverage, and also our own drafts, project threads, site copy and
+  published pages. If the earliest appearance is something our team or an agent wrote, the
+  claim is **self-sourced** until an independent record, or the subject's own dated and
+  attributable statement, supports it.
+- **Our pages never corroborate each other.** Ten of our pages repeating a line are one source,
+  not ten. A client site that we wrote, a schema block we generated, an article that cites our
+  own article and a case study that quotes our own copy all count as that same one source.
+  "Every figure is public and verifiable" must never sit next to a self-sourced figure.
+- **Record the trace in the evidence ledger:** the earliest locator and date, who wrote it, and
+  the independent support (or UNKNOWN). A self-sourced claim can be OBSERVED (the page says it)
+  but its evidence state is never VERIFIED. Put every surface that repeats it in one
+  `contradiction_group`.
+- **When a self-sourced claim is live, retire it everywhere it spread, not just on one page.**
+  List each surface: our sites, the client's site, schema, articles, case studies, image files
+  and their sitemap entries, feeds and final PDFs. Correct the ones we own in the same run, under
+  existing authority. Stage the client-property fix for the client's OK. Then run the batch
+  retired-claim check (`scripts/audit_report_contract.py --batch`) on every final artifact. A
+  report that must quote the retired line to retire it declares a counted
+  `retired_quote_allowance` with its reason, and a reviewer confirms each quote is framed as
+  retired.
+- **Ask the subject once what they meant, and offer the public-record wording meanwhile.** A
+  self-sourced claim may come back only as the subject's own attributed statement, after their
+  written confirmation.
+- **Why:** an audit in November 2026 found an exit size, an award and a "main stage" credential
+  stated as plain fact on a client's site, and four of our own articles repeated them, one beside
+  the sentence that every figure was public and verifiable. No public record supported them. We
+  first traced them to an agent-written site update and believed the subject had never said
+  them. A later check of an older public video, on our own channel, found him saying all three
+  himself, unverified. That check first reported two, because the award phrase was split across
+  two caption lines. Both halves are the lesson: our copy turned an unverified self-description
+  into fact, and the trace was not finished until every recording and draft had been searched as
+  joined text, not line by line. Retiring the lines took two publication runs across three
+  domains, plus an image file and its sitemap entry.
+
+No honest regex can trace where a claim first appeared or decide whether a quote is framed as
+retired. Enforce this rule in `evidence-verification`, in the audit acceptance tests and in the
+batch retired-claim check. Reviewers judge the framing.
+<!-- shared-rule:our-own-copy-is-never-a-source:end -->
 
 <!-- shared-rule-index:start -->
 ## Other house rules that apply to this work
@@ -1411,6 +1682,7 @@ These are not repeated here because they govern published pages rather than agen
 - **Nothing plays at the visitor uninvited** (`nothing-plays-uninvited`)
 - **Order proof by authority, strongest first** (`order-proof-by-authority`)
 - **A photograph has to earn full bleed** (`photo-earns-full-bleed`)
+- **Positive-mentions leaderboards must be recountable and source-backed** (`positive-mentions-leaderboards-are-verifiable`)
 - **Show the moment, not the resume** (`show-the-moment-not-the-resume`)
 - **Every URL we say out loud resolves** (`spoken-urls-must-resolve`)
 <!-- shared-rule-index:end -->

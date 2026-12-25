@@ -4,6 +4,27 @@ description: Build your entity home — your name as the domain, a facts-first h
 rule-scopes: published-html, design-review
 ---
 
+## Shared rules — harness layer (referenced, not inlined)
+
+Before doing this skill's work, read the installed source-root
+[AGENTS.md](../../AGENTS.md) and the current
+[audit execution contract](../../docs/audit-quality/enforcement.md),
+[quality standard](../../standards/audit-quality-gate.md) and
+[shared audit run contract](../personal-brand-audit/references/audit-run-contract.md).
+These files are governing instructions; do not assume the host automatically
+loads a repository-root file. Resolve links relative to this skill directory.
+If the installation omitted these resources, record the exact missing path and
+hold A-family report grading until they are restored or read from the pinned
+canonical source. Do not silently fall back to an older rubric.
+
+The global real-photo, real-video, original-thumbnail, curated-greatest-hits and
+useful-next-actions gate applies to every human-facing audit, including A-, A
+and A+. A specialist's narrower scope, client format/metric spec or older
+recipe cannot waive that report-quality gate. Preserve specialist numerical
+scores and client metric definitions. Source availability, actual skill loading,
+independent semantic review and runtime adoption each require separate evidence.
+Standalone export inlines shared rules and retains these referenced resources.
+
 # Personal Brand Website Agent
 
 **Use this when** you're ready to build (or fix) the authoritative URL about you — your name as the domain, a facts page that every profile, podcast, and press mention points back to. Step 4 of the Local Service Spotlight method.
@@ -95,9 +116,9 @@ See `boil-the-ocean.md` for the full operating principles.
 
 *Appended automatically by the self-improvement loop (Skill-Learnings/): dated lessons from real runs. Newest at the bottom.*
 
-<!-- learning:2026-07-19-backdated-content-contradiction --> **July 19, 2026** (from: michaelkrigsman.com QA run (filed into the loop by skill-pack-propagation 2026-07-19))
+<!-- learning:2026-07-19-backdated-content-contradiction --> **July 19, 2026** (from: a client site's QA run (filed into the loop by skill-pack-propagation 2026-07-19))
 
-Never backdate WordPress posts below the visible byline. On the Krigsman build, rendered byline dates and the WP/schema datePublished diverged on 8 of 16 articles by up to 9 months — a self-contradiction any journalist or Google can see, and an EEAT risk. The honest scheme: set the visible byline to "Episode NNN, recorded {air date}" and set datePublished to the REAL publish date. Air date and publish date are different facts; show both truthfully rather than forcing datePublished to match a backdated byline.
+Never backdate WordPress posts below the visible byline. On one client build, rendered byline dates and the WP/schema datePublished diverged on 8 of 16 articles by up to 9 months — a self-contradiction any journalist or Google can see, and an EEAT risk. The honest scheme: set the visible byline to "Episode NNN, recorded {air date}" and set datePublished to the REAL publish date. Air date and publish date are different facts; show both truthfully rather than forcing datePublished to match a backdated byline.
 
 <!-- learning:2026-07-20-consent-scanner-blanks-inline-apps --> **July 20, 2026** (from: a partner's member dashboards — refiled from a stray root note by skill-pack-propagation on July 21, 2026)
 
@@ -121,7 +142,7 @@ When a publish target returns HTTP 500, three cheap probes localize the fault be
 
 And the publishing rule that follows: publish to the healthy hosts, record the unreachable ones, and NEVER bump a "Kept current" date on a surface you could not actually refresh. A pack whose date says today but whose zip is yesterday's is worse than an honestly stale date. Learned July 21, 2026.
 
-<!-- learning:2026-07-28-a-passing-marker-check-can-ship-a-broken-page --> **July 28, 2026** (from: a group website-request intake, first publish of jagodapasko.com, July 28, 2026)
+<!-- learning:2026-07-28-a-passing-marker-check-can-ship-a-broken-page --> **July 28, 2026** (from: a group website-request intake, first publish of a member's site, July 28, 2026)
 
 On **July 28, 2026** the fleet publisher pushed a member's finished site to a new WordPress install and reported a clean pass: 12 of 12 content and brand markers found, Person schema present, WordPress starter content trashed. A screenshot taken thirty seconds later showed a page nobody would call finished — the block theme printed its own `<h1>Home</h1>` above the hero, and `main.is-layout-constrained.has-global-padding` had squeezed a full-bleed design into a 645px column inside a 1717px viewport. Not one marker moved, because markers are strings and none of them touch layout.
 
@@ -133,7 +154,7 @@ Three concrete rules that came out of it:
 2. Fix at the generator, never in the published HTML. The correction belongs in the build script so a re-run cannot regress it, then rebuild and republish.
 3. Diff the client's supplied assets against what actually renders. Eight of her photos were uploaded and only six were placed; the other two surfaced by diffing the media list against the image references across all pages, and both were added. Make that diff part of the build rather than something a person notices later.
 
-<!-- learning:2026-07-28-an-app-password-belongs-to-whoever-minted-it --> **July 28, 2026** (from: jagodapasko.com credential handoff, July 28, 2026)
+<!-- learning:2026-07-28-an-app-password-belongs-to-whoever-minted-it --> **July 28, 2026** (from: a member site's credential handoff, July 28, 2026)
 
 On **July 28, 2026** ops handed over a WordPress Application Password in the same message as a username, and the two did not go together — the key had been minted under `admin`, not under the member address quoted beside it. Authenticating as the named user returned `rest_not_logged_in` and looked exactly like a bad credential. It was a good credential pointed at the wrong name.
 
@@ -144,7 +165,7 @@ Two related rules for fleet WordPress work:
 1. `permalink_structure` cannot be set through the API. It is not in `wp/v2/settings`, and authenticated XML-RPC is blocked at the fleet edge (400 on any credentialed call, while unauthenticated `system.listMethods` returns 200). Pretty permalinks are a wp-admin-only step, so ask for them at provisioning time instead of discovering it after launch — a site left on plain permalinks serves every page as `?page_id=N` and drops a typed `/about/` on the homepage.
 2. Rapid sequential requests trip the fleet WAF into serving a 4,735-byte stub with HTTP 200 on every URL, which reads as a total outage. Space requests a few seconds apart, send a full Chrome User-Agent, and re-fetch once before believing a bad result. *(Superseded: see the July 29, 2026 entry "a 4,735-byte response is a write failure, not a WAF" — the stub was a local write failure, not a WAF. Corrected there, and the superseded claim is named so nobody re-derives it.)*
 
-<!-- learning:2026-07-28-the-credential-may-already-be-in-your-inbox --> **July 28, 2026** (from: jagodapasko.com, July 28, 2026)
+<!-- learning:2026-07-28-the-credential-may-already-be-in-your-inbox --> **July 28, 2026** (from: a member's site, July 28, 2026)
 
 On **July 28, 2026** a run reported a member's site as blocked on a missing WordPress Application Password for the fifth straight day. The member had emailed that exact password **sixteen hours earlier**, replying on the same thread the DNS instructions went out on. The run had checked the ops Basecamp thread and the credentials file, and stopped there. A finished website sat unpublished for a day because nobody read the member's own reply.
 
@@ -214,9 +235,9 @@ So the work split three ways and each page went through exactly one owner: gener
 
 Learned July 29, 2026.
 
-<!-- learning:2026-07-29-audit-the-name-in-every-language-they-live-in --> **July 29, 2026** (from: jagodapasko.com second pass, July 29, 2026)
+<!-- learning:2026-07-29-audit-the-name-in-every-language-they-live-in --> **July 29, 2026** (from: a member site's second pass, July 29, 2026)
 
-On **July 29, 2026** a client's audit from six weeks earlier recorded **2 proof items, 24 authority points, 0 power proof**, and described her third-party footprint as very thin. A single afternoon of searching found national television coverage on two networks, a broadcast documentary segment, three long-form interviews on three independent channels, and a verified fundraiser documenting 210+ evacuations. None of it was hidden. All of it was in **Polish**, and most of it lived on other people's channels rather than her own.
+On **July 29, 2026** a client's audit from six weeks earlier recorded **2 proof items, 24 authority points, 0 power proof**, and described her third-party footprint as very thin. A single afternoon of searching found substantial third-party coverage, including television, a documentary segment and long-form interviews. None of it was hidden. All of it was in **her first language, not English**, and most of it lived on other people's channels rather than her own.
 
 **A proof library built from English-language search of a non-English person is a measurement artefact, not a finding.** So before scoring anyone's authority:
 
@@ -225,11 +246,11 @@ On **July 29, 2026** a client's audit from six weeks earlier recorded **2 proof 
 3. Treat "third-party footprint is thin" as a **hypothesis that must survive a native-language search**, never as a conclusion from an English result set. Say which languages were searched, so the next run can see the gap instead of inheriting it.
 4. Verify every video with oEmbed before publishing it — it returns the exact title, the real channel, and whether the thing is still public. Titles get paraphrased from memory otherwise, and paraphrasing someone else's video title onto a client's press page is how a credibility asset turns into an error.
 
-**Reject search summaries that conflict with primary sources.** One auto-generated summary in this run asserted the client had been "a TV director turned brain-injury recovery mentor." It was a different person with a similar name, and it contradicted a verified twenty-year finance career. A name collision inside a research tool will happily produce fluent, specific, false biography — check every claim against a source that names the person unambiguously before it reaches a published page.
+**Reject search summaries that conflict with primary sources.** One auto-generated summary in this run gave the client a confident career history that belonged to a different person with a similar name, and it contradicted her verified career. A name collision inside a research tool will happily produce fluent, specific, false biography — check every claim against a source that names the person unambiguously before it reaches a published page.
 
 <!-- learning:2026-07-29-a-4735-byte-response-is-a-write-failure-not-a-waf --> **July 29, 2026** (from: a group website-request intake daily run, July 29, 2026)
 
-Check that your tool could WRITE its output before you diagnose the server. On July 28, 2026 a run recorded a gotcha that read: "hammering a fleet site with rapid sequential curl calls trips the WAF into serving a 4,735-byte stub with http 200 for every URL — it looks exactly like the site breaking." On July 29 the same signature appeared again: nine URLs on jagodapasko.com, every one `200 4735`, identical byte count on pages that differ by 8,000 bytes. There is no WAF stub. `curl -o /tmp/pg.html` was writing to a file left behind by an earlier session's sandbox, owned by `nobody:nogroup` and not writable by the current user. curl aborts the transfer when the write fails and still reports `http_code 200` with a truncated `size_download`. Reproduced deliberately: the same URL fetched to the stale path returned 4,735 bytes; fetched to a fresh `mktemp -d` path it returned 103,652. The 4,735 is a property of the local filesystem, not of the remote host.
+Check that your tool could WRITE its output before you diagnose the server. On July 28, 2026 a run recorded a gotcha that read: "hammering a fleet site with rapid sequential curl calls trips the WAF into serving a 4,735-byte stub with http 200 for every URL — it looks exactly like the site breaking." On July 29 the same signature appeared again: nine URLs on a member's site, every one `200 4735`, identical byte count on pages that differ by 8,000 bytes. There is no WAF stub. `curl -o /tmp/pg.html` was writing to a file left behind by an earlier session's sandbox, owned by `nobody:nogroup` and not writable by the current user. curl aborts the transfer when the write fails and still reports `http_code 200` with a truncated `size_download`. Reproduced deliberately: the same URL fetched to the stale path returned 4,735 bytes; fetched to a fresh `mktemp -d` path it returned 103,652. The 4,735 is a property of the local filesystem, not of the remote host.
 
 The rule: write every fetch into a directory you just created (`W=$(mktemp -d)`), never into a fixed `/tmp/<name>` that a previous run or a previous session may own. When a response looks wrong, run `ls -l` on the output path and compare `size_download` against `wc -c` of the file before forming any theory about the server. Identical byte counts across URLs that should differ is the tell — real pages are never the same size by accident.
 
@@ -237,11 +258,11 @@ The wider lesson is about what a gotcha costs when it is wrong. That note had al
 
 <!-- learning:2026-07-29-a-blocker-with-a-deadline-becomes-a-todo-on-that-date --> **July 29, 2026** (from: a group website-request intake daily run, July 29, 2026)
 
-A status line repeated daily is not an escalation. Christine Boers-Doets's site was finished on July 8, 2026 and sat serving the WordPress sample page for twelve days waiting on one WordPress Application Password — four clicks by one person. Across five consecutive daily runs it appeared as a bullet in a status comment on a thread that person reads, and across five consecutive days nothing happened. The member emailed twice asking why her URL did not work; her programme lead escalated on her behalf. Every report was accurate and every report was ignorable, because a bullet in a status update has no owner, no due date and no place it shows up again tomorrow.
+A status line repeated daily is not an escalation. A member's site was finished on July 8, 2026 and sat serving the WordPress sample page for twelve days waiting on one WordPress Application Password — four clicks by one person. Across five consecutive daily runs it appeared as a bullet in a status comment on a thread that person reads, and across five consecutive days nothing happened. The member emailed twice asking why her URL did not work; her programme lead escalated on her behalf. Every report was accurate and every report was ignorable, because a bullet in a status update has no owner, no due date and no place it shows up again tomorrow.
 
 The rule: when a run identifies work it cannot do itself, it names the person, writes the exact steps, and sets the date on which a status line becomes a task. On that date it files the task — for us, a Basecamp to-do assigned to the named owner, carrying the full spec (which site, which screen, what to name the key, what to paste back, what happens once it lands). July 28's run wrote the deadline into the ledger — "if it is not posted by the 7/29 run, escalate it to a to-do" — and July 29's run fired it. That handoff is the whole mechanism: the run that spots the block sets the trigger, the next run pulls it. Without the written trigger the item just ages inside green reports.
 
-Two details that make the to-do land instead of adding noise. Write the ask as the smallest true unit of work — "four clicks, here they are" beats "unblock Christine" — because an owner estimates before they act. And carry forward what the last identical task taught: on the previous site the key was minted under a different WordPress user than the username quoted beside it, so the to-do asks for the username too.
+Two details that make the to-do land instead of adding noise. Write the ask as the smallest true unit of work — "four clicks, here they are" beats "unblock the member" — because an owner estimates before they act. And carry forward what the last identical task taught: on the previous site the key was minted under a different WordPress user than the username quoted beside it, so the to-do asks for the username too.
 
 <!-- learning:2026-07-29-read-the-plugin-source-before-writing-to-its-table --> **July 29, 2026** (from: collapsing 24 redirect chains across localservicespotlight.com + dennisyu.com, July 29, 2026)
 
@@ -266,17 +287,17 @@ So both plugins were downloaded from the wordpress.org repo at the exact install
 
 Learned July 29, 2026.
 
-<!-- learning:2026-07-30-a-credential-that-arrives-is-not-a-credential-that-works --> **July 30, 2026** (from: a group website-request intake, July 30, 2026 — Christine Boers-Doets application password)
+<!-- learning:2026-07-30-a-credential-that-arrives-is-not-a-credential-that-works --> **July 30, 2026** (from: a group website-request intake, July 30, 2026 — a member's application password)
 
-A credential that ARRIVES is not a credential that WORKS. Christine Boers-Doets' WordPress Application Password was the single blocker on a finished site for 13 days. The morning it finally came in — pasted by Muzamil in an email alongside Jagoda's — the reflex was to mark the blocker cleared, store the key, and publish. That would have been wrong for the second time on this same project. The key does not authenticate. Tested against the live `.nl` install under 15 usernames (the two real users the REST API lists, plus admin, operations, blitzadmin and nine more): every one returns `rest_not_logged_in`, the same 401 a request with no credentials gets.
+A credential that ARRIVES is not a credential that WORKS. A member's WordPress Application Password was the single blocker on a finished site for 13 days. The morning it finally came in — a teammate pasted it in an email alongside another member's key — the reflex was to mark the blocker cleared, store the key, and publish. That would have been wrong for the second time on this same project. The key does not authenticate. Tested against the live install under 15 usernames, including the two the REST API lists: every one returns `rest_not_logged_in`, the same 401 a request with no credentials gets.
 
-The rule: probe a freshly-received credential against the LIVE target before you advance a status, store it, or report the block cleared. And probe it with a check you have PROVEN can both pass and fail in the same breath — a check that cannot fail is not a check. Here the proof was a positive and a negative control run right next to the real test: Jagoda's key returned 200 on `/wp/v2/users/me?context=edit` and on `/wp/v2/settings`, and a deliberately bogus key returned 401. Only against those two poles does Christine's key returning 401 mean something. Without them, 401 could just as easily have been the whole site rejecting Basic auth, and "her key is bad" would have been an unfounded guess.
+The rule: probe a freshly-received credential against the LIVE target before you advance a status, store it, or report the block cleared. And probe it with a check you have PROVEN can both pass and fail in the same breath — a check that cannot fail is not a check. Here the proof was a positive and a negative control run right next to the real test: the other member's key returned 200 on `/wp/v2/users/me?context=edit` and on `/wp/v2/settings`, and a deliberately bogus key returned 401. Only against those two poles does the failing key's 401 mean something. Without them, 401 could just as easily have been the whole site rejecting Basic auth, and "the key is bad" would have been an unfounded guess.
 
-The same-batch control is what turned a vague "the credential doesn't work" into a precise, actionable finding. Jagoda's key came from the identical email and authenticated cleanly — so it is not the email, not the paste channel, not the fleet, not the WAF. The fault is isolated to this one key or the install it was minted on. That specificity is the difference between an email that says "please look at Christine's password" (which generates a reply asking what's wrong) and one that says "re-mint it on the `.nl` install, SiteId 2360, the christineboers profile" (which gets done).
+The same-batch control is what turned a vague "the credential doesn't work" into a precise, actionable finding. The other member's key came from the identical email and authenticated cleanly — so it is not the email, not the paste channel, not the fleet, not the WAF. The fault is isolated to this one key or the install it was minted on. That specificity is the difference between an email that says "please look at the member's password" (which generates a reply asking what's wrong) and one that says "re-mint it on the new install, SiteId NNNN, under user `<login>`" (which gets done).
 
-The most likely cause carries its own reusable lesson: on a domain that was re-mapped between TLDs, the old and new installs are SEPARATE WordPress sites. Christine's site moved from `.com` (SiteId 2348) to `.nl` (SiteId 2360); the `.com` now resolves to a GoDaddy/Fastly parking page and its old WordPress on our IP no longer serves. An Application Password minted on the old install fails on the new one with the exact same `rest_not_logged_in` as a wrong password — indistinguishable by status code alone. When a key fails, name which install it was probably minted on rather than reporting "bad credential"; the fix (re-mint on the correct install) is invisible until you do.
+The most likely cause carries its own reusable lesson: when a domain move creates a new install, the old and new installs are SEPARATE WordPress sites, each with its own site ID. Here the site behind the failing key had moved to a new domain; the old domain now shows a parking page, and its old WordPress no longer serves. An Application Password minted on the old install fails on the new one with the exact same `rest_not_logged_in` as a wrong password — indistinguishable by status code alone. When a key fails, name which install it was probably minted on rather than reporting "bad credential"; the fix (re-mint on the correct install) is invisible until you do.
 
-One trap worth flagging: `/wp/v2/users` only lists users who have published posts, so the real service account can be invisible to it. Jagoda's working key belonged to WP user #1 `admin`, which the public user list never showed. So when a key fails on the two listed users, try likely service usernames (admin / operations / blitzadmin) before concluding anything — the account it was minted under may not be one the API will name for you. Here all 15 still failed, which is itself the finding, not a reason to stop early.
+One trap worth flagging: `/wp/v2/users` only lists users who have published posts, so the real service account can be invisible to it. The other member's working key belonged to WP user #1, the default admin account, which the public user list never showed. So when a key fails on the two listed users, try the likely service accounts, starting with the install's first account, before concluding anything — the account it was minted under may not be one the API will name for you. Here all 15 still failed, which is itself the finding, not a reason to stop early.
 
 <!-- learning:2026-08-01-a-quiet-queue-may-be-a-disconnected-one --> **August 1, 2026** (from: a group website-request intake)
 
@@ -295,16 +316,16 @@ Adopt as standing practice:
 
 **"Does not resolve" and "is not registered" look identical to `dig +short` and have completely different owners. Ask the TLD's own authoritative server, with controls.**
 
-Four member domains were on a live ops ticket that said "point the A-record at the fleet." Two of them — `anneliesalminen.com` and `piamuggerud.com` — are not registered at all. There is no zone to add a record to. `dig +short A` returned empty for them, which reads as "DNS not configured yet" and had been reported that way for four weeks. Ops would have gone looking in GoDaddy for zones that do not exist.
+Four member domains were on a live ops ticket that said "point the A-record at the fleet." Two of them are not registered at all. There is no zone to add a record to. `dig +short A` returned empty for them, which reads as "DNS not configured yet" and had been reported that way for four weeks. Ops would have gone looking in GoDaddy for zones that do not exist.
 
 Adopt as standing practice:
 
 1. **Query the registry, not a resolver.** `dig @a.gtld-servers.net <domain> NS` and read the rcode: `NXDOMAIN` means no registry delegation (unregistered, or registered with no nameservers — either way the fix is at the registrar). `NOERROR` with an NS referral means registered and delegated, and only then is "add an A record" a real instruction.
 2. **Run both controls in the same call or the result is unfalsifiable.** A made-up domain as the negative control (must return NXDOMAIN) and a known-good domain from the same batch as the positive control (must return an NS referral). Without them, an NXDOMAIN could be a network artifact. With them it is a finding you can put in front of a client.
-3. **Before repointing any domain at the fleet, fetch its root and read the title.** The email-safety rule catches MX; it does not catch a working homepage. `lisasennhauserkelly.com` matched every "built but never provisioned" description in the queue while serving the member's real live business site at HTTP 200. Repointing it would have destroyed live work. Check for a live site *and* live email, separately.
+3. **Before repointing any domain at the fleet, fetch its root and read the title.** The email-safety rule catches MX; it does not catch a working homepage. One member's domain matched every "built but never provisioned" description in the queue while serving the member's real live business site at HTTP 200. Repointing it would have destroyed live work. Check for a live site *and* live email, separately.
 4. **Correct a wrong public status the same day you find it.** Two of eight entries on a client-visible list were mis-diagnosed as waiting on our DNS. Left alone, the members would have waited on an action nobody could take. Naming the real blocker moved two items from an ops backlog to a one-message ask.
 
-<!-- learning:2026-08-02-a-fix-in-one-copy-of-a-script-is-not-a-fix --> **August 2, 2026** (from: the group website intake — Christine's publish package still carried the render bug fixed in Jagoda's builder five days earlier)
+<!-- learning:2026-08-02-a-fix-in-one-copy-of-a-script-is-not-a-fix --> **August 2, 2026** (from: the group website intake — a member's publish package still carried the render bug fixed in another member's builder five days earlier)
 
 ### "Port this fix to the other packages" is a note, and notes do not execute
 
@@ -319,7 +340,7 @@ Nothing was neglected. The instruction was written down, in the right place, by 
 1. **A per-entity copy of a build script is a fix-propagation bug waiting to happen.** The moment there are two, a fix lands in one. Generate all of them from one function; adding an entity becomes a row in a table, not a new file to keep in sync.
 2. **When a run's own log says "port this," that is the run admitting it did not finish.** Either port it in the same run or make the port unnecessary by moving the logic somewhere shared. Leaving it as an instruction transfers a known defect to whoever reads the log next — and nobody read it.
 3. **The most dangerous artifact is the one described as "one command away."** It gets no further review precisely because it is considered ready. Re-derive a ready-to-ship artifact from source before shipping it, especially if it was built before a fix you know about.
-4. **Regenerating found a second defect in the same pass:** the config carried hand-typed taglines, and one already disagreed with the member's own page ("architect-led renovation guidance" vs the page's "Certified Passive Building Designer"). A fact the artifact already states should be read off the artifact, not maintained beside it.
+4. **Regenerating found a second defect in the same pass:** the config carried hand-typed taglines, and one already disagreed with the member's own page (the config's tagline described a different specialty than the one the page states). A fact the artifact already states should be read off the artifact, not maintained beside it.
 
 Learned August 2, 2026.
 
@@ -329,7 +350,7 @@ Learned August 2, 2026.
 
 A member's finished site sat unpublished for sixteen days on one missing Application Password. Three escalations went out over four days: a comment on an assigned to-do, a line on the client thread, and an email. Each asked, in good faith, for "an Application Password for `<domain>`."
 
-The reply arrived with a key and a link to where it had first been posted. It was the same key that had been failing since day 12 — minted on the member's *old* `.com` install, which is a separate WordPress from the live `.nl` site she was moved to. It returns 401 under every username, and the sender's own status export said `hasAppPass:false` for the new site.
+The reply arrived with a key and a link to where it had first been posted. It was the same key that had been failing since day 12 — minted on the member's *old* install, which is a separate WordPress from the live site the member was moved to after a domain move. It returns 401 under every username, and the sender's own status export said `hasAppPass:false` for the new site.
 
 Nobody dropped anything. The ask named a **domain** and a **credential type**, and the person doing the work reasonably read that as "send the password for that domain" — and one existed. The word that was missing was the verb, and the target.
 
