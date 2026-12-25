@@ -487,7 +487,9 @@ def swimlane(b, ctx):
     ly = H - 8
     g.append(f'<rect x="{lab}" y="{ly - 8}" width="10" height="8" class="bar"/><text x="{lab + 14}" y="{ly}" class="tl">agent, after approval</text>')
     g.append(f'<rect x="{lab + 140}" y="{ly - 8}" width="10" height="8" class="bar ro"/><text x="{lab + 154}" y="{ly}" class="tl">agent, read-only</text>')
-    g.append(f'<rect x="{lab + 262}" y="{ly - 8}" width="10" height="8" class="bar alt"/><text x="{lab + 276}" y="{ly}" class="tl">only a person can do it (◆ = a dated decision)</text>')
+    g.append(f'<rect x="{lab + 262}" y="{ly - 8}" width="10" height="8" class="bar alt"/><text x="{lab + 276}" y="{ly}" class="tl">only a person can do it</text>')
+    g.append(f'<path d="M{lab + 393} {ly - 4} L{lab + 398} {ly - 9} L{lab + 403} {ly - 4} L{lab + 398} {ly + 1} Z" class="bar alt"/>'
+             f'<text x="{lab + 407}" y="{ly}" class="tl">a dated decision</text>')
     return f'<div class="blk swim" {_span(b)}>{_title(b)}{_svg(Wd, H, "".join(g))}{_caption(b, ctx)}</div>'
 
 
@@ -506,7 +508,8 @@ def matrix(b, ctx):
         px = p + 8 + (Wd - p - 24) * float(pt.get("x", 0.5))
         py = 16 + (H - p - 28) * (1 - float(pt.get("y", 0.5)))
         st = STATE_CLASS.get(str(pt.get("state", "OBSERVED")).upper(), "obs")
-        right = px < Wd * 0.62
+        side = str(pt.get("side", "")).lower()
+        right = side != "left" if side in ("left", "right") else px < Wd * 0.62
         g.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="7" class="dot n-{st}"/>')
         g.append(f'<text x="{px + (11 if right else -11):.1f}" y="{py + 4:.1f}" class="tl2b" text-anchor="{"start" if right else "end"}">{E(str(pt.get("label", ""))[:30])}</text>')
     return f'<div class="blk matrix" {_span(b)}>{_title(b)}{_svg(Wd, H, "".join(g))}{_caption(b, ctx)}</div>'
