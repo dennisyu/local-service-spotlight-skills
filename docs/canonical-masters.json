@@ -239,6 +239,45 @@
         "by": "Home Codex",
         "what": "Opened the framework home, followed its Goals, Content and Targeting guide, and checked its link to the long-form essay. The operational reference retains the version and owner acceptance verified on November 29."
       }
+    },
+    {
+      "topic": "xyz-model",
+      "subject": "The XYZ model",
+      "entity_type": "concept",
+      "owner_function": "Dennis Yu's own site (dennisyu.com content)",
+      "source_of_truth": {
+        "url": "https://dennisyu.com/now-your-turn/",
+        "note": "\"I help X achieve Y via Z.\" X is who you help, Y is what they get, Z is how you do it. It is the one-sentence version of Goals, Content, Targeting. Dennis named it as what he teaches on 2026-12-25."
+      },
+      "hub": {
+        "url": "https://dennisyu.com/now-your-turn/",
+        "role": "Owns the topic: the formula, a fill-in tool, worked examples for local service businesses and six tests. Improve this page instead of writing a new XYZ article."
+      },
+      "skins": [
+        {
+          "url": "https://blitzmetrics.com/xyz-method-and-how-its-powerful/",
+          "role": "Short 2022 article and video on choosing a niche with the same sentence. Keep it as a supporting page.",
+          "gap": "It does not link to the hub yet (read 2026-12-25)."
+        }
+      ],
+      "related": [
+        {
+          "url": "https://blitzmetrics.com/gct-business-strategy/",
+          "role": "The full Goals, Content, Targeting framework."
+        }
+      ],
+      "owning_skill": {
+        "name": "personal-brand-strategist",
+        "in_this_repo": true,
+        "note": "Its one-sentence differentiation step is where the XYZ sentence gets written."
+      },
+      "cadence": "When a real XYZ sentence teaches something new, add it to the hub as an example.",
+      "claim_id_pattern": "master:xyz-model:<pass>:<YYYY-MM-DD>",
+      "last_verified": {
+        "date": "2026-12-25",
+        "by": "Claude Code (home-claude)",
+        "what": "Opened the hub signed out at 1280 and 390 pixels wide after it was rebuilt that day, and read the BlitzMetrics article. Both answered HTTP 200."
+      }
     }
   ]
 }
