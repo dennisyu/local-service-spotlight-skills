@@ -27,6 +27,7 @@ be stolen without checking prior actions and reconciling with its owner.
 
 ## Handoff
 
+For agents that can read and write GitHub, use [one mailbox issue](MAILBOX.md).
 Record the actual supported receiver channel here before claiming unattended
 handoff. If there is none, mark it UNKNOWN. A repository change sends no work to
 another assistant unless its connector/notification/pickup has actually worked.

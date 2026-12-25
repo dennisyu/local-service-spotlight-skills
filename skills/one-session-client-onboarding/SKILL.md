@@ -26,7 +26,7 @@ Splitting access, local-service account setup, and content confirmation across s
 
 White glove means we fill the forms. Agents do most of the work from the audit already run. The client confirms and clicks access.
 
-Project boards are a temporary window so a human can see the work. They are not the system of record. If the skill, the access list, the prefilled GCT, and the Friday MAA date already exist, nothing should wait on a person to remember, assign, or chase it.
+Project boards are a temporary window so a human can see the work. They are not the system of record; each client's access record lives in that project's Access thread, which Operations keeps current. If the skill, the access list, the prefilled GCT, and the Friday MAA date already exist, nothing should wait on a person to remember, assign, or chase it.
 
 ## Before the session (agent, no client time)
 
@@ -35,7 +35,7 @@ Project boards are a temporary window so a human can see the work. They are not 
    not an engagement.
 2. Read the accepted `gct-screen` brief and independent review. Never replace unknowns
    with zero or invent a weighted score.
-3. Run `client-access-checklist` against public HTML and authorized credential references.
+3. Run `client-access-checklist` (including its central-seat gate) against public HTML and authorized credential references.
    Ask only for rows that are actually missing. Never add users, mint credentials, or
    change permissions without the account owner's action/approval.
 4. Prefill GCT (Goals, Content, Targeting) from the accepted screen, quick audit, site,
@@ -52,7 +52,7 @@ Project boards are a temporary window so a human can see the work. They are not 
 This is access plus confirm. It is not a sales close and not a 3-hour discovery.
 
 1. Walk the prefilled GCT. Client corrects, does not start from a blank form.
-2. Grant access for every missing row. Client keeps owner. We take partner/manager. Mint a CMS application password in the same sitting. Prefer a person user, not a shared admin.
+2. Grant access for every missing row to the central seat, the team's shared operating access account (`access@localservicespotlight.com` for Local Service Spotlight; Meta: the company's Meta Business Suite as Partner). Client keeps owner. We take partner/manager on the central seat. Mint a CMS application password under the central-seat user in the same sitting, stored in the approved secret store. The central seat holds access; project leads and team members get delegated seats from it afterwards. Never share logins.
 3. Confirm the one requirement list is empty or has a named owner and date for anything still blocked.
 4. Lock week-one cadence: one touch per week through month one (MAA every Friday; extra only if a to-do is still open).
 5. Say the Friday date out loud. That is when they see the first report.
@@ -62,8 +62,9 @@ Do not schedule a second call to "finish access" or "finish the form." Anything 
 ## After the session (agent)
 
 1. Re-run the access audit. Rows 1-4 green, or a routed blocker with owner and date.
+   Record the central-seat gate result in the Access thread: PASSED with date, or the open rows and exceptions.
 2. Record credentials and the register. A credential that arrived is not a credential that works: probe it on the live target before clearing the row.
-3. Post the session receipt: what went green, what is blocked, the Friday MAA date, whether it was one session.
+3. Post the session receipt in the Access thread: what went green, what is blocked, the Friday MAA date, whether it was one session.
 4. Start the weekly MAA loop. Silence is valid when nothing material changed.
 
 ## Metrics
@@ -72,6 +73,8 @@ Do not schedule a second call to "finish access" or "finish the form." Anything 
 - Sessions used (target: 1)
 - Percent of GCT fields prefilled by the agent before the client saw them
 - Access rows 1-4 green at end of session
+- Gate rows (Essential 6 plus posting channels) YES for the central seat, with screenshot proof, or recorded exceptions
+- Days from signup to gate PASSED
 - Open client to-dos older than 7 days (should be 0, or named with a date)
 
 ## Do not
@@ -79,10 +82,44 @@ Do not schedule a second call to "finish access" or "finish the form." Anything 
 - Add more discovery questions to the client form
 - Invent a 3-hour discovery call for an account owner to run
 - Leave access as "someone will schedule a call"
-- Treat a page or a project thread as the process
+- Treat a page or a project thread as the process (the Access thread is the access record, not the process)
 - Route work to the nearest human
 - Enter a password into a login form
 - Start work on a dead engagement
+- Start Content Factory, ads or site work before the central-seat gate passes
+- Accept a shared client login, a personal account or a lead's own seat in place of the central seat
+- Share logins
+
+## Central-seat access gate (added Dec 24, 2026)
+
+The one session ends with access on the central seat, not with access somewhere.
+Outside Local Service Spotlight, "the central seat" means the operating account
+configured for that installation.
+
+1. **Day 0, before the session.** Operations creates or confirms the client's
+   project, adds the central seat to it, and posts the Access thread from the
+   template. The Access thread is the access record for the client.
+2. **Day 1 / in the session.** Send the Meta Partner request (company Meta
+   Business Suite, Partner) and the Google invites to the central seat. The
+   client keeps owner; we take partner/manager on the central seat. Follow up on
+   day 3 and day 7 if rows stay open. Any client message may be sent without a draft under D-2026-12-24-send-without-draft, except messages about legal matters or money, or to people the owner has never been in touch with, which stay drafts for the owner's review.
+3. **Gate.** No Content Factory, ads or site work starts until the Essential 6
+   (Google Business Profile, Search Console, GA4, Google Ads when in scope, Meta
+   Facebook + Instagram + Ads, website/CMS) plus the posting channels (Facebook
+   Page, Instagram, Google Business Profile, YouTube, website) show YES for the
+   central seat (Meta: the Business Suite), with screenshot proof in the Access
+   thread. If the client declines an item, record it as a deliberate exception
+   with the client's reason, the date and who recorded it.
+4. **Delegation.** After the gate, Operations delegates seats to the project lead
+   and team from the central seat. Never share logins. A person seat is in
+   addition to the central seat.
+5. **Backup path.** Name a backup lead in the Access thread. When the lead is
+   out, the backup, Operations or the content desk works from the central seat.
+6. **Weekly re-check.** The weekly access check lists new NO and UNKNOWN items;
+   Operations updates the Access thread and routes fixes.
+7. **Offboarding.** When the client becomes Not Active, remove delegated seats,
+   hand back or remove central-seat access as the client prefers, rotate vault
+   entries, and keep the record.
 
 ## Related
 
@@ -1601,10 +1638,15 @@ Marker: `HUMAN-REVIEW-WHEN-IT-MATTERS-2026-11-04`.
   self-sourced claim may come back only as the subject's own attributed statement, after their
   written confirmation.
 - **Why:** an audit in November 2026 found an exit size, an award and a "main stage" credential
-  that no public record supported and the subject never said on camera. The earliest record was
-  an agent-written site update. Four of our own articles had then repeated the lines, one of them
-  beside the sentence that every figure was public and verifiable. Retiring them took two
-  publication runs across three domains, plus an image file and its sitemap entry.
+  stated as plain fact on a client's site, and four of our own articles repeated them, one beside
+  the sentence that every figure was public and verifiable. No public record supported them. We
+  first traced them to an agent-written site update and believed the subject had never said
+  them. A later check of an older public video, on our own channel, found him saying all three
+  himself, unverified. That check first reported two, because the award phrase was split across
+  two caption lines. Both halves are the lesson: our copy turned an unverified self-description
+  into fact, and the trace was not finished until every recording and draft had been searched as
+  joined text, not line by line. Retiring the lines took two publication runs across three
+  domains, plus an image file and its sitemap entry.
 
 No honest regex can trace where a claim first appeared or decide whether a quote is framed as
 retired. Enforce this rule in `evidence-verification`, in the audit acceptance tests and in the

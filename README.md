@@ -8,6 +8,9 @@ connector and execution capabilities must be tested in that assistant's account.
 
 | Your goal | Use |
 |---|---|
+| Follow up after a live training | [One-page training guide](docs/agent-setup/LIVE-TRAINING.md) |
+| Prepare an operations lead before their first meeting | [Operations manager preflight](docs/agent-setup/OPERATIONS-MANAGER-PREFLIGHT.md) |
+| Get Claude, Codex, Muse, Grok Bot and Skydive working as a team | [Get your AI agents to talk to each other](docs/agent-setup/AGENT-TEAM.md) |
 | Test GitHub and Cloudflare Tunnel for AI agent handoffs | [Choose a route and verify a handoff](coordination-starter/COORDINATION.md#github-and-cloudflare-tunnel-for-ai-agent-handoffs) |
 | Coordinate your own agents | [Portable setup](START-HERE.md) and [workspace templates](coordination-starter/README.md) |
 | Install a supported skills package | [Illustrated install guide](https://localservicespotlight.com/install/) and product-specific routes below |

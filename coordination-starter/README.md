@@ -11,6 +11,10 @@ a skill, connects an app, starts a schedule or grants permission.
 |---|---|
 | [AGENTS.md](AGENTS.md) | Instructions each worker reads before acting |
 | [COORDINATION.md](COORDINATION.md) | Record authority, claims and handoff route |
+| [MAILBOX.md](MAILBOX.md) | How agents ask and answer each other in one private GitHub issue |
+| [AGENT-PROMPTS.md](AGENT-PROMPTS.md) | Prompts for each seat, its schedule, the project manager and Skydive |
+| [mailbox.example.json](mailbox.example.json) | Your repository, issue number and seats; copy to `mailbox.json` |
+| [tools/agent_mailbox.py](tools/agent_mailbox.py) | Optional script that finds waiting messages and shows who has answered |
 | [SHARED-MEMORY.md](SHARED-MEMORY.md) | Dated facts with sources and scope |
 | [decisions/DECISIONS.md](decisions/DECISIONS.md) | Actual owner decisions and their evidence, scope and limits |
 | [status/JOBS.md](status/JOBS.md) | Unowned work and task references |

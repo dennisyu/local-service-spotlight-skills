@@ -30,6 +30,8 @@ publishing and measurement. Mark an out-of-scope row `N/A` with its reason;
 record a blocker or approved exception rather than invent access or install an
 unneeded CMS/tag manager. A read-only audit may proceed on public evidence while
 a dependent publishing action remains blocked.
+Rows 1–4 are the measurement gate. The central-seat gate below decides **who**
+holds each row and adds the posting channels.
 
 | # | Access | Evidence of readiness |
 |---|---|---|
@@ -98,6 +100,8 @@ a dependent publishing action remains blocked.
 - [ ] Applicable sitemap and measurement tests use the intended property and live source.
 - [ ] Any missing-access request states the minimum exact gap and required product approval.
 - [ ] A receiving worker independently reads the intended artifact before a cross-runtime delivery or adoption claim.
+- [ ] The central-seat gate is PASSED, or its exceptions are recorded, in the Access
+  thread before Content Factory, ads or site work starts.
 
 ## Portable technical lessons
 
@@ -131,9 +135,69 @@ a dependent publishing action remains blocked.
   secrets stay in the approved store and exposed credentials follow the authorized
   rotation procedure.
 
+## Central-seat gate (added Dec 24, 2026)
+
+**Every grant lands on the central seat first.** The central seat is the team's
+shared operating access account (for Local Service Spotlight engagements,
+`access@localservicespotlight.com`; for Meta, meaning Facebook, Instagram and
+Meta ads, the company's Meta Business Suite added as a Partner). Operations then
+delegates from the central seat to the project lead and team. A named person seat
+is always **in addition to** the central seat, never instead of it. Never share
+logins, and do not accept a shared client login as the grant. Where a system
+cannot add a user, the login goes in the approved vault and the Access thread
+records only that the vault holds it for the central seat.
+
+*(This file ships in public download packs. Outside Local Service Spotlight,
+"the central seat" means the operating account configured for that installation.
+Keep installation-specific addresses in the internal runbook.)*
+
+**Day 0.** Create or confirm the project record, add the central seat to it, and
+post the Access thread from the template. The Access thread is the access record:
+platform, holder, role, screenshot proof, date verified. Never paste a password,
+code or token there.
+
+**Day 1.** Prepare one access request listing every missing row, with the exact
+identity and role: the Meta Partner request and the Google invites to the central
+seat. Follow up on day 3 and day 7, then offer a short access call. Any client message may be sent without a draft under D-2026-12-24-send-without-draft, except messages about legal matters or money, or to people the owner has never been in touch with, which stay drafts for the owner's review.
+
+**The gate.** No Content Factory, ads or site work starts until the Essential 6
+(Google Business Profile, Search Console, GA4, Google Ads when in scope, Meta
+Facebook + Instagram + Ads, website/CMS) **plus the posting channels** (Facebook
+Page, Instagram, Google Business Profile, YouTube, website) show YES for the
+central seat, with screenshot proof in the Access thread. Rows 1–4 above stay the
+measurement gate; the central-seat gate adds who holds each row and adds the
+posting channels.
+
+- YES: the central seat (or the Business Suite) holds it, proven by screenshot.
+- NO: missing, requested but not granted, or held only by a personal account, a
+  lead's own login, a former team member, or a shared client login.
+- UNKNOWN: no record either way. UNKNOWN does not pass the gate.
+- Exception: the client declined, or the property does not exist or is out of
+  scope. Record the client's reason, the date and who recorded it in the Access
+  thread.
+
+**After the gate.** Operations delegates seats to the lead and specialists from
+the central seat and records each one in the Access thread. Each person signs in
+as themselves.
+
+**Backup path.** Each client has a named backup lead. When the lead is out, the
+backup, Operations or the content desk works from the central seat (or their own
+delegated seat), checking the Access thread first. The client is not asked again
+for access already granted.
+
+**Weekly re-check.** Run the weekly access check, review new NO and UNKNOWN
+items, and update the Access thread the same day access changes. A property that
+drops from YES is urgent when it is a posting channel.
+
+**Offboarding.** When a client becomes Not Active, remove delegated seats, hand
+back or remove the central seat as the client prefers, rotate vault entries, and
+keep the Access thread. Removing access is an account-owner action; this
+checklist grants no permission to change it.
+
 ## Related methods and checks
 
-Use `weekly-brand-maa` for recurring measurement, `measurement-analytics` for
+Use `one-session-client-onboarding` for the onboarding session that runs the
+central-seat gate, `weekly-brand-maa` for recurring measurement, `measurement-analytics` for
 measurement design and the actual website-builder skill for authorized release.
 Follow [existing access reuse](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/standards/reuse-existing-authorized-access.md),
 [analytics verification](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/standards/analytics-on-every-page.md),
@@ -1652,10 +1716,15 @@ Marker: `HUMAN-REVIEW-WHEN-IT-MATTERS-2026-11-04`.
   self-sourced claim may come back only as the subject's own attributed statement, after their
   written confirmation.
 - **Why:** an audit in November 2026 found an exit size, an award and a "main stage" credential
-  that no public record supported and the subject never said on camera. The earliest record was
-  an agent-written site update. Four of our own articles had then repeated the lines, one of them
-  beside the sentence that every figure was public and verifiable. Retiring them took two
-  publication runs across three domains, plus an image file and its sitemap entry.
+  stated as plain fact on a client's site, and four of our own articles repeated them, one beside
+  the sentence that every figure was public and verifiable. No public record supported them. We
+  first traced them to an agent-written site update and believed the subject had never said
+  them. A later check of an older public video, on our own channel, found him saying all three
+  himself, unverified. That check first reported two, because the award phrase was split across
+  two caption lines. Both halves are the lesson: our copy turned an unverified self-description
+  into fact, and the trace was not finished until every recording and draft had been searched as
+  joined text, not line by line. Retiring the lines took two publication runs across three
+  domains, plus an image file and its sitemap entry.
 
 No honest regex can trace where a claim first appeared or decide whether a quote is framed as
 retired. Enforce this rule in `evidence-verification`, in the audit acceptance tests and in the

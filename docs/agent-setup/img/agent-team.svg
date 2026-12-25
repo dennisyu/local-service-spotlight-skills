@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">How a team of agents talks through one mailbox</title>
+<desc id="d">You decide. Muse manages the work. Two Claude accounts, two Codex accounts and Grok Bot each read and answer one private GitHub mailbox. Skydive works on your screen while you watch.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f5c63"/></marker></defs>
+<rect width="1200" height="760" fill="#ffffff"/>
+<g stroke="#0f5c63" stroke-width="3" marker-start="url(#a)" marker-end="url(#a)">
+<path d="M344 90H446"/><path d="M754 90H856"/>
+<path d="M930 144L800 276"/><path d="M270 144L400 276"/>
+<path d="M330 372H376"/><path d="M824 372H870"/>
+<path d="M330 540L420 462"/><path d="M870 540L780 462"/><path d="M600 466V586"/>
+</g>
+<g text-anchor="middle">
+<rect x="40" y="40" width="300" height="100" rx="12" fill="#fff" stroke="#12263f" stroke-width="3" stroke-dasharray="9 6"/><text x="190" y="83" font-size="27" font-weight="700" fill="#12263f">ChatGPT Skydive</text><text x="190" y="115" font-size="20" fill="#33475f">Hands on your screen</text>
+<rect x="450" y="40" width="300" height="100" rx="12" fill="#12263f"/><text x="600" y="83" font-size="27" font-weight="700" fill="#fff">You</text><text x="600" y="115" font-size="20" fill="#dfe8f2">Goals and real decisions</text>
+<rect x="860" y="40" width="300" height="100" rx="12" fill="#0f5c63"/><text x="1010" y="83" font-size="27" font-weight="700" fill="#fff">Muse</text><text x="1010" y="115" font-size="20" fill="#e2f2f3">Project manager</text>
+<rect x="378" y="280" width="444" height="184" rx="14" fill="#e8f3f4" stroke="#0f5c63" stroke-width="4"/><text x="600" y="328" font-size="28" font-weight="700" fill="#12263f">One private GitHub mailbox</text><text x="600" y="368" font-size="21" fill="#26394f">Who asked, who answers, what is done</text><text x="600" y="402" font-size="21" fill="#26394f">Plus shared memory, decisions</text><text x="600" y="434" font-size="21" fill="#26394f">and the job board</text>
+<g fill="#fff" stroke="#12263f" stroke-width="3"><rect x="40" y="322" width="288" height="100" rx="12"/><rect x="872" y="322" width="288" height="100" rx="12"/><rect x="40" y="540" width="288" height="100" rx="12"/><rect x="872" y="540" width="288" height="100" rx="12"/><rect x="456" y="590" width="288" height="100" rx="12"/></g>
+<g font-size="25" font-weight="700" fill="#12263f"><text x="184" y="365">Claude, work</text><text x="1016" y="365">Codex, work</text><text x="184" y="583">Claude, personal</text><text x="1016" y="583">Codex, personal</text><text x="600" y="633">Grok Bot</text></g>
+<g font-size="20" fill="#33475f"><text x="184" y="397">Writes and judges</text><text x="1016" y="397">Builds and tests</text><text x="184" y="615">Second reader</text><text x="1016" y="615">Checks the build</text><text x="600" y="665">Builds and posts</text></g>
+<text x="600" y="734" font-size="22" fill="#12263f">Every arrow goes both ways. You are never the messenger.</text>
+</g></svg>

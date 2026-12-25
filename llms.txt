@@ -5,6 +5,10 @@
 ## Start
 
 - [Portable agent setup](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/START-HERE.md): steps, starter workspace, handoff and recovery.
+- [Get your AI agents to talk to each other](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/docs/agent-setup/AGENT-TEAM.md): roles for Muse, Claude, Codex, Grok Bot and Skydive, the harness, two accounts, safety and tests.
+- [Live training page](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/docs/agent-setup/LIVE-TRAINING.md): first round trip between two agents and a five-day plan.
+- [Agent mailbox](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/coordination-starter/MAILBOX.md): message format, statuses, script and limits.
+- [Agent prompts](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/coordination-starter/AGENT-PROMPTS.md): seat, schedule, project manager, Skydive and test prompts.
 - [GitHub and Cloudflare Tunnel for AI agent handoffs](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/coordination-starter/COORDINATION.md#github-and-cloudflare-tunnel-for-ai-agent-handoffs): transport selection, worked handoff, retry and recovery tests.
 - [Raw setup instructions](https://raw.githubusercontent.com/dennisyu/local-service-spotlight-skills/main/START-HERE.md): plain Markdown for readers that cannot extract GitHub HTML.
 - [Machine index](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/agent-setup.json): local document paths, adoption states and public guide URLs.
