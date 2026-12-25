@@ -20,7 +20,10 @@ from factory20 import render  # noqa: E402
 
 
 def ctx(actions=None, rows=None):
-    audit = {"meta": {"subject": "Test Subject", "research_cutoff": "2026-11-12"},
+    # identity CONFIRMED, so exam rows draw their scores: on HOLD (or with no identity recorded)
+    # the heatmap hatches every row and prints no number at all
+    audit = {"meta": {"subject": "Test Subject", "research_cutoff": "2026-11-12",
+                      "identity": {"status": "CONFIRMED"}},
              "actions": actions or [], "exams": {"brand_authority": {"rows": rows or []}}}
     return render.Ctx(audit, None, pathlib.Path("."))
 

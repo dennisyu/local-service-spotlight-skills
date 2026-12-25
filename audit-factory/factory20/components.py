@@ -237,8 +237,41 @@ def bars(b, ctx):
     return f'<div class="blk bars" {_span(b)}>{_title(b)}{_svg(Wd, H, "".join(g))}{_caption(b, ctx)}</div>'
 
 
+MONO_EM = 0.602        # advance width of DejaVu Sans Mono, in em: ids are drawn in it
+
+
+def fit_ids(ids, room: float, font_px: float = 7.6, limit: int = 3) -> str:
+    """The first evidence ids (at most `limit`) that fit whole in `room` px of monospace text.
+
+    SVG text does not wrap and the viewBox clips it, so an id that does not fit would be cut
+    in half. Every id still prints in the page's evidence footer."""
+    ids = [str(i) for i in (ids or []) if str(i).strip()][:limit]
+    ch = MONO_EM * font_px
+    while ids and len(" ".join(ids)) * ch > room:
+        ids.pop()
+    return " ".join(ids)
+
+
+def exam_total(res: dict) -> tuple[str, str]:
+    """(number, units) for the score box, in the same terms as the verdict beside it.
+
+    COMPLETE prints the sum out of 100. INCOMPLETE prints the known subtotal out of the
+    points actually checked ("25/90 checked"), never "/100": a reader would take 25/100 for a
+    finished score. An identity HOLD prints no number at all (rubric: no number on HOLD)."""
+    if res["status"] == "HOLD":
+        return "—", "no number"
+    if res["status"] == "INCOMPLETE":
+        return str(res["known_subtotal"]), f"/{10 * res['known_rows']} checked"
+    return str(res["total"]), "/100"
+
+
 def heatmap(b, ctx):
+    """The ten Brand Authority rows. An identity HOLD shows no number anywhere: every row is
+    hatched and labelled HOLD, because a row score for a person not yet confirmed to be the
+    subject would be a number about a namesake (rubric: identity HOLD -> no number at all)."""
     rows = ctx.exam_rows() if b.get("auto", True) and not b.get("rows") else b.get("rows", [])
+    res = ctx.exam_result()
+    hold = bool(res) and res["status"] == "HOLD"
     Wd = W(b, 12) - 150
     rowh, lab = 27, 230
     cell = max(14, int((Wd - lab - 140) / 10) - 3)
@@ -247,22 +280,32 @@ def heatmap(b, ctx):
         y = 4 + k * rowh
         g.append(f'<text x="{lab - 8}" y="{y + 17}" class="tl" text-anchor="end">{r.get("n", k + 1)}. {E(str(r.get("label") or r.get("name", ""))[:38])}</text>')
         s_ = r.get("score")
+        known = isinstance(s_, (int, float)) and not hold
         for c in range(10):
             x = lab + c * (cell + 3)
-            if isinstance(s_, (int, float)):
+            if known:
                 g.append(f'<rect x="{x}" y="{y + 4}" width="{cell}" height="{rowh - 9}" class="hc{" on" if c < s_ else ""}" rx="2"/>')
             else:
                 g.append(f'<rect x="{x}" y="{y + 4}" width="{cell}" height="{rowh - 9}" class="hatch" rx="2"/>')
         xs = lab + 10 * (cell + 3) + 8
-        sv = (f"{s_}*" if r.get("provisional") else str(s_)) if isinstance(s_, (int, float)) else "UNKNOWN"
-        g.append(f'<text x="{xs}" y="{y + 18}" class="tvb">{E(sv)}</text>')
-        ev = r.get("evidence") or []
-        g.append(f'<text x="{xs + 30}" y="{y + 17}" class="tid">{E(" ".join(ev[:3]))}</text>')
+        if known:
+            label = f"{s_}*" if r.get("provisional") else str(s_)
+        else:
+            label = "HOLD" if hold else "UNKNOWN"
+        g.append(f'<text x="{xs}" y="{y + 18}" class="tvb">{E(label)}</text>')
+        # clear the label: a score is at most two digits plus a provisional "*", "HOLD" is about
+        # 32px and "UNKNOWN" about 60px at 11px bold
+        xid = xs + (30 if known else 40 if hold else 70)
+        ids = fit_ids(r.get("evidence"), Wd - xid - 2)
+        if ids:
+            g.append(f'<text x="{xid}" y="{y + 17}" class="tid">{E(ids)}</text>')
     H = 10 + len(rows) * rowh
-    res = ctx.exam_result()
-    tot = (f'<div class="examtot"><div class="et-v">{E(str(res["total"] if res["total"] is not None else res["known_subtotal"]))}'
-           f'<span>/100</span></div><div class="et-s">{E(res["verdict"])}</div>'
-           f'<div class="et-p">Pass line {res["pass_line"]} · ten equal rows · never averaged with other exams</div></div>') if res else ""
+    tot = ""
+    if res:
+        num, units = exam_total(res)
+        tot = (f'<div class="examtot"><div class="et-v">{E(num)}<span>{E(units)}</span></div>'
+               f'<div class="et-s">{E(res["verdict"])}</div>'
+               f'<div class="et-p">Pass line {res["pass_line"]} · ten equal rows · never averaged with other exams</div></div>')
     return f'<div class="blk heatmap" {_span(b)}>{_title(b)}<div class="hmwrap">{_svg(Wd, H, "".join(g))}{tot}</div>{_caption(b, ctx)}</div>'
 
 
@@ -429,9 +472,36 @@ def timeline(b, ctx):
     return f'<div class="blk timeline" {_span(b)}>{_title(b)}{_svg(Wd, H, "".join(g))}{leg}{_caption(b, ctx)}</div>'
 
 
+SWIM_MIN_W, SWIM_GAP, SWIM_ROW, SWIM_BAR, SWIM_LANE_MIN = 30, 2, 13, 12, 34
+
+
+def pack_rows(spans: list[tuple[float, float]], gap: float = SWIM_GAP) -> list[int]:
+    """Interval packing: the row for each (x0, x1) span, so no two spans in a row touch.
+
+    Spans are placed in order of their start (ties keep their given order), each in the first
+    row whose last span ends at least `gap` px before it starts, else in a new row. Placing by
+    start makes first-fit use the fewest rows the overlaps allow."""
+    rows_end: list[float] = []
+    out = [0] * len(spans)
+    for k in sorted(range(len(spans)), key=lambda i: (spans[i][0], i)):
+        x0, x1 = spans[k]
+        r = next((j for j, end in enumerate(rows_end) if end + gap <= x0), len(rows_end))
+        if r == len(rows_end):
+            rows_end.append(x1)
+        else:
+            rows_end[r] = x1
+        out[k] = r
+    return out
+
+
 def swimlane(b, ctx):
-    # Interval-packed lanes: every action gets its own visible bar (fix 2026-11-10: the old
-    # two-sub-row stacking drew the third bar in a row on top of the first). Colour = executor.
+    """The 30/60/90 plan, one lane per function, colour by executor.
+
+    Bars that share a time window stack in rows (interval packing, `pack_rows`), and each
+    lane grows to hold its rows, so no action hides behind another: a lane of five
+    same-window actions draws five rows (fixes of 2026-11-10 and 2026-11-11; the old
+    two-row stacking by register order hid every third bar). A person's dated decision is a
+    diamond at its due date. Every bar and diamond carries data-id, its action id."""
     items = b.get("items") or ctx.plan_items()
     lanes = []
     for it in items:
@@ -440,50 +510,52 @@ def swimlane(b, ctx):
     horizon = int(b.get("horizon_days", 90))
     Wd, lab = W(b), 132
     x = lambda d: lab + (Wd - lab - 12) * min(d, horizon) / horizon
-    packed = {}
+    ch = MONO_EM * 7.6                                   # bar labels are 7.6px monospace
+    packed, heights = {}, []
     for ln in lanes:
-        rows_end = []
-        place = []
-        for it in sorted([i for i in items if i["lane"] == ln], key=lambda i: (i.get("start", 0), i.get("end", 7))):
+        row = sorted([i for i in items if i["lane"] == ln], key=lambda i: (i.get("start", 0), i.get("end", 7)))
+        spans, marks = [], []
+        for it in row:
             s0, e0 = it.get("start", 0), max(it.get("end", 7), it.get("start", 0) + 4)
-            px0, px1 = x(s0), x(s0) + max(x(e0) - x(s0), 30)
+            aid = str(it.get("id", ""))
             if str(it.get("executor", "")).upper() == "HUMAN" and it.get("due") is not None and it["due"] - s0 <= 4:
-                it = dict(it, diamond=True)
-                px0 = x(it["due"]) - 5
-                px1 = px0 + 12 + 6 * len(str(it.get("id", "")))
-            for r, end in enumerate(rows_end):
-                if px0 >= end + 3:
-                    rows_end[r] = px1; place.append((it, r, px0, px1)); break
+                # a person's dated decision: a diamond at the due date, its id to the right
+                w, x0, diamond = 12 + 6 * len(aid), x(it["due"]) - 5, True
             else:
-                rows_end.append(px1); place.append((it, len(rows_end) - 1, px0, px1))
-        packed[ln] = (place, max(len(rows_end), 1))
-    ys, y = {}, 22
-    for ln in lanes:
-        ys[ln] = y; y += 8 + 13 * packed[ln][1]
-    H = y + 22
+                w = max(x(e0) - x(s0), SWIM_MIN_W, len(aid) * ch + 8)
+                x0, diamond = x(s0), False
+            x0 = min(x0, Wd - 2 - w)                     # a late, short bar stays inside the chart
+            spans.append((x0, x0 + w))
+            marks.append(diamond)
+        rows = pack_rows(spans)
+        n_rows = max(rows) + 1 if rows else 1
+        packed[ln] = [(it, r, x0, x1, dm) for it, r, (x0, x1), dm in zip(row, rows, spans, marks)]
+        heights.append(max(SWIM_LANE_MIN, 8 + SWIM_ROW * n_rows))
+    tops = [22 + sum(heights[:li]) for li in range(len(lanes))]
+    H = 22 + sum(heights) + 22                           # 22px under the lanes hold the legend
     g = []
-    for li, ln in enumerate(lanes):
+    for li, h in enumerate(heights):
         if li % 2 == 0:
-            g.append(f'<rect x="0" y="{ys[ln]}" width="{Wd}" height="{8 + 13 * packed[ln][1]}" class="laneband"/>')
+            g.append(f'<rect x="0" y="{tops[li]}" width="{Wd}" height="{h}" class="laneband"/>')
     for d, name in ((0, b.get("today_label", "Today")), (7, "Day 7"), (30, "Day 30"), (60, "Day 60"), (90, "Day 90")):
         g.append(f'<line x1="{x(d):.1f}" y1="16" x2="{x(d):.1f}" y2="{H - 22}" class="grid"/>')
         g.append(f'<text x="{x(d):.1f}" y="12" class="td" text-anchor="{"end" if d >= horizon else "middle"}">{name}</text>')
-    for ln in lanes:
-        yb = ys[ln]
-        g.append(f'<text x="{lab - 8}" y="{yb + 4 + 6.5 * packed[ln][1] + 4}" class="tl" text-anchor="end">{E(ln[:22])}</text>')
-        for it, r, px0, px1 in packed[ln][0]:
-            yy = yb + 4 + 13 * r
+    for li, ln in enumerate(lanes):
+        g.append(f'<text x="{lab - 8}" y="{tops[li] + heights[li] / 2 + 4:.1f}" class="tl" text-anchor="end">{E(ln[:22])}</text>')
+        for it, r, px0, px1, diamond in packed[ln]:
+            yy = tops[li] + 4 + SWIM_ROW * r
+            aid = E(str(it.get("id", "")))
             ex_ = str(it.get("executor", "")).upper()
-            human = ex_ == "HUMAN"
-            cls = "bar alt" if human else ("bar ro" if ex_ == "AGENT" else "bar")
-            human = human or ex_ == "AGENT"
-            if it.get("diamond"):
+            cls = "bar alt" if ex_ == "HUMAN" else ("bar ro" if ex_ == "AGENT" else "bar")
+            dark_label = ex_ in ("HUMAN", "AGENT")
+            if diamond:
                 cxd, cyd = px0 + 5, yy + 6
-                g.append(f'<path d="M{cxd - 6:.1f} {cyd} L{cxd:.1f} {cyd - 6} L{cxd + 6:.1f} {cyd} L{cxd:.1f} {cyd + 6} Z" class="bar alt"/>')
-                g.append(f'<text x="{cxd + 9:.1f}" y="{yy + 9}" class="sl2 dk">{E(str(it.get("id", "")))}</text>')
+                g.append(f'<path d="M{cxd - 6:.1f} {cyd} L{cxd:.1f} {cyd - 6} L{cxd + 6:.1f} {cyd} L{cxd:.1f} {cyd + 6} Z" '
+                         f'class="bar alt" data-id="{aid}"/>')
+                g.append(f'<text x="{cxd + 9:.1f}" y="{yy + 9}" class="sl2 dk">{aid}</text>')
                 continue
-            g.append(f'<rect x="{px0:.1f}" y="{yy}" width="{px1 - px0:.1f}" height="12" rx="2" class="{cls}"/>')
-            g.append(f'<text x="{px0 + 4:.1f}" y="{yy + 9}" class="sl2{" dk" if human else ""}">{E(str(it.get("id", "")))}</text>')
+            g.append(f'<rect x="{px0:.1f}" y="{yy}" width="{px1 - px0:.1f}" height="{SWIM_BAR}" rx="2" class="{cls}" data-id="{aid}"/>')
+            g.append(f'<text x="{px0 + 4:.1f}" y="{yy + 9}" class="sl2{" dk" if dark_label else ""}">{aid}</text>')
     ly = H - 8
     g.append(f'<rect x="{lab}" y="{ly - 8}" width="10" height="8" class="bar"/><text x="{lab + 14}" y="{ly}" class="tl">agent, after approval</text>')
     g.append(f'<rect x="{lab + 140}" y="{ly - 8}" width="10" height="8" class="bar ro"/><text x="{lab + 154}" y="{ly}" class="tl">agent, read-only</text>')
