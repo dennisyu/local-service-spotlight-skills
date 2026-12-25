@@ -158,8 +158,7 @@ code or token there.
 
 **Day 1.** Prepare one access request listing every missing row, with the exact
 identity and role: the Meta Partner request and the Google invites to the central
-seat. Follow up on day 3 and day 7, then offer a short access call. Sending any
-client message still needs the owner's instruction or an existing send rule.
+seat. Follow up on day 3 and day 7, then offer a short access call. Any client message may be sent without a draft under D-2026-12-24-send-without-draft, except messages about legal matters or money, or to people the owner has never been in touch with, which stay drafts for the owner's review.
 
 **The gate.** No Content Factory, ads or site work starts until the Essential 6
 (Google Business Profile, Search Console, GA4, Google Ads when in scope, Meta
