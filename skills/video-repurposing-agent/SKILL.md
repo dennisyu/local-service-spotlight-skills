@@ -25,9 +25,13 @@ One block per client/member — keep it in the project or a `client.json`:
 - **Extra banned words** (client-specific), batch cap per run (default 3), and the hub URLs nothing may compete with.
 - Never store credentials in the card. Secrets stay in the operator's approved secret store; the card contains only scoped references, never values. Do not place credential files in a repository or output package.
 
+## Interview intake
+
+For each new or previously unfinished guest recording, follow [the Content Factory interview steps](https://local-service-spotlight.github.io/task-library/?task=repurpose-videos-into-blog-posts-via-content-factory#task-repurpose-videos-into-blog-posts-via-content-factory) before creating any new asset. Match the original episode, current owner and previous outputs. Reconcile held and unverified rows separately from new uploads, even on a quiet day. Keep the existing batch cap and checkpoint. Complete missing authorized work only. Use as many complete answers as the source supports, even if that is fewer than a normal clip target. Preserve the exact requested visibility and verify the article, video links and prior distribution separately.
+
 ## Step 1 — Daily watch (the part that runs before anyone is awake)
 - First run: pull the channel's full uploads playlist and write `inventory.json` (id, title, publishedAt, duration, views, thumbnail, status per video).
-- Every run after: poll newest-first and STOP at the first video already in the inventory — append only what's new. Log "0 new videos" as a valid result; never invent work.
+- Every run after: poll newest-first to the verified prior boundary. Reconcile gaps, pinned items and unfinished episodes separately, then append only genuinely new IDs. Log "0 new videos" as a valid result; never invent work.
 - How to read the channel, in order of preference: (1) YouTube Data API — playlistItems.list + videos.list, when the account has authorized access; verify the current quota cost before a batch; (2) a supported public uploads page or RSS route (`/feeds/videos.xml?channel_id=`), when actually available for the intended channel. Verify response coverage and record access limitations; do not promise zero setup or complete inventory from a feed alone.
 - Use the configured timezone and approved cadence, such as one off-peak run per channel per day. Record which read path ran. A source file or saved schedule alone does not prove an unattended firing.
 
@@ -913,6 +917,16 @@ conflicts, this governs:
 - SAE course map (Plumbing → Goals → Content → Targeting → Amplification →
   Optimization) is separate; the Content Factory block inside it is still only
   Produce → Process → Post → Promote.
+
+**Interview default (December 27, 2026).** On intake or rediscovery of an
+interview, podcast or guest recording in your assigned content work, apply the
+[interview checklist](https://dennisyu.com/how-chris-mechanic-grew-webmechanix/#interview-checklist) within the requested scope.
+Resume the existing episode by original ID, guest and date. Check the current
+owner, permissions, holds and actual destinations before doing missing work.
+Keep one article, the full recording, useful clips, captions, links, outreach
+and results together in that job. Recheck uncertain outcomes before repeating
+an action. Finish authorized work without a separate prompt. A draft, a private
+recording or a review request gives no permission to publish, send or spend.
 <!-- shared-rule:content-factory-four-stages:end -->
 
 <!-- shared-rule:explain-with-linked-examples:start -->

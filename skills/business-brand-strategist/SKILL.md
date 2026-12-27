@@ -873,6 +873,16 @@ conflicts, this governs:
 - SAE course map (Plumbing → Goals → Content → Targeting → Amplification →
   Optimization) is separate; the Content Factory block inside it is still only
   Produce → Process → Post → Promote.
+
+**Interview default (December 27, 2026).** On intake or rediscovery of an
+interview, podcast or guest recording in your assigned content work, apply the
+[interview checklist](https://dennisyu.com/how-chris-mechanic-grew-webmechanix/#interview-checklist) within the requested scope.
+Resume the existing episode by original ID, guest and date. Check the current
+owner, permissions, holds and actual destinations before doing missing work.
+Keep one article, the full recording, useful clips, captions, links, outreach
+and results together in that job. Recheck uncertain outcomes before repeating
+an action. Finish authorized work without a separate prompt. A draft, a private
+recording or a review request gives no permission to publish, send or spend.
 <!-- shared-rule:content-factory-four-stages:end -->
 
 <!-- shared-rule:explain-with-linked-examples:start -->
