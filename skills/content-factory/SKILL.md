@@ -44,8 +44,9 @@ Run the line in order. Each station feeds the next; skip one and the next breaks
 2. **Process** — transcribe, verify, and mine the source for claims, quotes, and complete
    proof moments: scene, meaning, person, true human beat, and compact receipt. Edit and
    atomize without inventing any part of them.
-3. **Post** — assemble the one canonical hub and its channel-ready derivatives. Publish cleared work within current explicit or standing authority.
-   Stage the affected item if requested or if its authority or checks are incomplete.
+3. **Post** — assemble the one canonical hub and its channel-ready derivatives. Stage by
+   default when publishing authority or checks are incomplete, or when a draft was requested.
+   Otherwise publish cleared work within current explicit or standing authority.
 4. **Promote** — rank proven organic performers and prepare Dollar-a-Day recommendations.
    Live spend, kill, scale, and audience changes require a scoped approval receipt.
 
