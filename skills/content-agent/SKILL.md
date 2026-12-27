@@ -1,6 +1,6 @@
 ---
 name: content-agent
-description: The Content Agent - drop in one raw video and get back a lightly edited YouTube upload, a blog with schema, 5-10 short-clip picks, platform social posts, and an email - grounded in YOUR transcript and YOUR files. Honor the requested delivery mode; routine publication within recorded authority proceeds, while consequential decisions or missing authority require advance review.
+description: The Content Agent - drop in one raw video and get back a lightly edited YouTube upload, a blog with schema, source-supported short-clip picks, platform social posts, and an email - grounded in YOUR transcript and YOUR files. Honor the requested delivery mode; routine publication within recorded authority proceeds, while consequential decisions or missing authority require advance review.
 rule-scopes: published-html, design-review
 ---
 
@@ -10,11 +10,15 @@ rule-scopes: published-html, design-review
 
 > **Read these first, every run:** your brand-voice document, your ideal-client file, and your links file (your real domains, offer pages, and social URLs). Everything below is grounded in those plus your transcript — and nothing else.
 
+## Interview intake
+
+For each new or previously unfinished guest recording, follow [the Content Factory interview steps](https://local-service-spotlight.github.io/task-library/?task=repurpose-videos-into-blog-posts-via-content-factory#task-repurpose-videos-into-blog-posts-via-content-factory) before creating any new asset. Match the original episode, current owner and previous outputs. Reconcile held and unverified rows separately from new uploads, even on a quiet day. Keep the existing batch cap and checkpoint. Complete missing authorized work only. Use as many complete answers as the source supports, even if that is fewer than a normal clip target. Preserve the exact requested visibility and verify the article, video links and prior distribution separately.
+
 ## The promise
 One recording in. Six outputs in the requested delivery mode. Honor explicit draft/private requests; routine authorized publication follows selective review:
 1. A lightly edited video in the explicitly configured visibility (or staged as an upload kit when upload authority is missing).
 2. A **blog post** (2,000–3,500 words; drafted or published according to recorded authority and requested delivery) with the video embedded, a 3-line TL;DR, and the cleaned transcript at the bottom.
-3. **5–10 short-clip picks** with timestamps, hooks, and per-platform captions.
+3. **Source-supported short-clip picks** with timestamps, hooks, and per-platform captions.
 4. **3–4 platform-native social posts** (LinkedIn · Instagram carousel script · X thread · Threads).
 5. **One email** to your list, in your newsletter's voice.
 6. **Schema + internal links**: JSON-LD for the post and a prioritized, reader-helpful set of proposed incoming links from existing pages. Do not pad the set to reach a count.
@@ -46,7 +50,7 @@ Work from three folders — **Knowledge Base** (voice, ideal client, links), **R
 4. **Target keyword.** From the transcript's strongest theme + your positioning: one keyword you can actually win (specific beats glamorous). One line of why.
 5. **Blog draft.** Restructure the transcript into an article in your voice: hook open, H2/H3s, verbatim quote callouts, 3-line TL;DR up top, key takeaways, video embed placeholder, cleaned transcript at the bottom. Wire in your offer/lead-magnet link FROM YOUR LINKS FILE. Passes in this order: outline → draft → expand → tighten → style gate LAST.
 6. **YouTube upload package.** SEO title (≤70 chars, keyword-front), description opening with the meta title + 2-line meta description, then summary + timestamped chapters + verified links, then transcript excerpt. Tags. Thumbnail brief: 3 concepts, each = frame-grab suggestion + ≤4 overlay words. Upload with the explicitly requested visibility through the authorized channel and verify that status. Honor Private when requested; routine authorized Public delivery may proceed after required QA. If upload or visibility authority is missing, prepare the one-screen upload kit (`youtube-upload.md`).
-7. **Clips plan.** Scan for 5–10 self-contained 30–60s moments; score each: hook-in-1.5s · stands alone · quotable. For each: timestamps, the hook line, and captions for Shorts / Reels / TikTok / LinkedIn in that platform's tone.
+7. **Clips plan.** Look for self-contained moments, usually 30–60 seconds long; score each: hook-in-1.5s · stands alone · quotable. For each: timestamps, the hook line, and captions for Shorts / Reels / TikTok / LinkedIn in that platform's tone.
 8. **Social + email.** LinkedIn post (200–300 words), Instagram carousel script (5–7 slides), X thread (6–10), Threads one-liner — each pointing to the blog post. Email (200–400 words) in your newsletter format: headline takeaway, one verbatim quote, one link.
 9. **Schema + internal links.** JSON-LD (BlogPosting + Person + VideoObject) for the post. Find existing pages whose readers would benefit from this article. Check each source and destination, use natural anchors, and make only authorized edits; otherwise hand over the exact proposals. A smaller relevant set is better than links added to reach a quota.
 10. **Deliver + verify.** Honor the requested Draft/Private mode, or complete routine authorized publication and sending through the configured destinations after required QA. If authority is missing, stage paste-ready assets. Verify each actual status, save everything to `Outputs/<video-slug>/`, update the log, and report delivered assets plus only the decisions that still need review.
@@ -896,6 +900,16 @@ conflicts, this governs:
 - SAE course map (Plumbing → Goals → Content → Targeting → Amplification →
   Optimization) is separate; the Content Factory block inside it is still only
   Produce → Process → Post → Promote.
+
+**Interview default (December 27, 2026).** On intake or rediscovery of an
+interview, podcast or guest recording in your assigned content work, apply the
+[interview checklist](https://dennisyu.com/how-chris-mechanic-grew-webmechanix/#interview-checklist) within the requested scope.
+Resume the existing episode by original ID, guest and date. Check the current
+owner, permissions, holds and actual destinations before doing missing work.
+Keep one article, the full recording, useful clips, captions, links, outreach
+and results together in that job. Recheck uncertain outcomes before repeating
+an action. Finish authorized work without a separate prompt. A draft, a private
+recording or a review request gives no permission to publish, send or spend.
 <!-- shared-rule:content-factory-four-stages:end -->
 
 <!-- shared-rule:explain-with-linked-examples:start -->

@@ -1,12 +1,28 @@
 ---
 name: content-factory
-description: Turn ONE recording into a full library — definitive article, clips, reels, posts, and ad-ready creative — through Produce, Process, Post, Promote, with every asset pointing at one canonical hub. Use when you have a recording to repurpose or a content system to design inside the Social Amplification Engine.
+description: Turn ONE recording into a full library — definitive article, clips, reels, posts, and ad-ready creative — through Produce, Process, Post, Promote, with every asset pointing at one canonical hub. Apply by default to new and backlogged interviews, podcasts and guest recordings, or when designing a content system inside the Social Amplification Engine.
 rule-scopes: published-html, design-review
 ---
 
 # Content Factory
 
 **Use this when** you've captured one thing — a Zoom interview, a 60-second hallway clip, a conference talk — and want a content library that compounds instead of a post that disappears. Step 8 of the Local Service Spotlight method, and the engine the other nine skills feed.
+
+## Every interview starts here
+
+Turn one real answer into a lesson someone can try. Run this on the first handoff and when an older interview comes back into scope. Follow the [Task Library recipe](https://local-service-spotlight.github.io/task-library/?task=repurpose-videos-into-blog-posts-via-content-factory#task-repurpose-videos-into-blog-posts-via-content-factory) and the [Chris Mechanic case study](https://dennisyu.com/how-chris-mechanic-grew-webmechanix/#content-factory-case-study). Respect a narrower assignment, including draft-only and read-only work.
+
+**Find the recording → check existing work → finish the gaps → verify the result.**
+
+1. **Produce.** Start in the existing inventory. Match publisher episode ID or video ID plus guest, company and date. Separate recording and release dates. Resolve mirrors, mentions and same-name guests before assigning one owner. Check rights separately for quoting, copying, editing, posting and contacting people. A guest appearance on another channel can support a link without granting clip rights.
+2. **Process.** Name one reader decision. Check the transcript against the source. For each useful answer save the time link, exact in and out points, question, necessary qualification, edited asset and intended article heading. Listen through the end using a permitted review method or use an approved silent analysis. Check names, audio levels, cut boundaries and captions. For Chris, keep “We got lucky” with the sales story. His [30:48 pricing answer](https://www.youtube.com/watch?v=qp4FgybHuBQ&t=1848s) leads to a worked calculation including the founder’s labor.
+3. **Post.** Improve the existing canonical page first. Use a real frame, a useful title, chapters and corrected captions. When supported, place a highlight reel near the top, each complete Short by the lesson it teaches, and the full interview with direct links. Include a reader exercise and dated, permitted visuals with alt text. Connect the video descriptions to the article, the reel to the full interview and each Short to its related video. Record omissions with reasons. Three Shorts worked for Chris. No fixed quota.
+4. **Check the release.** Preserve originals, revision, rollback steps and capable owner. Have a second reviewer check the exact candidate. Use only the supported publisher and authorized visibility. Reopen the live destinations signed out at 1280 × 800 and 390 × 844. Check first screen, overflow, links, captions, images and each player. Mute and set volume to zero before playback, otherwise use silent evidence and mark playback untested. Check the lesson and direct links without JavaScript. Distinguish a playback start from complete audio review.
+5. **Promote.** Search sent items and community posts by guest, company, URL and source ID. Thank contributors for a specific lesson and share a useful exercise only on authorized channels where absent. Read back actual sends and posts. Keep private messages, group details and analytics private. Use the existing 30- and 90-day checks for like-period discovery, viewing and qualified actions. Track results separately from delivery. Missing data stays unknown.
+
+**Repeat safely.** On each existing intake pass reconcile new items and unfinished older rows even if no upload arrived. Keep the current checkpoint and owner. For a CSV export with `#`, `Verified URL` and `article_url`, the optional bundled `scripts/interview_gaps.py` reads stdin and prints record IDs and leads only. Run `python3 scripts/interview_gaps.py < episodes.csv` from this skill directory on a private export. If the script is absent, check the same fields manually. Resolve duplicate IDs and URLs before processing. It never fetches or publishes. A missing mapping calls for a search by guest, episode ID and title across the site, source history and pending work. Two links may be one episode. One topic page may cover several interviews.
+
+**Return one record.** For each applicable deliverable use `step | verified URL or artifact | checked date | status | evidence | blocker and owner | next action`. Distinguish unknown, prepared, held, already live, newly verified and inapplicable with reason. Never replay an uncertain send or upload. Finish independent work, retain the exact held candidate, and route only a decision beyond the team's authority to the owner. Keep dated screenshots and recovery references with the existing task. Use the [copyable brief](https://dennisyu.com/how-chris-mechanic-grew-webmechanix/#interview-checklist) on the next recording.
 
 ## Inputs
 - One real raw recording (video or audio) plus a transcript. A clear phone recording can be sufficient; check intelligibility, rights and source provenance.
@@ -29,7 +45,8 @@ Run the line in order. Each station feeds the next; skip one and the next breaks
    proof moments: scene, meaning, person, true human beat, and compact receipt. Edit and
    atomize without inventing any part of them.
 3. **Post** — assemble the one canonical hub and its channel-ready derivatives. Stage by
-   default; publish only under the caller's exact action authority.
+   default when publishing authority or checks are incomplete, or when a draft was requested.
+   Otherwise publish cleared work within current explicit or standing authority.
 4. **Promote** — rank proven organic performers and prepare Dollar-a-Day recommendations.
    Live spend, kill, scale, and audience changes require a scoped approval receipt.
 
@@ -39,8 +56,7 @@ Older material uses Plumbing, Publish, Promote, Perform as a wrapper for that br
 system. It is not a second name for the factory assembly line.
 
 ## Where the other skills plug in
-- **Plumbing** = `client-access-checklist` plus measurement contracts. Search Console,
-  CMS, GA4, and Tag Manager must be verified green before shipping or amplification.
+- **Plumbing** = `client-access-checklist` plus measurement contracts. Verify the actual publishing route and required measurement controls before release. Preserve analytics on the page. Follow any site-specific release requirements. Unavailable Search Console, GA4 or Tag Manager reports stay unknown. Verify performance tracking before optimizing or amplifying.
 - **GCT** = the accepted business brief from `gct-screen`, with targeting last.
 - **Factory** = the six per-recording steps below, inside the four factory stages.
 - **Promote** = `dollar-a-day-strategist`, recommendations by default.
@@ -64,7 +80,7 @@ system. It is not a second name for the factory assembly line.
 - **Manager** — runs the workflow, enforces the SOP, reviews QA before anything publishes.
 - **Architect** — designs the system: sets the Goals in GCT, picks topics off the topic wheel, approves the definitive article, owns the standards.
 
-You are the architect. Build the factory; don't run the line. Capture and source verification need the subject's real experience; processing and distribution belong to qualified workers with the right inputs and authority. Write the SOP so another worker can repeat and check the result.
+If designing a system, write the repeatable instructions. If assigned an interview, own its execution and verification through the qualified functions. Capture and source verification need the subject's real experience; processing and distribution belong to qualified workers with the right inputs and authority. Write the SOP so another worker can repeat and check the result.
 
 ## First run — this week
 1. Book one 30-minute Zoom where someone interviews YOU about your differentiation from step 1.
