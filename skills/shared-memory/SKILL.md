@@ -5,6 +5,8 @@ description: Read and update an authorized team's shared records, preserving one
 
 # Shared memory across agents
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 For a new team's setup, read the public
 [portable guide](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/START-HERE.md).
 Use your own authorized private workspace, not Dennis's private repositories.

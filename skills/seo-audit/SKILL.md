@@ -15,6 +15,8 @@ rule-scopes: published-html, design-review
 
 # SEO Audit
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** you need to say something true and defensible about a site's search
 performance — to a client, in a pitch, in a monthly tracker, or to yourself before you
 promise anyone a result. Start with the business goal, offer, ideal customer, market,

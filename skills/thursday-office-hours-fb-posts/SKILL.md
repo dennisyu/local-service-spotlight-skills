@@ -3,6 +3,8 @@ name: thursday-office-hours-fb-posts
 description: "Post Thursday Office Hours to Facebook as two separate posts: highlights only, after the owner approves the exact copy, to the free public group AI Builders With Dennis Yu, and the Zoom recording link and passcode only to the private paid group Office Hours with Dennis Yu. Use when posting, documenting, or routing Thursday Office Hours Facebook output, so the two groups never get crossed and no week is posted twice."
 ---
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Shared rules — harness layer (referenced, not inlined)
 
 Before doing this skill's work, read the installed source-root

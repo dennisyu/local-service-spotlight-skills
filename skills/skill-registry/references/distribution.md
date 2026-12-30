@@ -1,5 +1,7 @@
 # Distribution — from source to working capability
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Most failures happen after a skill is written. A repository can be valid while a
 member never installed it, a schedule can exist without firing, and an agent can
 report success without checking the expected artifact.

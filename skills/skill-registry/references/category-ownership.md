@@ -1,5 +1,7 @@
 # Agent category ownership
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 How Dennis's agents coordinate across the skill pack: each agent specializes in
 one category (bundle), and every agent reads and writes the same shared memory.
 The six departments are Dennis's: Front desk, Research, Build, Publishing,

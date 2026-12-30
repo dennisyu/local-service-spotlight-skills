@@ -12,6 +12,8 @@ rule-scopes: published-html, design-review
 
 # Security Audit
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this when you are authorized to check a website for unexpected changes, injected content or monitoring blind spots. This skill is read-only: it finds and records evidence; remediation requires its own approved plan and execution scope.
 
 ## Establish the known-good baseline
