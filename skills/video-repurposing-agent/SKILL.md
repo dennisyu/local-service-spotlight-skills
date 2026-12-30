@@ -6,6 +6,8 @@ rule-scopes: published-html, design-review
 
 # Video Repurposing Agent — the daily channel watchdog
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** someone records on YouTube but their websites do not know it. This
 agent closes that gap on a schedule: check the channel, triage new videos, and move the
 worthwhile ones through transcript → article package → grade → stage. Publishing and
