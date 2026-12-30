@@ -5,6 +5,8 @@ description: Amplify PROVEN organic content with Dennis Yu's Dollar-a-Day — $1
 
 # Dollar-a-Day Strategist
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** you have organic posts that already earned engagement and want to convert them into reach, retargeting pools, and deals for less than your coffee budget. Step 7 of the Local Service Spotlight method — the Promote P of the Content Factory.
 
 ## Inputs

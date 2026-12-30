@@ -1,5 +1,7 @@
 # GA4 Report Grading Rubric
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Source:** The team's GA4 exemplar grading rubric. Canonical MAA discipline: `skills/weekly-brand-maa/SKILL.md`.
 **Tags:** #framework #ga4 #eval #rubric
 

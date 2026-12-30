@@ -6,6 +6,8 @@ rule-scopes: published-html, design-review
 
 # Definitive Article Writer
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** a reader needs a useful, authoritative page about a person, company, concept, location, product or other object. Build on real experience and keep one maintained owner for the subject. Search and AI visibility are outcomes to measure, not promises. Step 9 of the Local Service Spotlight method.
 
 ## Inputs

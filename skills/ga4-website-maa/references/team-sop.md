@@ -1,5 +1,7 @@
 # Team SOP — First-Run → enable Recurring; owner GA4 connection
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Tags:** #framework #ga4 #ops #hybrid
 
 The operating procedure for the hybrid model: the team validates the first run and locks the config; then the owner (or a schedule) can re-run the weekly pulse, protected by the tripwire gate. This is the human process around the skill — follow it before flipping any client to owner-facing Recurring mode.

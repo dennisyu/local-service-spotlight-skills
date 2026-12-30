@@ -1,5 +1,7 @@
 # Fitting Reply 🖋️🤖
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Let your AI answer the spam AIs.**
 
 When an AI writes cold outreach to you — a sales poem, an AI SDR sequence, a hype pitch with your first name swapped in — your AI replies back *fittingly*: in kind, with wit, with the real qualifying questions. Then it archives the thread. You never see it.

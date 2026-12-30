@@ -1,5 +1,7 @@
 # GA4 Report Format — the client-facing deliverable
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Source:** Local Service Spotlight MAA conventions (canonical SOP: `skills/weekly-brand-maa/SKILL.md`), adapted for GA4.
 **Tags:** #framework #ga4 #report #client-facing
 

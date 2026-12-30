@@ -5,6 +5,8 @@ description: Establish what is actually TRUE about a client and prove it with re
 
 # Evidence Verification
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** you are about to assert something about a client in public — a schema field, an encyclopedia submission, an audit score, a bio, a Knowledge Panel claim — and you want to be certain it is true, and provable by someone who does not trust you.
 
 A repeatable failure occurs when a source record has the wrong profession or location, a research note identifies the error, and downstream systems still treat the unchanged record as fact. Correct the authoritative record and every dependent artifact before any public submission. A note describing a correction is not evidence that the correction landed.

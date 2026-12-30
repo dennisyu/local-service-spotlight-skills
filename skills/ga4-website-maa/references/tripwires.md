@@ -1,5 +1,7 @@
 # Tripwires — the Recurring-run escalation gate
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Tags:** #framework #ga4 #recurring #safety
 
 The guardrail that replaces the human-review gate on an owner-triggered weekly run. A Recurring Re-Run has no person in the loop that week, so it must **self-detect when it's out of its depth and route the week back to the team** rather than deliver something wrong to the owner. Evaluate every tripwire in Phase 3.5, after Data Clarity, against the client's `locked-config-ga4.md`.

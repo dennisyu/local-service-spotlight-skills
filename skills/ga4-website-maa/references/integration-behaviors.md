@@ -1,5 +1,7 @@
 # Call Tracking & Integration Behaviors — the gotchas reference
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Tags:** #framework #ga4 #integrations #reference
 
 Tool- and platform-specific behaviors that are non-obvious and where the agent is most likely to be **confidently wrong** — because you have to *know* the mechanics, not reason them out. **Consult this before diagnosing anything that depends on how a specific integration writes data to GA4.** Each entry: behavior → why → what to do. Learned from the client validation set; correct any entry here when a run disproves it (and log it to the Decisions-Log).
