@@ -7,6 +7,8 @@ definitive_article: https://localservicespotlight.com/google-ads-maa-agent/ (pub
 status: needs-work
 ---
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Shared rules — harness layer (referenced, not inlined)
 
 Before doing this skill's work, read the installed source-root

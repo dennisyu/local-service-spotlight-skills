@@ -1,5 +1,7 @@
 # Copy patterns (shapes, not claims)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Every example below is a shape. Words in `{braces}` must be filled from the
 fact sheet, the landing page or the search terms, with the source cited. If the
 fact sheet has nothing to fill a slot, leave the slot out. Never fill a slot

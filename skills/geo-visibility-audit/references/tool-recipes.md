@@ -1,5 +1,7 @@
 # Tool recipes — exactly what works
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Verified 3 August 2026. Copy these shapes; the failure modes below are all things
 that actually happened, not hypotheticals.
 

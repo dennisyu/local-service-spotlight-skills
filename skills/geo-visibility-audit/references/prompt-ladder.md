@@ -1,5 +1,7 @@
 # Building the prompt ladder
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 The audit is only as good as the prompts. Nine well-chosen prompts beat fifty
 generic ones, because each one has to be a question a real buyer would actually type.
 

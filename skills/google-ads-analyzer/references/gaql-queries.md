@@ -1,5 +1,7 @@
 # GAQL Queries & Export Specifications
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 This file defines the exact data needed for each diagnostic tier. These queries
 serve dual purposes:
 

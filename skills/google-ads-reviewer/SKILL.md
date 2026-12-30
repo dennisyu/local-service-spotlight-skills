@@ -4,6 +4,8 @@ description: >
   Harden a finished Google Ads MAA in a fresh context: re-apply the evidence gates to every finding and action, issue one verdict per item (KEEP, DEMOTE TO WATCH, DROP, REPULL) with the contradicting number quoted, then grade format against the MAA rubric and return a routed punch list. Trigger on "harden this MAA", "review this MAA", "grade this MAA", "run the reviewer", "check this report before I send it", "review the MAA for [client]", "is this MAA ready", or when dispatched after google-ads-analyzer produces a draft. Also handles a human-written MAA. It never rewrites the report and never performs new analysis. Google Ads MAAs only.
 ---
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Shared rules — harness layer (referenced, not inlined)
 
 Before doing this skill's work, read the installed source-root

@@ -10,6 +10,8 @@ rule-scopes: published-html, design-review
 
 # Grokipedia Authority
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this when evaluating an entity for a source-backed encyclopedia submission
 or checking an existing page. A readiness score is an internal assessment, not a
 provider acceptance forecast or proof of independent notability. Verify the

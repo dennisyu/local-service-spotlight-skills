@@ -4,6 +4,8 @@ description: >
   Daily exceptions-only health check across a roster of Google Ads accounts: new disapprovals and policy or verification notices, campaigns that served yesterday and not today or carry a not-serving reason, budget caps and spend far outside the daily budget, conversion actions gone silent on campaigns still spending, and final URLs that stop resolving. Reports breaks only, changes nothing, optimizes nothing. Trigger on "daily check", "run the daily Google Ads check", "any disapprovals today", "is anything broken across the accounts", "morning ads health check", or on the scheduled daily run. Google Ads only; LSA out of scope until migrated.
 ---
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Shared rules — harness layer (referenced, not inlined)
 
 Before doing this skill's work, read the installed source-root

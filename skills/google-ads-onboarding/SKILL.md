@@ -4,6 +4,8 @@ description: >
   Onboard a new Google Ads client into the weekly MAA system in one run: verify access, scrape the account's full history (12 to 24 months, all statuses, inherited state), investigate the website and landing pages, research the real geographic footprint, package the questions only the client can answer, and bootstrap the client folder with a compact ledger the weekly drafter reads first. Trigger on "onboard [client]", "set up [client] for the MAA", "new Google Ads client", "first run for CID [digits]", "bootstrap the ledger for [client]", or any request to take over an existing Google Ads account. Runs once per client, before the first weekly MAA. Google Ads only; LSA is inventoried but not analyzed.
 ---
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Shared rules — harness layer (referenced, not inlined)
 
 Before doing this skill's work, read the installed source-root

@@ -1,5 +1,7 @@
 # Search Term Mining & Negative Keyword Management
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Overview
 
 This pattern pulls search term data from the past 30 days, identifies problematic queries that are consuming budget without driving conversions, and stages negative keyword candidates in a Google Sheet for human review before adding them to campaigns.

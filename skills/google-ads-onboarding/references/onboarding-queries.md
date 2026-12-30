@@ -1,5 +1,7 @@
 # Onboarding query pack (Google Ads MCP, `search` tool)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Supplements `shared/frameworks/gaql-query-pack.md`. Same call shape: `customer_id` (digits), `resource`, `fields`, `conditions`, optional `orderings`, `limit`. Money in micros, rates as 0 to 1 fractions. Run every inventory query with NO status filter. Paginate until the returned count is below the limit and record the count. Verify campaign names belong to the client on every response.
 
 ## A. Inventory
