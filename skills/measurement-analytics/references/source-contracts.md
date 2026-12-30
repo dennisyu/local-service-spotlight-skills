@@ -1,5 +1,7 @@
 # Measurement source contracts
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this when connecting a client, choosing API versus export, or reconciling two
 systems that report different numbers.
 

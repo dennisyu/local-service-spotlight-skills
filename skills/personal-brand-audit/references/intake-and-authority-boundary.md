@@ -1,5 +1,7 @@
 # Intake and authority boundary
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Ask identity or authority questions that truly block attribution or an action.
 Build the base proof audit from existing sources first. Follow the shared
 [run contract](audit-run-contract.md) for optional relevant GCT clarification;

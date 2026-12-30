@@ -1,5 +1,7 @@
 # Brand Authority rubric v1.1
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Version: **1.1 — 2 October 2026** (ten rows, equal weights and pass line unchanged).
 This revision separates the graph-presence anchor from ordinary panel visibility
 and owner claim, and clarifies optional GCT. Retain version 1.0 in history; do not

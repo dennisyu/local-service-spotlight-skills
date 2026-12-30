@@ -1,5 +1,7 @@
 # Exact 20-page visual PDF blueprint
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 The audit is exactly **20 rendered pages**. The evidence ledger, raw exports, transcripts, and
 asset manifest are separate companion files, not appendix pages that change the count.
 Pages 1, 2, and 20 are invariant. Pages 3–19 may be reordered or combined when that improves the

@@ -1,5 +1,7 @@
 # Acceptance tests and receipt
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Run these against the final evidence ledger, rendered PDF, action register, and staged
 delivery package. A check that was not run is **UNTESTED**, not passed.
 

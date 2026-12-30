@@ -1,5 +1,7 @@
 # Reputation-to-Sales Gap Audit — Scoring Rubric
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Status: IN FORCE — Version 1.0.0. Approved by Dennis Yu, 2026-10-22.**
 
 Approval: Dennis Yu approved draft v2 (1.0.0-draft.2) as version **1.0.0** on

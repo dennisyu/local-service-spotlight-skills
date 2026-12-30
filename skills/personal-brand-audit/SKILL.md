@@ -6,6 +6,8 @@ rule-scopes: published-html, design-review
 
 # Personal Brand Audit
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Produce the complete, inspectable answer to: **Who is this person publicly, what can a
 stranger prove, what is unusually valuable, what is missing or contradictory, and which
 agent-owned actions should happen next?**
