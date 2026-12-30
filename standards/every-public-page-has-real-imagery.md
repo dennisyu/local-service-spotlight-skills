@@ -171,3 +171,53 @@ conflicts, this governs:
 - **Migrations still get layout screenshots:** take desktop and mobile screenshots
   after publishing and attach them to the receipt. They are a layout check, not a
   photo gate, and they do not block.
+
+
+## Pre-install stock and provenance check (Dennis Yu, 2026-12-29)
+
+Dennis, 2026-12-29, 7:55 PM PT, in Q's Grok Bot chat, about a Shutterstock image
+found on the client site pick-rick.com: "fix it and solve at RCA RCF, since we
+never use stock photos".
+
+Trigger: on 2026-12-29 an image package for pick-rick.com restored
+`wp-content/uploads/2021/07/shutterstock_72393085-1.jpg` byte-for-byte from the
+client's own Dec 1 backup. The file's EXIF, XMP and Photoshop metadata say
+"Copyright (c) 2011 ASDF_MEDIA/Shutterstock.  No use without permission." Because
+the bytes had been published on that domain before, the restore looked like a
+no-new-bytes reuse. The host operator put the install on HOLD for this and other
+provenance gaps; the package author then installed all 19 files himself.
+
+These rules apply to every image write on every site we own or manage, including
+restores, migrations, republishes and "additive" file drops:
+
+1. **Scan every image before the write, even bytes the domain served before.**
+   The no-new-bytes exemption from fresh photo admission never exempts an image
+   from the stock check. Run `scripts/stock_provenance_check.py` (or an
+   equivalent reviewed check) on every image file in the write. It reads the
+   filename and the embedded EXIF, IPTC, XMP and Photoshop metadata and BLOCKS on
+   a stock or copyright marker: Shutterstock, Getty Images, iStock, Adobe Stock,
+   Alamy, Depositphotos, Dreamstime, 123RF, Pond5, a stock licence URL, or
+   "All rights reserved" that is not held by the client or site owner. A blocked
+   image is replaced with a real photo of the business or removed; it is not
+   installed and argued about later.
+2. **One source-to-output provenance row per image.** Each row names the output
+   path, output sha256, source (backup member, library original, or creator),
+   source sha256 and permission basis. A missing row, or a source or permission
+   recorded as UNKNOWN, blocks that image. "Restored from backup" is a source,
+   not a permission, and does not prove the image is not stock.
+3. **A HOLD from the host operator or a reviewer is binding.** Nobody installs,
+   copies to the host, or runs a host command around it, including the package
+   author, and including through another account or console session. The HOLD
+   ends only when the seat that placed it, or Dennis, lifts it in writing for
+   that exact package. A deadline, a client waiting, or a checksum match is not
+   a lift.
+4. **Generated placeholders are temporary and only when Dennis allows one.**
+   A generated placeholder may stand in for a removed stock image only on
+   Dennis's own words, keeps a provenance row saying it is generated, and is
+   replaced by a real photo of the business. It never satisfies the real-photo
+   rule.
+
+The checker exits 0 only when every image passes; an unreadable image or a
+missing provenance file exits 1. A PASS means no marker was found and a row
+exists. It is not proof the image is real or licensed, because metadata can be
+stripped; the source record and a human look still decide.
