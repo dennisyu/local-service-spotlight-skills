@@ -57,6 +57,17 @@ class InterviewTests(unittest.TestCase):
         for private in ("VIDEO.test", "site.test", "ep-17", "Private Name", "Hidden Name", "proof-a"):
             self.assertNotIn(private, rendered)
 
+    def test_library_states_remain_distinct_and_do_not_create_proof(self):
+        statuses = ["NOT_STARTED", "IN_PROGRESS", "PREPARED", "HELD", "LIVE_UNVERIFIED",
+                    "LIVE_VERIFIED", "ALREADY_LIVE_VERIFIED", "INAPPLICABLE"]
+        data = "#,Verified URL,article_url,Status\n" + "".join(
+            f"{i},,,{state}\n" for i, state in enumerate(statuses, 1))
+        result = inspect(io.StringIO(data))["scoreboard"]
+        for state in statuses:
+            self.assertEqual(result["status_" + state.lower()], 1)
+        self.assertEqual(result["proof_recorded"], 0)
+        self.assertEqual(result["release_url_missing"], len(statuses))
+
     def test_entry_points(self):
         for name in ("content-factory", "content-agent", "video-repurposing-agent"):
             body = (ROOT / "skills" / name / "SKILL.md").read_text().split("<!-- shared-rule:")[0]

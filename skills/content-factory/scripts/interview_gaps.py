@@ -88,7 +88,9 @@ def inspect(stream):
                    "contextual_mentions" if mention_type == "contextual" else
                    "mention_type_unknown"] += 1
         scoreboard[f"status_{status}" if status in
-                   ("new", "claimed", "in_progress", "held", "live", "verified", "closed")
+                   ("new", "claimed", "in_progress", "held", "live", "verified", "closed",
+                    "not_started", "prepared", "live_unverified", "live_verified",
+                    "already_live_verified", "inapplicable")
                    else "status_unknown"] += 1
         for lane in ("Producer Owner", "Editor Owner", "Clip Owner"):
             scoreboard[f"{lane.lower().replace(' ', '_')}_assigned"] += bool(cell(lane))
