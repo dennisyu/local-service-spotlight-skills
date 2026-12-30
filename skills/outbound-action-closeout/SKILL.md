@@ -5,6 +5,8 @@ description: Verify and close out agent-authored email, Basecamp, DM, support, p
 
 # Outbound action closeout
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Make the acting agent the owner of execution, proof, and closeout.
 
 ## Before acting

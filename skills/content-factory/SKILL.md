@@ -6,6 +6,8 @@ rule-scopes: published-html, design-review
 
 # Content Factory
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** you've captured one thing — a Zoom interview, a 60-second hallway clip, a conference talk — and want a content library that compounds instead of a post that disappears. Step 8 of the Local Service Spotlight method, and the engine the other nine skills feed.
 
 ## Every interview starts here

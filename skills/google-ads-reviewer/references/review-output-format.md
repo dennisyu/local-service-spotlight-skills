@@ -1,5 +1,7 @@
 # Review Output Format
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 The reviewer emits exactly this, nothing above the header. The verdict ledger
 comes first because hardening is the primary job; format follows; grade closes.
 

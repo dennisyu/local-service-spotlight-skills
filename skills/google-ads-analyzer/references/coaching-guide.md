@@ -1,5 +1,7 @@
 # Coaching Mode Guide
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## When to Enter Coaching Mode
 
 Coaching mode activates when the user:

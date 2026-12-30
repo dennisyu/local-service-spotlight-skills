@@ -1,5 +1,7 @@
 # Canonical Nine Triangles reference
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Operational version: **2026-11-06**
 
 Acceptance status: **Accepted by framework owner Dennis Yu.**

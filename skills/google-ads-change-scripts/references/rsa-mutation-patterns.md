@@ -1,5 +1,7 @@
 # RSA Mutation Patterns for Google Ads Scripts
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## The Challenge
 
 Google Ads Scripts don't provide a direct method to edit individual RSA headline

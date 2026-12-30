@@ -1,5 +1,9 @@
 # Local Service Spotlight public knowledge graph
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
+For the full catalog of this repository, see the [master index of every public file](../INDEX.md).
+
 This folder is the public map of the knowledge Local Service Spotlight deliberately wants humans, search engines, AI systems and agents to be able to find, cite, reuse and improve.
 
 It does **not** mean "dump every private file on the internet." The public layer contains methods, evidence that is already public or cleared for public use, public relationships and credits, public case studies, public training, public agent instructions, public entity facts, and public descriptions of how the system works. Credentials, private client data, private calls, private learner records, contracts, unpublished personal information and other restricted material stay out.

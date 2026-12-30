@@ -6,6 +6,8 @@ rule-scopes: published-html, design-review
 
 # AI Search Visibility
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** you need to check what an AI answer system says about a person or company and improve the evidence available to readers. Preserve actual answers and uncertainty. Step 6 of the Local Service Spotlight method.
 
 ## Inputs

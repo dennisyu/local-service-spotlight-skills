@@ -12,6 +12,8 @@ references:
 
 # One-session client onboarding
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** a new client signs up, an onboarding is split across multiple calls, or someone asks how we onboard. The destination is an agent-run session, not a better project-management SOP.
 
 **The rule:** a human is not the routing layer. `gct-screen` already produced an

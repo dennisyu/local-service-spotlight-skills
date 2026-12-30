@@ -1,5 +1,7 @@
 # Daily check queries (Google Ads MCP, `search` tool)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Same call shape as the main query pack. `{YESTERDAY}` is the last full day in
 the account's timezone (check `customer.time_zone`; some accounts run on an
 odd zone). `{D7}` is yesterday minus 6 days, `{D35}` yesterday minus 34, `{D90}` yesterday minus 89. Money

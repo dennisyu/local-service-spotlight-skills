@@ -6,6 +6,7 @@
   "canonical_repository": "https://github.com/dennisyu/local-service-spotlight-skills",
   "source_revision": "Resolve the repository commit used; do not infer an installed version from this index.",
   "docs": [
+    "docs/INDEX.md",
     "START-HERE.md",
     "docs/agent-setup/AGENT-TEAM.md",
     "docs/agent-setup/LIVE-TRAINING.md",
@@ -20,7 +21,15 @@
   ],
   "templates_dir": "coordination-starter",
   "check_command": "python3 scripts/check_agent_setup.py",
-  "adoption_states": ["Available", "Delivered", "Installed", "Enabled", "Tested", "Scheduled", "Observed"],
+  "adoption_states": [
+    "Available",
+    "Delivered",
+    "Installed",
+    "Enabled",
+    "Tested",
+    "Scheduled",
+    "Observed"
+  ],
   "outcome_evidence": "Record business outcomes separately; source consistency is not runtime adoption.",
   "public_guides": {
     "company": "https://dennisyu.com/how-agents-run-the-company/",
@@ -30,5 +39,6 @@
     "delegation": "https://dennisyu.com/where-your-agents-talk/"
   },
   "private_operations_required": false,
-  "automatic_install_or_wakeup": false
+  "automatic_install_or_wakeup": false,
+  "index": "docs/INDEX.md"
 }

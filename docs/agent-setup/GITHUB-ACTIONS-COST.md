@@ -1,5 +1,7 @@
 # How to cut GitHub Actions costs without cutting checks
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](img/dennis-yu-affiliate-world-dubai.jpg)
+
 If you get a GitHub Actions allowance warning, don't start by buying a bigger plan or turning off tests. Find out which runs you're paying for and which ones give you an answer you still need.
 
 In our audit, we found two sets of successful pull-request checks on the same commit. That's worth investigating, but it doesn't tell us why both sets ran, whether they overlapped, or how much money we can save. The optimization below is a pilot method, not a claim that we have already lowered our bill.

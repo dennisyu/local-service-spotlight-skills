@@ -1,5 +1,7 @@
 # Stage 60 — Write pages 3-19 as blocks
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 You receive the evidence ledger, the synthesis (pages 1-2, positioning, storylines) and the
 action ids. You write pages 3-19. **You choose blocks and fill fields; the renderer draws
 everything.** Never write HTML, CSS or markdown tables.

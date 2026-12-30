@@ -1,5 +1,7 @@
 # Second Ring local data contract
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Read this before changing the parser, evidence labels, or report schema.
 
 ## Accepted input

@@ -1,5 +1,7 @@
 # Locked-Config — the portable per-client spec
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Tags:** #framework #ga4 #config #recurring
 
 The durable facts a **Recurring Re-Run** needs, in one small file that travels with the client — so a weekly owner-facing run never needs the full agency vault. First-Run seeds it; every run may append to `open_questions` and `run_history`, but the locked fields change only through a team-reviewed First-Run. It is the contract the tripwire gate checks against: a Recurring run compares this week's pull to the locked-config, and any material divergence trips a tripwire (`tripwires.md`).

@@ -1,5 +1,7 @@
 # Weekly scheduled-task prompt template
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Filled by `google-ads-onboarding` Phase G and written to
 `{OUTPUT_DIR}/{client}/deliverables/{date}-weekly-task-prompt.md`. The
 operator pastes it into a new scheduled task (`maa-{slug}`) once the

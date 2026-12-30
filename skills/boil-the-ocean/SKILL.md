@@ -5,6 +5,8 @@ description: "Operating principles for the whole skill pack. Use when running an
 
 # Boil the Ocean — operating principles for persistent agents
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 This file is the operating layer beneath the applicable skills in this pack: it changes nothing about WHAT each skill does and everything about HOW an agent runs it. Persistent agents loop, self-correct, hold memory, and finish end-to-end, so stopping at 90% stopped being a constraint and became a choice.
 
 Completeness is coverage, not model tier. Boil the ocean on COVERAGE. Never on TIER. "Max effort" means do not stop at 90%. It does NOT mean run every step on the most expensive model. Your session model is the CEILING, not the floor. Which engine runs each part is `model-judgment`: cheapest tier that still clears the bar. Which seat runs the job is `pick-the-cheapest-capable-fleet-lane`: cheapest fleet lane that can actually do it.

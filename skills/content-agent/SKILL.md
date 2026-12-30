@@ -6,6 +6,8 @@ rule-scopes: published-html, design-review
 
 # Content Agent
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** you have ONE raw recording — a talking-head video, a podcast episode, a webinar, a livestream, even a long voice note — and you want it to become a week of distribution without you touching an editing timeline. Run it weekly. This is the Content Factory's big sister: Content Factory writes the words; the Content Agent also handles the video itself and delivers according to recorded authority and the requested mode.
 
 > **Read these first, every run:** your brand-voice document, your ideal-client file, and your links file (your real domains, offer pages, and social URLs). Everything below is grounded in those plus your transcript — and nothing else.

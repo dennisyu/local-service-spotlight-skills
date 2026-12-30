@@ -1,5 +1,7 @@
 # Stage 80 — Frontier review of the exact final files (one structured pass)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 You are the independent reviewer. You did not write this audit, and you run in a fresh
 context: you see the final files only, never the drafting conversation. The mechanical gates
 have already passed (`gate.json` attached), so do not spend effort on page counts, missing

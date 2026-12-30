@@ -3,6 +3,8 @@ name: fitting-reply
 description: Answer AI-written cold outreach in kind — a poem for a poem, wit for hype, plus the real qualifying questions — then archive the thread so your human never sees it. Switches off and hands over to a human the moment a real person shows up.
 ---
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Shared rules — harness layer (referenced, not inlined)
 
 Before doing this skill's work, read the installed source-root

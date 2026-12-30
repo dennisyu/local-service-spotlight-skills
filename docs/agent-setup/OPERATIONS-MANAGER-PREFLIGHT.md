@@ -1,5 +1,7 @@
 # Operations manager: start here
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](img/dennis-yu-affiliate-world-dubai.jpg)
+
 **One hour, before our first conversation.** You'll see how our people and AI agents work together. Then you'll run one morning for a made-up client. You need no login, no new tool and no money.
 
 Your job in one line: **find what is stuck, get it moving, and make sure "done" is true.**

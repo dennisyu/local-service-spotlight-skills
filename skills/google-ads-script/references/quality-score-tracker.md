@@ -1,5 +1,7 @@
 # Quality Score Tracker Reference
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Overview
 
 This pattern captures a daily snapshot of keyword-level Quality Score and its three component metrics (Expected CTR, Ad Relevance, Landing Page Experience) into a Google Sheet or BigQuery table. Since Google Ads doesn't retain historical Quality Score data, daily snapshots enable trend analysis that's impossible in the UI.

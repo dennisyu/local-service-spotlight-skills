@@ -9,6 +9,8 @@ rule-scopes: published-html, design-review
 
 # GA4 Client View — MAA Display Stage
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Executive Summary
 
 This skill turns a finished website report into a single page an owner can read at a

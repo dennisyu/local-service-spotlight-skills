@@ -1,5 +1,7 @@
 # Advanced Analysis Frameworks (Tier 4)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 These frameworks are for mature accounts where Tiers 1-3 are clean and the
 question shifts from "fix what's broken" to "find the next 10% of growth." Most
 local service accounts won't need these, but they're available when the situation

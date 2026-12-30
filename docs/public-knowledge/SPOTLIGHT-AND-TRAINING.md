@@ -1,5 +1,7 @@
 # Spotlight network + training + public knowledge
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 This document describes how Local Service Spotlight, niche Spotlight sites, courses, agent skills and public media should behave as one system.
 
 ## The graph

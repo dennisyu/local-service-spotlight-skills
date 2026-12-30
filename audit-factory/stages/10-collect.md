@@ -1,5 +1,7 @@
 # Stage 10 — Collect (code first, model last)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Goal:** capture every public source a buyer, a search engine or an AI model would see, before
 anyone writes a word. Thin audits are almost always thin collection: in a same-subject test,
 the stronger model tried four name spellings and found the person; the weaker one stopped after

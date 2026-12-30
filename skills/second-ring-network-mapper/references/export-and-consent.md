@@ -1,5 +1,7 @@
 # Official export and consent guidance
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use the platform's own export. Do not ask for passwords, cookies, tokens, browser automation, or scraping access.
 
 ## LinkedIn — recommended first source

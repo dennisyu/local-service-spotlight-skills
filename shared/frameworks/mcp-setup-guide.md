@@ -1,5 +1,7 @@
 # Google Ads MCP Setup Guide
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 How to connect the analyzer's primary data source: the official **Google Ads
 MCP server** (`googleads/google-ads-mcp`). Once connected, the analyzer pulls
 every MAA dataset live via GAQL (`gaql-query-pack.md`), correctly-labeled data,

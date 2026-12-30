@@ -6,6 +6,8 @@ rule-scopes: published-html, design-review
 
 # Knowledge Panel / Entity SEO
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** your entity home is live and you need to resolve identity, namesakes,
 structured data or Knowledge Panel facts. Use [How We Audit](https://blitzmetrics.com/how-we-audit/)
 for the full method. Entity plumbing can improve clarity; it does not guarantee that

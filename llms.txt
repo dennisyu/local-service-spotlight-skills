@@ -4,6 +4,8 @@
 
 ## Start
 
+- [Master index](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/docs/INDEX.md): every public guide, skill, standard and template in this repository, grouped by topic, plus every other public GitHub repository.
+
 - [Portable agent setup](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/START-HERE.md): steps, starter workspace, handoff and recovery.
 - [Get your AI agents to talk to each other](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/docs/agent-setup/AGENT-TEAM.md): roles for Muse, Claude, Codex, Grok Bot and Skydive, the harness, two accounts, safety and tests.
 - [Live training page](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/docs/agent-setup/LIVE-TRAINING.md): first round trip between two agents and a five-day plan.

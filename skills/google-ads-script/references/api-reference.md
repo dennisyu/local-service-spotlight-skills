@@ -1,5 +1,7 @@
 # Google Ads Script API Reference
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Dense, code-first reference for generating any Google Ads Script. All examples assume modern syntax (AdsScript v2+).
 
 ---

@@ -5,6 +5,8 @@ description: The Software Subscription Audit — a quarterly (scheduled) money-f
 
 # Software Subscription Audit
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Review the software stack against actual use, current invoices and verified vendor pricing. The output is a decision list with evidence and risks; savings remain estimates until a billing change is confirmed.
 
 **Use this when** money leaks quietly: subscriptions renew, seats sit empty, two tools do one job, and nobody is paid to notice. Run it quarterly — scheduled, not remembered.

@@ -1,5 +1,7 @@
 # Every agent uses the same audit acceptance process
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Execution contract 2.0.0 · 18 November 2026. Required for new audit work governed
 by this skill pack under Dennis's instruction to carry audit quality through
 across agents. This adopts the checking process, not an uncalibrated numeric

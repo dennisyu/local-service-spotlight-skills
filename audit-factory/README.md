@@ -1,5 +1,7 @@
 # Audit Factory 20 — frontier-grade 20-page audits at volume prices
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **What this is, in one paragraph:** our best audits come from Claude's frontier model, but an
 all-Claude audit cost about **$280 at list price** (the Oct 23 run, measured from its own token
 counts) and quickly burns a $200 subscription. This factory splits the work so the frontier

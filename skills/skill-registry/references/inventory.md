@@ -1,5 +1,7 @@
 # Skill inventory — canonical facts and per-environment evidence
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Last canonical repository audit: 27 September 2026 (Second Ring PR candidate, version 1.8.0).
 
 This file separates what the marketplace makes **available** from what is actually

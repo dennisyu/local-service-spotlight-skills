@@ -1,5 +1,7 @@
 # Google Ads Script, Code Patterns Reference
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Copy-paste-ready utility functions for common operations across Google Ads Scripts. Each pattern is production-ready with error handling and JSDoc comments.
 
 ---

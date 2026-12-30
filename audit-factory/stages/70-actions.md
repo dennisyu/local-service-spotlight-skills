@@ -1,5 +1,7 @@
 # Stage 70 — Action register (agents do the work; humans approve)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Every finding becomes an action an agent can execute and a stranger can verify. The register
 becomes Basecamp to-dos automatically (`python -m factory20 basecamp`).
 

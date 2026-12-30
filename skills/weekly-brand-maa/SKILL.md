@@ -10,6 +10,8 @@ rule-scopes: published-html, design-review
 
 # Weekly Brand MAA — canonical SOP
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this when the task needs a scored metrics loop. The caller supplies the
 parameters, authority and current source references. Keep organization-specific
 callers, destinations and access evidence in the caller's private task record,

@@ -1,5 +1,7 @@
 # Google Ads Conversion Health Check Script Reference
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Overview
 
 The Conversion Health Check pattern audits whether conversion actions are actually firing in Google Ads accounts. This script catches broken tracking **before** it appears in an MAA report by monitoring:

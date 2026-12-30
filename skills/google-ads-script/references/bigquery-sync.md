@@ -1,5 +1,7 @@
 # BigQuery Sync Pattern for Google Ads Scripts
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Overview
 
 This pattern syncs Google Ads performance data to BigQuery on a daily schedule. The script pulls campaign, ad group, keyword, and search term metrics from the previous day and appends them to BigQuery tables, creating a historical performance database.

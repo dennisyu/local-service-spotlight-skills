@@ -1,5 +1,7 @@
 # MAA (GA4) — Ridgeline Dumpster Rental — last 28 days (through 2026-06-24)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Graded exemplar — Grade A.** Canonical reference for the GA4 report format, and the output of the Phase 0 end-to-end run. Client-facing text only; all investigative machinery (Data Clarity grade, reconciliation, attribution-coverage %, conformance) is held in the Narrative, never shown here. See `references/report-format.md` and `references/grading-rubric.md`.
 
 ---

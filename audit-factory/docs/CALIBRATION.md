@@ -1,5 +1,7 @@
 # Calibration — what separates a frontier audit from a thin one, measured
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Measured 2026-11-04 with `python -m factory20 measure` on finished 20-page audits from our
 library. Subjects are anonymized here because this repository is public; the private crosswalk
 lives in the Agent Audit Library.

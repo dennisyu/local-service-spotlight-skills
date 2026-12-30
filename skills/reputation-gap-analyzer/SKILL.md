@@ -6,6 +6,8 @@ rule-scopes: published-html, design-review
 
 # Reputation Gap Analyzer
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** you hold the positioning brief and the scored proof library and need to know exactly what to fix first. Step 3 of the Local Service Spotlight method — MAA (Metrics → Analysis → Action) applied to your own name.
 
 ## Inputs

@@ -1,5 +1,7 @@
 # Verify page photos from their actual sources
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Every visitor-facing HTML page needs a relevant real photograph. Illustrations,
 process diagrams, logos and videos are useful additions. They do not replace
 the photograph or establish a claimed relationship.

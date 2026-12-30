@@ -4,6 +4,8 @@ description: Build your entity home — your name as the domain, a facts-first h
 rule-scopes: published-html, design-review
 ---
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Shared rules — harness layer (referenced, not inlined)
 
 Before doing this skill's work, read the installed source-root

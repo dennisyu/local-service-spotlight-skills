@@ -1,5 +1,7 @@
 # Audit run contract v2.0
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Version: **AUDIT-METHOD-2026.11.18**. Public teaching edition:
 [How We Audit](https://blitzmetrics.com/how-we-audit/).
 This is the shared run procedure. Specialist skills own their exam rules; this

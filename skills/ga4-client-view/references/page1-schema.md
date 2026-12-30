@@ -1,5 +1,7 @@
 # page1-spec — the JSON contract
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 `render_page1.py` consumes one JSON object (or a list of them, one per page). Every
 field is DERIVED from the source MAA. See `example-fairmount.json` for a complete,
 valid instance.

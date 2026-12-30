@@ -1,5 +1,7 @@
 # Acceptance checks and receipts
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use these checks before you trust a skill to do work for your business. Show that
 the right skill loaded, made the expected result, and used only approved access.
 Keep the proof so another person can check it.

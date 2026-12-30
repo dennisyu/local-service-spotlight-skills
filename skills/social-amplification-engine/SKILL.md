@@ -20,6 +20,8 @@ rule-scopes: published-html, design-review
 
 # Social Amplification Engine
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 This is a thin orchestrator over existing skills and the roster-driven Money Tree.
 It sequences work; it is not a second CRM, content factory, scorecard, scheduler,
 client roster, or system of record.

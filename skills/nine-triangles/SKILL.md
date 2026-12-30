@@ -5,6 +5,8 @@ description: Apply the versioned Nine Triangles operational reference and resolv
 
 # Nine Triangles
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use the versioned names in `references/canonical-framework.md`. Read that reference
 whenever exact names, source authority, or historical aliases matter. Do not rebuild
 the framework from search snippets or memory.

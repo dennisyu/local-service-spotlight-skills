@@ -1,5 +1,7 @@
 # Tier contract examples and negative controls
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 These are synthetic exercises. Their PASS fields are invented test inputs, not
 actual source inspection, reviewer acceptance, operational calibration or client
 results. The [tier annex](tier-contracts.md) supplies the human rules; the

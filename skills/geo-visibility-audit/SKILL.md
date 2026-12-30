@@ -6,6 +6,8 @@ rule-scopes: published-html, design-review
 
 # GEO Visibility Audit
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** someone asks how a client shows up in AI answers — or when a weekly MAA needs its GEO block. Runs for a person, a company, or both at once. Record actual elapsed time and tool usage; this procedure promises no run duration.
 
 **The core measurement rule:** a citation index covers its own sampled prompt set, which may not include the subject or buyer question. Verify the vendor's current coverage and distinguish an index zero from a live-answer observation. Query the engines live when access permits; record unavailable engines as UNKNOWN.

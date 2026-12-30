@@ -1,5 +1,7 @@
 # practice-001 — source updates and tested installations
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../img/dennis-yu-affiliate-world-dubai.jpg)
+
 A source update makes revised instructions available for adoption. A tested installation needs evidence from the named product, account and runtime after that runtime has received the revision. This is local practice for learning that distinction.
 
 | State | Evidence required | What source editing alone establishes |

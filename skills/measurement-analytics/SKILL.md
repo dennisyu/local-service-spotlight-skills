@@ -5,6 +5,8 @@ description: Collect and validate calls, leads, bookings, revenue, rankings, tra
 
 # Measurement & Analytics Agent
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **The rule this agent enforces: no traceable number, no verdict.** A number is
 traceable only when it has a source, definition, client/account, period, timezone,
 collection time, and run ID. “The dashboard says” and “the agent says it ran” are

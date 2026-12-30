@@ -1,5 +1,7 @@
 # Contributing safely
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 This repository is the canonical public source for Local Service Spotlight's
 reusable instructions and Claude marketplace packaging. The portable setup is
 [START-HERE.md](START-HERE.md); machine navigation is [agent-setup.json](agent-setup.json).

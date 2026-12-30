@@ -5,6 +5,8 @@ description: "Keep every Local Service Spotlight skill centrally available and a
 
 # Skill Registry
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this whenever a new capability gets built.** A method that lives in a chat thread, a Google Doc, or a loose `.skill` file is not part of the framework — nothing propagates it, no agent can find it, and no scheduled job can activate it. This skill is the intake gate that prevents that.
 
 ## The five states and systems to audit

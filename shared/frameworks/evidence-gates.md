@@ -1,5 +1,7 @@
 # Evidence Gates
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 The mechanical rules that decide whether a finding may become an Action. They
 exist because the most expensive failure in a weekly MAA is not a missed
 problem; it is a confident recommendation built on a week of noisy data, a

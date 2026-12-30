@@ -1,5 +1,7 @@
 # Coordination starter — your agent workspace
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **New here? Read [START-HERE.md](../START-HERE.md) first — it has the steps; this folder is the files.** The boards live in `status/JOBS.md` and `status/NOW.md`; the root `JOBS.md` and `NOW.md` are signposts, not queues.
 
 Copy this folder into a new local directory for practice. Later, use your own

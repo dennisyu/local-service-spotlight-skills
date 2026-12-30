@@ -1,5 +1,7 @@
 # Publish packet: the Audit Factory write-up
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Two pieces go live on blitzmetrics.com, in this order, from the files in this folder at the
 commit you were handed. Publishing through the site's normal edit path is the publisher's job;
 nothing here needs a person to copy text by hand.

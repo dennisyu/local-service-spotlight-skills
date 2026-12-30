@@ -1,5 +1,7 @@
 # Publication status and integration
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 The maintained teaching destination is the existing [How We Audit](https://blitzmetrics.com/how-we-audit/) article. This package proposes an additive report-quality section; no new article URL is needed. Specialist exam weights, caps, coverage rules and pass lines remain with their existing owners.
 
 UAQG1.0.0 was merged through PR80 and saved to the existing post112500 on15October2026; the prior publication receipt records anonymous body/canonical/link and sampled desktop/mobile verification. Fresh readback during this candidate preparation confirms the public UAQG section. Operational calibration and installed activation remain separate and unverified.

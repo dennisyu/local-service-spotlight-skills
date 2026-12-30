@@ -1,5 +1,7 @@
 # One task record, one outcome owner
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Before real work the owner records the authoritative location here. During local
 practice it is this folder. After authorization it may be a private repository or
 another supported shared system. Do not maintain competing boards in two apps.

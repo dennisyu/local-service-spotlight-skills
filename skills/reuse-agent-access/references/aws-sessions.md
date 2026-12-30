@@ -1,5 +1,7 @@
 # Renew the existing AWS session
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this when an authorized AWS profile reports expired credentials, or the user
 has completed console sign-in but the intended CLI/SDK still needs renewal.
 Keep the existing authentication owner, account, principal, profile and scope.

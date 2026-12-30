@@ -1,5 +1,7 @@
 # Universal Audit Quality Gate
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Version UAQG 2.0.0 · 18 November 2026 · Proposed operational profile; calibration required
 
 The published baseline is [UAQG1.0.0](https://github.com/dennisyu/local-service-spotlight-skills/blob/dcc098bf7d8aa96ff627e4998bed6e406db891d8/docs/audit-quality/README.md).

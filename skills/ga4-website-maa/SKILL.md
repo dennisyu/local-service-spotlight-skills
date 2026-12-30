@@ -9,6 +9,8 @@ references:
 
 # GA4 Website Report (any small business)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Executive Summary
 
 This skill produces the weekly website report that goes to a business owner. It reads the Google Analytics account for that business, works out what actually counts as a result there, whether that is a lead, a sale, a signup, a membership or a donation, and then answers the three questions an owner asks: what is bringing people in, what changed since last time, and what to do about it. It adapts to any kind of small business rather than assuming one industry. The owner gets plain language and real numbers, and the technical checks that make those numbers trustworthy stay behind the scenes.

@@ -5,6 +5,8 @@ description: The operating layer that makes boil-the-ocean affordable — let th
 
 # Model Judgment — choose the least costly capable lane
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this alongside `boil-the-ocean`: completeness describes the required coverage, while routing chooses the tools and workers that can meet its acceptance criteria. The current session's model is a ceiling, not a reason to put every extraction or check on the most expensive engine.
 
 ## Inputs

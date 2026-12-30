@@ -7,6 +7,8 @@ description: >-
 ---
 # Agents-first reassignment
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use when authorized work must leave an unavailable or non-delivering operator.
 Preserve the existing task, scope, prior actions and accountable function.
 

@@ -1,5 +1,7 @@
 # Business Models — the router taxonomy (works for any small business)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Tags:** #framework #ga4 #router #any-business
 
 The five models the router picks from. Every small business maps to one **primary** model (money action) plus an optional **secondary**. This file defines, per model: how to detect it, what the primary conversion is, the candidate event patterns, the report's dimensional lens (what replaces the local "cities" view), the client-facing name for the number, which local-only modules apply, and the model-specific gotchas. The rest of the skill (data trust, Data Clarity, swing decomposition, report voice, QA) is identical across all models.

@@ -1,5 +1,7 @@
 # Evidence ledger
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 The ledger is the machine-readable source behind the narrative and charts. Use one row per
 atomic claim or relationship observation. Do not bury contradictory values in prose.
 

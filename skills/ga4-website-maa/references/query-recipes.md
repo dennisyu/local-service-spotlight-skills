@@ -1,5 +1,7 @@
 # Query Recipes — the Standard Pull
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Exact calls for the Google Analytics MCP (`analytics-mcp`, 9 tools). Run these as written; don't improvise dimensions, metrics, or date ranges. If the API rejects a dimension/metric, log the rejection (Decisions-Log candidate) — don't silently substitute.
 
 ## Conventions

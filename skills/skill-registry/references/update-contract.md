@@ -1,5 +1,7 @@
 # Skill-pack update contract
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this contract for a person, mastermind, agency, or fleet that needs regular
 updates without agents overwriting one another.
 

@@ -1,5 +1,7 @@
 # GA4 Client-View — Display Standard
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 The canonical look of page 1. `render_page1.py` already implements the palette and
 components; this file is the *rule set* for applying them consistently, so every
 client's page 1 reads as one product. Source: Dennis's feedback across the beta

@@ -14,6 +14,8 @@ rule-scopes: published-html, design-review
 
 # GCT Screen
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this skill to decide whether there is something true, focused, and repeatable
 to amplify. It is a public-evidence diagnostic. It does not create an engagement,
 add a prospect to the client roster, authorize work, or promise results.
