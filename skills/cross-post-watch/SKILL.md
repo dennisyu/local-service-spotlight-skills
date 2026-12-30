@@ -4,6 +4,8 @@ description: "Mirror the owner's original Facebook posts to X immediately and to
 author: Dennis Yu — Local Service Spotlight
 ---
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## Shared rules — harness layer (referenced, not inlined)
 
 Before doing this skill's work, read the installed source-root

@@ -6,6 +6,8 @@ rule-scopes: published-html, design-review
 
 # Business Brand Strategist
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 *Part of the Local Service Spotlight Agent Skill Pack — Company Edition.*
 
 **Use this when** you're starting (or resetting) your company's market position and need to name it before you build anything. Step 1 of the Local Service Spotlight method — the brief every other skill aims at.

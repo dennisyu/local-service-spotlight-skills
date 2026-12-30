@@ -8,6 +8,8 @@ references:
 
 # Client Relationship Cadence — canonical SOP
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this when the real task is maintaining useful momentum between substantive
 milestones. Keep client identities, private channels, approval history and live
 caller registries in the caller's private task record. Use `weekly-brand-maa`

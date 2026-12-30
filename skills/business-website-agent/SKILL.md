@@ -6,6 +6,8 @@ rule-scopes: published-html, design-review
 
 # Business Website Agent
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 *Part of the Local Service Spotlight Agent Skill Pack — Company Edition.*
 
 **Use this when** you're ready to build (or fix) the authoritative URL about your company — the facts page that every profile, directory, review platform, and press mention points back to. Step 4 of the Local Service Spotlight method.

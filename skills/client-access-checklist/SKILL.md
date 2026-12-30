@@ -11,6 +11,8 @@ references:
 
 # Client Access Checklist
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this at engagement kickoff, for a new site or before a dependent change.
 Generate missing-access questions from verified gaps instead of memory. Reuse
 approved access in the intended account/runtime before asking a person for work.
