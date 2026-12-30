@@ -1,5 +1,7 @@
 # Stage cards — how any agent produces a frontier-grade 20-page audit
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Each card is one job, small enough for any model to hold in full. Run them in order. Every
 stage reads files and writes files in one run folder; no stage waits on another agent.
 

@@ -1,5 +1,7 @@
 # How knowledge propagates here
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 If you want your agents to inherit a useful lesson, capture it once, distribute a
 versioned update, and test it in the receiving runtime. This guide explains that
 loop. For your first coordinated setup, begin at [START-HERE.md](START-HERE.md).

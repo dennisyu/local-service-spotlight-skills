@@ -1,5 +1,7 @@
 # Learn, Do, Teach in practice
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this method when you want someone else's agent to repeat work you have
 learned to do. Start with one useful task, publish enough detail to reproduce it,
 and let a fresh operator reveal what the explanation missed.

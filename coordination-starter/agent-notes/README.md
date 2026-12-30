@@ -1,5 +1,7 @@
 # Run receipts
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 One dated Markdown file per substantive run, linked from the existing task.
 Use `YYYY-MM-DD-agent-task.md`; preserve the same task ID across sessions.
 

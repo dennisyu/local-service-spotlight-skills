@@ -1,5 +1,7 @@
 # Stage 30 — Identity gate
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Nothing downstream can repair a wrong identity, so this stage decides whether the audit may
 attribute anything at all.
 

@@ -1,5 +1,7 @@
 # Read before work
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 This is the owner's workspace, not Dennis Yu's operating repository.
 
 1. Read COORDINATION.md, the task record, status/JOBS.md and status/NOW.md.

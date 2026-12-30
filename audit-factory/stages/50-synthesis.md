@@ -1,5 +1,7 @@
 # Stage 50 — Synthesis: the eight findings that change the plan (frontier slice)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 This is where frontier judgment pays for itself. You read the whole evidence ledger and write
 the two pages a busy owner actually reads: the cover and the executive summary. Everything after
 page 2 elaborates what you decide here.

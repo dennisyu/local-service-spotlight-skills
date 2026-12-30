@@ -1,5 +1,7 @@
 # Agent receipt convention
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Every piece of agent-authored text that lands on an INTERNAL surface (team-only
 Basecamp threads, agent notes, email to the team) carries two things: an opening line that says an agent
 produced it, and a closing receipt line in the house format. A reader should

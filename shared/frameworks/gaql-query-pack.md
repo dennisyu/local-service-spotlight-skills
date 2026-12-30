@@ -1,5 +1,7 @@
 # Google Ads GAQL Query Pack (MCP data pull)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 > The reusable queries that reproduce every MAA dataset live from a **Google Ads
 > MCP** connector (tool: `search`, GAQL). This is the **primary** data source;
 > the `maa-data-automation` email is the fallback. See

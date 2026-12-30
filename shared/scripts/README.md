@@ -1,5 +1,7 @@
 # shared/scripts
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 ## correct_qs_columns.py
 
 Deterministic corrector for the **email pipeline's** Quality Score column

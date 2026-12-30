@@ -1,5 +1,7 @@
 # Public knowledge publishing standard
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 This standard governs what Local Service Spotlight should expose to the public web and how agents should transform internal knowledge into public, citable assets.
 
 ## 1. Publication is a transformation, not a data dump

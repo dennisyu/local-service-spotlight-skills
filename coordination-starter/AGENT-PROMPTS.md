@@ -1,5 +1,7 @@
 # Prompts to paste into each agent
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Replace the words in `<angle brackets>`. Read the [mailbox format](MAILBOX.md) first.
 
 ## 1. Give each agent its seat

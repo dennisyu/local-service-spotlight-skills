@@ -1,5 +1,7 @@
 # IF/THEN: the public recommendation layer
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Local Service Spotlight's IF/THEN system turns a large body of training, interviews, case studies and operating experience into situation-specific guidance.
 
 The core idea is simple:

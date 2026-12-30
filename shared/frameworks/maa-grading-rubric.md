@@ -1,5 +1,7 @@
 # MAA Grading Rubric
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 The standard an MAA is graded against. Used by `google-ads-reviewer`. Written
 so a reviewer with no memory of writing the report can apply it consistently.
 

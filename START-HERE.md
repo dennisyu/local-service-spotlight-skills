@@ -1,5 +1,9 @@
 # Set up your AI agents with Dennis Yu's method
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
+**Browse everything:** the [master index](docs/INDEX.md) lists every public guide, skill, standard and template in this repository, grouped by topic.
+
 If you want ChatGPT, Claude, Codex, Grok, Muse or another assistant to share work,
 start with one task and one record your agents can actually read. This guide gives
 you a small workspace, a handoff exercise and a way to check the result. Use tools

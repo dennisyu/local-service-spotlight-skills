@@ -1,5 +1,7 @@
 # Data Pipeline Contract, Google Ads MAA
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Canonical rules for how the `google-ads-analyzer` skill gets its data.
 
 ## Data source priority: MCP first, email fallback

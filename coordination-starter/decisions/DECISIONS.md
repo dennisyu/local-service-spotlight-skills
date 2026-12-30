@@ -1,5 +1,7 @@
 # Decision registry — evidence of the owner's scoped decisions
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Record an actual owner decision in the same session so the next worker does not
 ask for that same decision again. Preserve its source, exact scope, limits and
 current status. An agent-authored summary is not the original human record.

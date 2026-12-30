@@ -1,5 +1,7 @@
 # Stage 90 — Deliver, file and start the work
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 An audit is not done when it is sent. It is done when it is filed, the work is in Basecamp,
 and the first agent task has started.
 

@@ -1,5 +1,7 @@
 # MAA Methodology, How These Skills Think
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 The skills in this package implement the MAA (Metrics → Analysis → Action)
 approach to managing Google Ads for local service businesses. The full
 operating rules live inside each `SKILL.md`; this is the shared mental model

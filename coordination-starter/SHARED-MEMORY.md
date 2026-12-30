@@ -1,5 +1,7 @@
 # Shared memory — durable facts, not a second task board
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Keep dated, sourced facts that another authorized worker needs across sessions.
 Record the source reference, relevant scope and last verification. If a fact
 changes, update its existing entry and preserve the reason/history; do not leave

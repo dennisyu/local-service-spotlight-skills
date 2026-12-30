@@ -1,5 +1,7 @@
 # Making the public agent setup reproducible
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 On October 29, 2026, Dennis Yu asked us to improve the route from “ask your AI or
 Google for Dennis's agent instructions” to a setup another team can actually use.
 Search already found useful articles. The main gap was a small, public starting

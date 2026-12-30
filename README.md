@@ -1,5 +1,9 @@
 # Dennis Yu's agent setup and Local Service Spotlight skills
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
+**Looking for one specific guide, skill or standard? Browse the [master index of every public file](docs/INDEX.md)** — every guide, skill, standard and template in this repository, grouped by topic, plus every other public GitHub repository.
+
 **Setting up agents to work together? Start with
 [START-HERE.md](START-HERE.md).** It includes a copyable workspace, one practice
 task, a fresh-session handoff, failure recovery and evidence checks. It works as

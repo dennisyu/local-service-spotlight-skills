@@ -1,5 +1,7 @@
 # Stage 20 — Harvest sources into ledger rows
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 You turn captured sources into evidence rows. **One fact per row, copied, not interpreted.**
 You never score, rank or recommend in this stage.
 

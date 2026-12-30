@@ -1,5 +1,7 @@
 # Audit gate examples and calibration exercise
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 These examples are synthetic. They teach decision logic; they are not completed client audits, operational calibration or proof of business gains.
 
 | Case | Evidence | Gate decision | Repair and retest |

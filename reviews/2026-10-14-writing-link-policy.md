@@ -1,5 +1,7 @@
 # Writing link-policy source alignment — October14,2026
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Source proposal only. No website publication, merge, skill installation, runtime activation or access change.
 
 ## Problem and final source change

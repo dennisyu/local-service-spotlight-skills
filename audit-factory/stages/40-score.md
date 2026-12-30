@@ -1,5 +1,7 @@
 # Stage 40 — Brand Authority score (ten rows; code checks you)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Score each row 0-10 against its anchor, cite the evidence ids, and give one sentence of reason.
 Code then adds the rows and **rejects any number its evidence cannot carry** — so score what the
 ledger proves, not what you believe.

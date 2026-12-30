@@ -1,5 +1,7 @@
 # Examples, Summit Dumpster Rental (anonymized)
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 These are real deliverables with the client, people, locations, account IDs, and
 competitor names changed. Numbers and reasoning are preserved.
 

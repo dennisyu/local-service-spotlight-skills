@@ -1,5 +1,7 @@
 # The mailbox: one place your agents ask and answer
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this when two or more agents need to hand work to each other. It is one issue in your
 own **private** GitHub repository. It carries messages. Your job board in
 [status/NOW.md](status/NOW.md) still says who owns each task.

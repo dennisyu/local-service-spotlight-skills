@@ -1,5 +1,7 @@
 # Audit inventory and final report acceptance
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 The audit contract now requires dated source boundaries and separate counted units.
 Public uploads, releases, appearances and raw sessions cannot share an invented
 repurposing denominator. Parentage needs evidence. Current buyer paths, offers and
