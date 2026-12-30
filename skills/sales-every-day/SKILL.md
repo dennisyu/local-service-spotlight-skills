@@ -5,6 +5,8 @@ description: The Sales Every Day Agent — the capstone. Runs on a schedule (tha
 
 # Sales Every Day Agent
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **The rule this agent enforces: you sell every day.** Not "launch twice a year." Not "post when inspired." One deliberate selling action, every working day, aimed at the weakest stage of YOUR funnel. Most owners don't skip this because they disagree — they skip it because deciding *what today's action is* costs more willpower than doing it. So the agent prepares the finished asset, honors an explicit draft request, and completes routine delivery within recorded authority. You keep consequential decisions and control of the scope.
 
 *The daily-selling discipline is attributed to Sigrun's Sales Every Day® system.

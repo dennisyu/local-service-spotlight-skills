@@ -1,5 +1,7 @@
 # Open-core boundary
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use the phrase **free intelligence, paid coordination and distribution**.
 
 | Capability | Local skill | Browser scan | Hosted Spotlight |

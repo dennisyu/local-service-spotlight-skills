@@ -5,6 +5,8 @@ description: Reuse and renew authorized browser, CLI and SDK sessions before ask
 
 # Reuse agent access
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use this when your AI helpers keep asking you to sign in again. Reuse a working
 connection or renew its existing session before asking the user to sign in.
 This is the access step before a task runs; it does not grant permission to send,

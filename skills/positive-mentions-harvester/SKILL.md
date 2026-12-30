@@ -6,6 +6,8 @@ rule-scopes: published-html, design-review
 
 # Positive Mentions Harvester
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Show people the real proof behind your good name. This guide puts praise and mentions in one checked list, so you can choose what to share. Start with the source links and any proof list you already use.
 
 **The path:** Source proof → Correct person → Clear class and score → Safe reuse queue.

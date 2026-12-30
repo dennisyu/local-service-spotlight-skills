@@ -1,5 +1,7 @@
 # Product routes and limits
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Documentation checked October 14, 2026; this does not certify runtime access.
 Product support changes; verify the current app, build, plan and exposed tools
 before using a route. “No documented import” means the

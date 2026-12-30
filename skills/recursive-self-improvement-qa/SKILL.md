@@ -5,6 +5,8 @@ description: After every task execution, write a meta article with run evidence,
 
 # Recursive Self-Improvement QA
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 **Use this when** you want agents and SOPs that get sharper every run instead of going stale. The loop behind "one page per agent." Step 10 of the Local Service Spotlight method — the skill that improves the other nine.
 
 ## Inputs

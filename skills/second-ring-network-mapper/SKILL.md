@@ -5,6 +5,8 @@ description: Maps an owner-authorized LinkedIn Connections.csv or export ZIP int
 
 # Second Ring Network Mapper
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](../../docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Turn a private export into an honest action queue. Keep parsing deterministic and local, put direct contacts before introduction paths, and never turn shared context into a claimed relationship.
 
 This skill directory is open source under Apache-2.0. The license covers the skill and bundled local scanner, not the hosted Second Ring application, member directory, private data, or Local Service Spotlight trademarks.
