@@ -76,6 +76,8 @@ mkdir ../my-agent-workspace && cp -R coordination-starter/. ../my-agent-workspac
 python3 scripts/check_agent_setup.py --workspace ../my-agent-workspace
 ```
 
+On Croc, Dennis's shared Linux computer, tag this separate skills-repository checkout with `croc-job tag` and follow the [Croc shared-box working copies standard](standards/croc-shared-box-working-copies.md). Croc agents needing agent-runtime use `croc-job new`, never a separate clone.
+
 What the checker does: it verifies the starter files are present, that a
 handoff receipt matches its schema, and that recorded fields are consistent.
 Passing prints a summary with no errors; it does not prove any agent read or
