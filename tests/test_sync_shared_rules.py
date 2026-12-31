@@ -453,7 +453,7 @@ class NativeMarketplaceAuditGateTests(unittest.TestCase):
         import json
         manifest=json.loads((REPO/'.claude-plugin/marketplace.json').read_text())
         paths={ref for plugin in manifest['plugins'] for ref in plugin['skills']}
-        self.assertEqual(len(paths),52)
+        self.assertEqual(len(paths),53)
         for ref in paths:
             skill=REPO/ref/'SKILL.md';text=skill.read_text()
             if '<!-- shared-rule:audit-quality-gate:start -->' in text:

@@ -14,7 +14,7 @@ another.
 |---|---|
 | Repository | `https://github.com/dennisyu/local-service-spotlight-skills` |
 | Marketplace manifest | `.claude-plugin/marketplace.json` |
-| Skills in `lss-everything` | 52 in this candidate; validator-derived from the manifest |
+| Skills in `lss-everything` | 53 in this candidate; validator-derived from the manifest |
 | Topical bundles | 4 |
 | Validation | Pull-request and main-branch GitHub workflow |
 | Contribution path | Branch → checks → review → merge |
@@ -37,13 +37,13 @@ make private relationship data public or guarantee an introduction.
 
 | Bundle | Skills available |
 |---|---:|
-| `lss-everything` | 52 |
+| `lss-everything` | 53 |
 | `authority-and-reputation` | 10 |
 | `content-engine` | 10 |
 | `client-operations` | 23 |
-| `quality-and-standards` | 9 |
+| `quality-and-standards` | 10 |
 
-The four topical bundles partition the 52-skill master: every skill appears in exactly one
+The four topical bundles partition the 53-skill master: every skill appears in exactly one
 topical bundle. `lss-everything` remains the one complete install.
 
 ## Per-account installation register
