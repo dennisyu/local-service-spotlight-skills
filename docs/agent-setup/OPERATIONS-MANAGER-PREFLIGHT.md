@@ -53,7 +53,12 @@ flowchart TB
 
 ### When something is stuck
 
-An agent steps in first, then a person from operations, then Dennis. Each gets two business days. One thing skips the line: **a client who may leave. Dennis hears about that the same day.**
+There are two clocks, and one owner at a time.
+
+- **Pickup: 10 minutes.** Happy or the assigned agent acknowledges the handoff and takes a substantive first action within 10 minutes. An ACK alone is not enough. If either is missing, log the miss, check for work already underway, and promptly rescue through the existing owner/backup lane. Do not start competing work or bypass approval or access limits.
+- **Unresolved work: two business days per escalation step.** An agent steps in first, then a person from operations, then Dennis. This is the resolution escalation clock, not permission to wait two days to respond. More urgent work follows its priority deadline. A client who may leave reaches Dennis the same day.
+
+Human coverage is agreed in advance; these agent pickup expectations do not require a person to be on call 24/7.
 
 ### Who decides
 
